@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { clearSession, listSessions, loadSession, saveSession } from '../src/lib/session';
+import { clearSession, deviceId, listSessions, loadSession, saveSession } from '../src/lib/session';
 
 const session = { code: 'K7M2QX', seat: 1 as const, playerToken: 'secret-token-123456', name: 'Bruno' };
 
@@ -10,6 +10,12 @@ describe('session storage', () => {
     expect(listSessions()).toEqual([session]);
     clearSession('K7M2QX');
     expect(loadSession('K7M2QX')).toBeNull();
+  });
+
+  it('creates one anonymous device id and keeps reusing it', () => {
+    const first = deviceId();
+    expect(first).toMatch(/^[0-9a-f-]{36}$/);
+    expect(deviceId()).toBe(first);
   });
 
   it('ignores corrupted entries', () => {

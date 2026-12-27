@@ -58,6 +58,6 @@ describe('game mode when creating a room', () => {
 
     await waitFor(() => expect(router.state.location.pathname).toBe('/sala/K7M2QX'));
     const createCall = fetchMock.mock.calls.find(([url]) => url === '/api/rooms') as unknown as [string, RequestInit];
-    expect(JSON.parse(String(createCall[1].body))).toEqual({ name: 'Ana', mode: 'longo' });
+    expect(JSON.parse(String(createCall[1].body))).toEqual({ name: 'Ana', mode: 'longo', deviceId: expect.any(String) });
   });
 });

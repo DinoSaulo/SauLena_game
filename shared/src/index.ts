@@ -12,6 +12,8 @@ export const MAX_PLAYERS_PER_ROOM = 2;
 /** The player who created the room sits at seat 0 and owns its settings (e.g. the game mode). */
 export const ROOM_OWNER_SEAT = 0;
 export const GAME_MODE_ID_PATTERN = /^[a-z][a-z0-9-]{1,30}$/;
+/** Anonymous per-device id, used only to avoid repeating questions across a couple's games. */
+export const DEVICE_ID_PATTERN = /^[A-Za-z0-9-]{16,64}$/;
 
 /** Normalises user input ("ab c-12 3") into the canonical code format ("ABC123"). */
 export function normalizeRoomCode(input: string): string {
@@ -88,6 +90,7 @@ export interface CreateRoomRequest {
   name: string;
   /** Game mode id; the server default is used when omitted. */
   mode?: string;
+  deviceId?: string;
 }
 
 export interface GameModesResponse {
@@ -97,6 +100,7 @@ export interface GameModesResponse {
 
 export interface JoinRoomRequest {
   name: string;
+  deviceId?: string;
 }
 
 export interface RoomSessionResponse {

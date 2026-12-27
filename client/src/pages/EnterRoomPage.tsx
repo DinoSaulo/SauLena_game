@@ -11,7 +11,7 @@ import { ModePicker } from '../components/ModePicker';
 import { Shell } from '../components/Shell';
 import { Button, Card, ErrorMessage, TextField } from '../components/ui';
 import { api, ApiRequestError } from '../lib/api';
-import { lastUsedName, rememberName, saveSession } from '../lib/session';
+import { deviceId, lastUsedName, rememberName, saveSession } from '../lib/session';
 
 /**
  * One form for both flows: creating a room asks for a name and the game mode, joining for the code and a name.
@@ -55,7 +55,10 @@ export function EnterRoomPage({ mode }: { mode: 'create' | 'join' }) {
     setSubmitting(true);
     setError(null);
     try {
-      const session = isJoin ? await api.joinRoom(code, { name: trimmedName }) : await api.createRoom({ name: trimmedName, mode: gameMode ?? undefined });
+      const device = deviceId();
+      const session = isJoin
+        ? await api.joinRoom(code, { name: trimmedName, deviceId: device })
+        : await api.createRoom({ name: trimmedName, mode: gameMode ?? undefined, deviceId: device });
       saveSession({ ...session, name: trimmedName });
       rememberName(trimmedName);
       navigate(`/sala/${session.code}`, { replace: true });

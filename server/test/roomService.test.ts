@@ -200,6 +200,88 @@ describe('game modes', () => {
   });
 });
 
+describe('avoiding repeated questions across games', () => {
+  // 3 levels × 6 questions, 2 per level per game: three games cover the whole bank.
+  function setup() {
+    const db = openDatabase(':memory:');
+    const repository = new RoomRepository(db);
+    const questionBank = makeBank({ levels: 3, questionsPerLevel: 6 });
+    let tick = Date.parse('2026-01-01T00:00:00Z');
+    const service = new RoomService({
+      repository,
+      questionBank,
+      gameModes: makeModes(questionBank, 2),
+      random: seededRandom(7),
+      now: () => new Date((tick += 1000)),
+    });
+
+    /** Plays a whole game between two devices and returns the question ids, in order. */
+    function playGame(hostDevice?: string, guestDevice?: string): string[] {
+      const host = service.createRoom('Ana', undefined, hostDevice);
+      service.joinRoom(host.code, 'Bruno', guestDevice);
+      const roomId = service.authenticate(host.code, host.playerToken).room.id;
+      service.startGame(roomId);
+      const asked: string[] = [];
+      let state = service.getState(roomId, 0, always);
+      while (state.status === 'playing') {
+        asked.push(state.currentTurn!.question.id);
+        service.completeTurn(roomId, state.currentTurn!.askerSeat, state.currentTurn!.turnNumber);
+        state = service.getState(roomId, 0, always);
+      }
+      return asked;
+    }
+    return { service, repository, playGame };
+  }
+
+  const ANA = 'device-ana-0000000001';
+  const BRUNO = 'device-bruno-00000001';
+
+  it('does not repeat any question until the couple has seen the whole bank', () => {
+    const { playGame } = setup();
+    const games = [playGame(ANA, BRUNO), playGame(ANA, BRUNO), playGame(ANA, BRUNO)];
+    const all = games.flat();
+    expect(all).toHaveLength(18);
+    expect(new Set(all).size).toBe(18);
+  });
+
+  it('then repeats the questions seen the longest ago, never the most recent ones', () => {
+    const { playGame } = setup();
+    const first = playGame(ANA, BRUNO);
+    playGame(ANA, BRUNO);
+    const third = playGame(ANA, BRUNO);
+    const fourth = playGame(ANA, BRUNO);
+    expect(fourth.some((id) => third.includes(id))).toBe(false);
+    // The first question of every level comes from the oldest game.
+    for (const level of [0, 1, 2]) {
+      expect(first).toContain(fourth.find((id) => id.startsWith(`L${level}-`)));
+    }
+  });
+
+  it('uses the history of either device, even with a new partner or with roles swapped', () => {
+    const { playGame } = setup();
+    const first = playGame(ANA, BRUNO);
+    const withNewPartner = playGame('device-carla-0000001', ANA);
+    expect(withNewPartner.some((id) => first.includes(id))).toBe(false);
+  });
+
+  it('keeps games of unrelated devices, or without a device id, independent', () => {
+    const { playGame, repository, service } = setup();
+    playGame(ANA, BRUNO);
+    const host = service.createRoom('Outra', undefined, 'device-outro-casal-01');
+    const room = service.authenticate(host.code, host.playerToken).room;
+    expect(repository.questionHistory(room.id).size).toBe(0);
+    const anonymous = service.createRoom('Sem id');
+    expect(repository.questionHistory(service.authenticate(anonymous.code, anonymous.playerToken).room.id).size).toBe(0);
+  });
+
+  it('ignores malformed device ids', () => {
+    const { service, repository } = setup();
+    const host = service.createRoom('Ana', undefined, "x'; DROP TABLE players; --");
+    const room = service.authenticate(host.code, host.playerToken).room;
+    expect(repository.questionHistory(room.id).size).toBe(0);
+  });
+});
+
 describe('persistence', () => {
   let dir: string | undefined;
   afterEach(() => {

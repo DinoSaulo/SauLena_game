@@ -52,12 +52,16 @@ export function createHttpApp({ roomService, roomRateLimitPerMinute, clientDistD
   });
 
   api.post('/rooms', roomLimiter, (req, res) => {
-    const session: RoomSessionResponse = roomService.createRoom(bodyField(req, 'name'), bodyField(req, 'mode'));
+    const session: RoomSessionResponse = roomService.createRoom(
+      bodyField(req, 'name'),
+      bodyField(req, 'mode'),
+      bodyField(req, 'deviceId'),
+    );
     res.status(201).json(session);
   });
 
   api.post('/rooms/:code/join', roomLimiter, (req, res) => {
-    const session: RoomSessionResponse = roomService.joinRoom(req.params.code, bodyField(req, 'name'));
+    const session: RoomSessionResponse = roomService.joinRoom(req.params.code, bodyField(req, 'name'), bodyField(req, 'deviceId'));
     res.status(201).json(session);
   });
 

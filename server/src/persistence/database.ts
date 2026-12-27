@@ -53,6 +53,14 @@ const MIGRATIONS: ReadonlyArray<{ version: number; sql: string }> = [
     // Rooms created before game modes existed get the standard mode.
     sql: `ALTER TABLE rooms ADD COLUMN mode TEXT NOT NULL DEFAULT 'equilibrado';`,
   },
+  {
+    version: 3,
+    // Anonymous device id per player: links a couple's games so questions are not repeated across rooms.
+    sql: `
+      ALTER TABLE players ADD COLUMN device_id TEXT;
+      CREATE INDEX players_device_id ON players (device_id);
+    `,
+  },
 ];
 
 export type Database = DatabaseSync;

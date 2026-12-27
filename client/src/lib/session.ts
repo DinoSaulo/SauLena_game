@@ -52,6 +52,25 @@ export function listSessions(): StoredSession[] {
 }
 
 const NAME_KEY = 'saulena:last-name';
+const DEVICE_KEY = 'saulena:device-id';
+
+/**
+ * Anonymous id of this browser. It lets the server remember which questions were
+ * already asked on this device, so new games avoid repeating them. It identifies
+ * nothing else and is created once per browser.
+ */
+export function deviceId(): string | undefined {
+  try {
+    const existing = localStorage.getItem(DEVICE_KEY);
+    if (existing) return existing;
+    const created = crypto.randomUUID();
+    localStorage.setItem(DEVICE_KEY, created);
+    return created;
+  } catch {
+    // Without storage (private mode, blocked cookies) the game works, just without cross-game memory.
+    return undefined;
+  }
+}
 
 export function rememberName(name: string): void {
   try {

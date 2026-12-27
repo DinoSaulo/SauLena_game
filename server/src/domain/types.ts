@@ -49,5 +49,8 @@ export interface GameProgress {
   currentQuestion: Question | null;
 }
 
+/** How often and how recently a couple has already been asked a question, keyed by question id. */
+export type QuestionHistory = ReadonlyMap<string, { timesSeen: number; lastSeenAt: string }>;
+
 /** Returns a number in [0, 1), like Math.random. Injected so tests are deterministic. */
 export type RandomSource = () => number;

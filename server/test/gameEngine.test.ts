@@ -140,6 +140,40 @@ describe('completeTurn', () => {
   });
 });
 
+describe('pickQuestion with the couple history', () => {
+  const ids = bank.getLevel(0).questions.map((q) => q.id); // L0-001 … L0-006
+  const seen = (entries: Array<[string, number, string]>) =>
+    new Map(entries.map(([id, timesSeen, lastSeenAt]) => [id, { timesSeen, lastSeenAt }]));
+
+  it('always prefers questions the couple has never seen', () => {
+    const history = seen(ids.slice(0, 5).map((id) => [id, 1, '2026-01-01T00:00:00Z']));
+    for (let i = 0; i < 30; i++) {
+      expect(pickQuestion(bank, 0, new Set(), seededRandom(i), history).id).toBe(ids[5]);
+    }
+  });
+
+  it('when everything was seen, picks among the least seen and longest ago', () => {
+    const history = seen([
+      [ids[0]!, 3, '2026-01-01T00:00:00Z'],
+      [ids[1]!, 1, '2026-06-01T00:00:00Z'],
+      [ids[2]!, 1, '2026-01-01T00:00:00Z'], // seen once, the longest ago
+      [ids[3]!, 1, '2026-05-01T00:00:00Z'],
+      [ids[4]!, 2, '2025-01-01T00:00:00Z'],
+      [ids[5]!, 1, '2026-07-01T00:00:00Z'],
+    ]);
+    // 4 questions were seen once; the oldest quarter of them is exactly one question.
+    for (let i = 0; i < 30; i++) {
+      expect(pickQuestion(bank, 0, new Set(), seededRandom(i), history).id).toBe(ids[2]);
+    }
+  });
+
+  it('still never repeats a question inside the same game', () => {
+    const history = seen(ids.map((id) => [id, 1, '2026-01-01T00:00:00Z']));
+    const used = new Set(ids.slice(0, 5));
+    expect(pickQuestion(bank, 0, used, seededRandom(), history).id).toBe(ids[5]);
+  });
+});
+
 describe('pickQuestion', () => {
   it('never returns a question already used in the game', () => {
     const level = bank.getLevel(0);

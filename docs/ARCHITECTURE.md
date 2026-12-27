@@ -74,7 +74,17 @@ sobe de nível quando a quota desse nível é atingida. A sala guarda o `id` do 
 v2); se um modo deixar de existir na configuração, a sala passa a usar o modo predefinido em vez de falhar.
 Só o lugar 0 (quem criou a sala) pode mudar o modo, e o `UPDATE` só se aplica enquanto a sala está `waiting`.
 
-## 10. Experiência
+## 10. Evitar repetições entre partidas
+
+Sem contas, a ligação entre as partidas de um casal faz-se por um identificador anónimo de dispositivo, criado no
+`localStorage` e enviado ao criar ou entrar numa sala (coluna `players.device_id`, migração v3, com índice). A
+consulta `questionHistory` junta as perguntas apresentadas em todas as outras salas onde jogou algum dos
+dispositivos da sala atual, com o número de vezes e a última data. `pickQuestion` sorteia entre as nunca vistas;
+quando já não há nenhuma, fica com as vistas menos vezes e sorteia no quarto mais antigo delas, para que a ordem
+não se torne previsível. O identificador é opcional e um valor inválido é ignorado: sem ele, o jogo funciona como
+antes, só sem memória entre partidas.
+
+## 11. Experiência
 
 - O tema visual acompanha a profundidade: os níveis vão de um coral solar (nível 0) até um azul noturno (nível 10).
 - Quem responde vê a pergunta desfocada (para a ouvir primeiro) e pode revelá-la, o que dá jeito em videochamadas.

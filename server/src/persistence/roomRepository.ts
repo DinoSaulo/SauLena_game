@@ -1,5 +1,5 @@
 import type { RoomStatus, Seat } from '@saulena/shared';
-import type { GameProgress } from '../domain/types.js';
+import type { GameProgress, QuestionHistory } from '../domain/types.js';
 import type { Database } from './database.js';
 
 export interface RoomRecord {
@@ -123,13 +123,40 @@ export class RoomRepository {
     return Number(result.changes) === 1;
   }
 
-  insertPlayer(player: PlayerRecord & { tokenHash: string; now: string }): void {
+  insertPlayer(player: PlayerRecord & { tokenHash: string; deviceId: string | null; now: string }): void {
     this.db
       .prepare(
-        `INSERT INTO players (id, room_id, seat, name, token_hash, created_at)
-         VALUES (?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO players (id, room_id, seat, name, token_hash, device_id, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?)`,
       )
-      .run(player.id, player.roomId, player.seat, player.name, player.tokenHash, player.now);
+      .run(player.id, player.roomId, player.seat, player.name, player.tokenHash, player.deviceId, player.now);
+  }
+
+  /**
+   * Questions shown in other games played on the devices of this room's players,
+   * with how many times and when they were last shown.
+   */
+  questionHistory(roomId: string): QuestionHistory {
+    const rows = this.db
+      .prepare(
+        `SELECT t.question_id, COUNT(*) AS times_seen, MAX(t.presented_at) AS last_seen_at
+           FROM turns t
+          WHERE t.room_id <> ?
+            AND t.room_id IN (
+              SELECT other.room_id
+                FROM players me
+                JOIN players other ON other.device_id = me.device_id
+               WHERE me.room_id = ? AND me.device_id IS NOT NULL
+            )
+          GROUP BY t.question_id`,
+      )
+      .all(roomId, roomId);
+    return new Map(
+      rows.map((row) => [
+        String(row.question_id),
+        { timesSeen: Number(row.times_seen), lastSeenAt: String(row.last_seen_at) },
+      ]),
+    );
   }
 
   listPlayers(roomId: string): PlayerRecord[] {

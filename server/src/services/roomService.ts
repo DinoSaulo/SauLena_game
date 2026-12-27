@@ -6,6 +6,7 @@ import {
   ROOM_CODE_LENGTH,
   ROOM_CODE_PATTERN,
   ROOM_OWNER_SEAT,
+  DEVICE_ID_PATTERN,
   normalizeRoomCode,
   type GameModesResponse,
   type GameStateView,
@@ -56,6 +57,11 @@ export function sanitizePlayerName(name: unknown): string {
   return cleaned;
 }
 
+/** The device id is optional and only improves question variety, so invalid values are ignored. */
+export function parseDeviceId(deviceId: unknown): string | null {
+  return typeof deviceId === 'string' && DEVICE_ID_PATTERN.test(deviceId) ? deviceId : null;
+}
+
 export function parseRoomCode(code: unknown): string {
   const normalized = typeof code === 'string' ? normalizeRoomCode(code) : '';
   if (!ROOM_CODE_PATTERN.test(normalized)) throw new GameError('ROOM_NOT_FOUND', 'Código de sala inválido.');
@@ -85,7 +91,7 @@ export class RoomService {
     return { defaultMode: this.modes.defaultMode.id, modes: this.modes.modes.map(toGameModeInfo) };
   }
 
-  createRoom(name: unknown, mode?: unknown): RoomSessionResponse {
+  createRoom(name: unknown, mode?: unknown, deviceId?: unknown): RoomSessionResponse {
     const playerName = sanitizePlayerName(name);
     const gameMode = mode === undefined || mode === null ? this.modes.defaultMode : this.parseMode(mode);
     return this.repository.transaction(() => {
@@ -93,11 +99,11 @@ export class RoomService {
       const roomId = randomUUID();
       const now = this.timestamp();
       this.repository.insertRoom({ id: roomId, code, mode: gameMode.id, now });
-      return { code, ...this.addPlayer(roomId, ROOM_OWNER_SEAT, playerName, now) };
+      return { code, ...this.addPlayer(roomId, ROOM_OWNER_SEAT, playerName, parseDeviceId(deviceId), now) };
     });
   }
 
-  joinRoom(rawCode: unknown, name: unknown): RoomSessionResponse {
+  joinRoom(rawCode: unknown, name: unknown, deviceId?: unknown): RoomSessionResponse {
     const code = parseRoomCode(rawCode);
     const playerName = sanitizePlayerName(name);
     return this.repository.transaction(() => {
@@ -109,7 +115,7 @@ export class RoomService {
       }
       const takenSeats = new Set(players.map((p) => p.seat));
       const seat: Seat = takenSeats.has(0) ? 1 : 0;
-      return { code, ...this.addPlayer(room.id, seat, playerName, this.timestamp()) };
+      return { code, ...this.addPlayer(room.id, seat, playerName, parseDeviceId(deviceId), this.timestamp()) };
     });
   }
 
@@ -148,6 +154,7 @@ export class RoomService {
         {
           playerCount: this.repository.listPlayers(roomId).length,
           usedQuestionIds: this.repository.usedQuestionIds(roomId),
+          questionHistory: this.repository.questionHistory(roomId),
         },
         this.bank,
         this.random,
@@ -167,6 +174,7 @@ export class RoomService {
           actorSeat,
           turnNumber,
           usedQuestionIds: this.repository.usedQuestionIds(roomId),
+          questionHistory: this.repository.questionHistory(roomId),
           mode: this.modes.resolve(room.mode),
         },
         this.bank,
@@ -250,9 +258,23 @@ export class RoomService {
     }
   }
 
-  private addPlayer(roomId: string, seat: Seat, name: string, now: string): Omit<RoomSessionResponse, 'code'> {
+  private addPlayer(
+    roomId: string,
+    seat: Seat,
+    name: string,
+    deviceId: string | null,
+    now: string,
+  ): Omit<RoomSessionResponse, 'code'> {
     const playerToken = randomBytes(32).toString('base64url');
-    this.repository.insertPlayer({ id: randomUUID(), roomId, seat, name, tokenHash: hashToken(playerToken), now });
+    this.repository.insertPlayer({
+      id: randomUUID(),
+      roomId,
+      seat,
+      name,
+      tokenHash: hashToken(playerToken),
+      deviceId,
+      now,
+    });
     return { seat, playerToken };
   }
 

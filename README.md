@@ -140,6 +140,11 @@ demasiado parecidas com qualquer pergunta do banco. Revê o diff antes de fazer 
   ecrãs desatualizados são rejeitados sem saltar perguntas.
 - O nível só sobe quando todas as perguntas previstas para ele foram concluídas; nenhum nível é saltado.
 - Nenhuma pergunta se repete na mesma partida (garantido também por uma restrição `UNIQUE` na base de dados).
+- **Entre partidas**, o jogo evita repetir perguntas ao mesmo casal. Cada navegador tem um identificador anónimo
+  (`saulena:device-id` no `localStorage`), e o servidor junta o histórico dos dois dispositivos da sala. Escolhe
+  primeiro perguntas que nenhum dos dois viu; só quando já viram todas as de um nível é que repete, começando
+  pelas vistas menos vezes e há mais tempo. Com 200 perguntas por nível, o modo Longo aguenta cerca de 33 partidas
+  sem repetições e o Rápido cerca de 100.
 - Se o navegador for fechado ou a ligação cair, o progresso fica guardado. Ao voltar, o jogador recupera a sessão
   automaticamente, e o parceiro vê o estado da ligação em tempo real.
 - Ao concluir os 11 níveis aparece um ecrã especial com o histórico completo da partida.
