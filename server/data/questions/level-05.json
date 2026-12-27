@@ -1,0 +1,407 @@
+{
+  "level": 5,
+  "title": "Futuro e expectativas",
+  "description": "Sonhos, planos e o que esperam viver daqui em diante.",
+  "questions": [
+    {
+      "id": "L5-001",
+      "text": "Onde nos vês daqui a cinco anos?"
+    },
+    {
+      "id": "L5-002",
+      "text": "Que tipo de casa imaginas para nós no futuro?"
+    },
+    {
+      "id": "L5-003",
+      "text": "Que sonho teu gostavas que eu te ajudasse a realizar?"
+    },
+    {
+      "id": "L5-004",
+      "text": "Que lugar do mundo queres mesmo conhecer comigo nos próximos dez anos?"
+    },
+    {
+      "id": "L5-005",
+      "text": "Como imaginas um dia normal nosso daqui a dez anos?"
+    },
+    {
+      "id": "L5-006",
+      "text": "Que objetivo podíamos ter como casal para o próximo ano?"
+    },
+    {
+      "id": "L5-007",
+      "text": "O que gostavas de ter conquistado profissionalmente daqui a cinco anos?"
+    },
+    {
+      "id": "L5-008",
+      "text": "Como imaginas a nossa velhice juntos?"
+    },
+    {
+      "id": "L5-009",
+      "text": "Que experiência queres muito viver comigo e ainda não vivemos?"
+    },
+    {
+      "id": "L5-010",
+      "text": "Em que cidade te imaginas a viver a longo prazo?"
+    },
+    {
+      "id": "L5-011",
+      "text": "Com que tipo de rotina sonhas para quando a vida estiver mais estável?"
+    },
+    {
+      "id": "L5-012",
+      "text": "O que esperas que nunca mude entre nós com o passar dos anos?"
+    },
+    {
+      "id": "L5-013",
+      "text": "Que passatempo gostavas que começássemos juntos no futuro?"
+    },
+    {
+      "id": "L5-014",
+      "text": "O que te entusiasma mais quando pensas no nosso futuro?"
+    },
+    {
+      "id": "L5-015",
+      "text": "E o que te traz mais apreensão quando pensas no nosso futuro?"
+    },
+    {
+      "id": "L5-016",
+      "text": "Como imaginas as nossas férias ideais daqui a alguns anos?"
+    },
+    {
+      "id": "L5-017",
+      "text": "Que tradição gostavas de começar comigo e manter para a vida toda?"
+    },
+    {
+      "id": "L5-018",
+      "text": "Que tipo de pessoa esperas vir a ser nos próximos anos?"
+    },
+    {
+      "id": "L5-019",
+      "text": "Como gostavas que estivéssemos financeiramente daqui a cinco anos?"
+    },
+    {
+      "id": "L5-020",
+      "text": "Que grande projeto gostavas de construir comigo?"
+    },
+    {
+      "id": "L5-021",
+      "text": "Como imaginas os nossos fins de semana quando tivermos mais tempo livre?"
+    },
+    {
+      "id": "L5-022",
+      "text": "Se tudo correr bem, como seria o nosso próximo ano?"
+    },
+    {
+      "id": "L5-023",
+      "text": "O que gostavas de aprender nos próximos anos?"
+    },
+    {
+      "id": "L5-024",
+      "text": "Que mudança de vida tens vontade de fazer, mesmo que pareça distante?"
+    },
+    {
+      "id": "L5-025",
+      "text": "Como gostavas que fosse a nossa relação com as nossas famílias no futuro?"
+    },
+    {
+      "id": "L5-026",
+      "text": "Que tipo de amizades esperas que cultivemos como casal?"
+    },
+    {
+      "id": "L5-027",
+      "text": "Que tipo de casal queres que sejamos daqui a vinte anos?"
+    },
+    {
+      "id": "L5-028",
+      "text": "Que viagem de sonho queres que planeemos com calma?"
+    },
+    {
+      "id": "L5-029",
+      "text": "Como nos imaginas a celebrar bodas de muitos anos?"
+    },
+    {
+      "id": "L5-030",
+      "text": "Em que gostavas de estar a trabalhar quando tiveres mais idade?"
+    },
+    {
+      "id": "L5-031",
+      "text": "O que queres que façamos antes de termos mais responsabilidades?"
+    },
+    {
+      "id": "L5-032",
+      "text": "O que gostavas de mudar na nossa rotina nos próximos meses?"
+    },
+    {
+      "id": "L5-033",
+      "text": "Como seria a tua reforma ideal?"
+    },
+    {
+      "id": "L5-034",
+      "text": "Que hábitos saudáveis gostavas que criássemos juntos?"
+    },
+    {
+      "id": "L5-035",
+      "text": "Como imaginas a nossa vida debaixo do mesmo teto daqui a alguns anos?"
+    },
+    {
+      "id": "L5-036",
+      "text": "Que animais de estimação imaginas na nossa casa no futuro?"
+    },
+    {
+      "id": "L5-037",
+      "text": "Que tipo de vizinhança imaginas para nós?"
+    },
+    {
+      "id": "L5-038",
+      "text": "Que conquista nossa mais queres celebrar no futuro?"
+    },
+    {
+      "id": "L5-039",
+      "text": "Como gostavas que lidássemos com as mudanças que a vida nos vai trazer?"
+    },
+    {
+      "id": "L5-040",
+      "text": "Que planos tens que ainda não me contaste?"
+    },
+    {
+      "id": "L5-041",
+      "text": "Como imaginas a nossa maneira de passar o Natal e a passagem de ano no futuro?"
+    },
+    {
+      "id": "L5-042",
+      "text": "Se pudéssemos tirar um ano sabático, o que gostavas de fazer?"
+    },
+    {
+      "id": "L5-043",
+      "text": "Que tipo de legado gostavas de deixar como casal?"
+    },
+    {
+      "id": "L5-044",
+      "text": "O que esperas que ainda venhamos a descobrir um sobre o outro?"
+    },
+    {
+      "id": "L5-045",
+      "text": "Que tipo de lar queres que os nossos amigos sintam quando nos visitarem?"
+    },
+    {
+      "id": "L5-046",
+      "text": "Que medo sobre o futuro gostavas de partilhar comigo?"
+    },
+    {
+      "id": "L5-047",
+      "text": "Que tipo de equilíbrio entre trabalho e vida pessoal queres ter?"
+    },
+    {
+      "id": "L5-048",
+      "text": "Que coisas queres que façamos enquanto ainda temos energia de sobra?"
+    },
+    {
+      "id": "L5-049",
+      "text": "O que imaginas que vamos achar engraçado sobre nós próprios daqui a dez anos?"
+    },
+    {
+      "id": "L5-050",
+      "text": "Que canto da nossa futura casa já imaginas como o teu preferido?"
+    },
+    {
+      "id": "L5-051",
+      "text": "Como gostavas de celebrar os nossos próximos aniversários de namoro?"
+    },
+    {
+      "id": "L5-052",
+      "text": "Que tipo de desafio achas que ainda vamos enfrentar juntos?"
+    },
+    {
+      "id": "L5-053",
+      "text": "Que lugar gostavas de revisitar comigo daqui a muitos anos?"
+    },
+    {
+      "id": "L5-054",
+      "text": "Que tipo de liberdade queres ter no futuro?"
+    },
+    {
+      "id": "L5-055",
+      "text": "Qual seria o teu trabalho de sonho se o dinheiro não importasse?"
+    },
+    {
+      "id": "L5-056",
+      "text": "Como imaginas a decoração da nossa casa ideal?"
+    },
+    {
+      "id": "L5-057",
+      "text": "O que esperas que nunca deixemos de fazer, mesmo com a correria?"
+    },
+    {
+      "id": "L5-058",
+      "text": "Qual seria a primeira coisa que farias se ganhássemos muito dinheiro?"
+    },
+    {
+      "id": "L5-059",
+      "text": "Que tipo de vida simples gostavas de ter comigo?"
+    },
+    {
+      "id": "L5-060",
+      "text": "Que sonho antigo teu ainda queres tentar realizar?"
+    },
+    {
+      "id": "L5-061",
+      "text": "O que imaginas que vai ser mais difícil de conciliar no nosso futuro?"
+    },
+    {
+      "id": "L5-062",
+      "text": "Que experiências queres que tenhamos antes de envelhecer?"
+    },
+    {
+      "id": "L5-063",
+      "text": "Que hábito meu esperas que eu mantenha para sempre?"
+    },
+    {
+      "id": "L5-064",
+      "text": "Como gostavas que cuidássemos dos nossos pais quando envelhecerem?"
+    },
+    {
+      "id": "L5-065",
+      "text": "Em que país viverias comigo durante pelo menos um ano?"
+    },
+    {
+      "id": "L5-066",
+      "text": "De que tipo de comunidade gostavas que fizéssemos parte?"
+    },
+    {
+      "id": "L5-067",
+      "text": "Que tipo de planeamento achas que precisamos de fazer juntos?"
+    },
+    {
+      "id": "L5-068",
+      "text": "Como seria o teu aniversário perfeito daqui a cinco anos?"
+    },
+    {
+      "id": "L5-069",
+      "text": "Que coisa queres construir com as tuas próprias mãos no futuro?"
+    },
+    {
+      "id": "L5-070",
+      "text": "Que tipo de estabilidade precisas de sentir para estares em paz com o futuro?"
+    },
+    {
+      "id": "L5-071",
+      "text": "Que cidade achas que combina com a vida que queremos ter?"
+    },
+    {
+      "id": "L5-072",
+      "text": "Que expectativa sobre o futuro achas que partilhamos?"
+    },
+    {
+      "id": "L5-073",
+      "text": "E que expectativa sobre o futuro achas que ainda precisamos de alinhar?"
+    },
+    {
+      "id": "L5-074",
+      "text": "Como nos imaginas a lidar com as saudades se um dia tivermos de viver longe um do outro?"
+    },
+    {
+      "id": "L5-075",
+      "text": "Que lugar da natureza gostavas que fosse o nosso refúgio?"
+    },
+    {
+      "id": "L5-076",
+      "text": "Que tipo de memórias queres colecionar comigo nos próximos anos?"
+    },
+    {
+      "id": "L5-077",
+      "text": "O que esperas aprender comigo no futuro?"
+    },
+    {
+      "id": "L5-078",
+      "text": "Como imaginas as nossas manhãs quando tivermos mais idade?"
+    },
+    {
+      "id": "L5-079",
+      "text": "Que pequeno luxo gostavas de ter na nossa vida futura?"
+    },
+    {
+      "id": "L5-080",
+      "text": "Que objetivo pessoal teu queres que eu acompanhe de perto?"
+    },
+    {
+      "id": "L5-081",
+      "text": "Que tipo de festa imaginas para celebrar algo muito importante para nós?"
+    },
+    {
+      "id": "L5-082",
+      "text": "O que gostavas que estivéssemos a fazer num domingo daqui a vinte anos?"
+    },
+    {
+      "id": "L5-083",
+      "text": "Que plano nosso achas que tem de sair do papel em breve?"
+    },
+    {
+      "id": "L5-084",
+      "text": "Que tipo de risco aceitarias correr comigo pelo nosso futuro?"
+    },
+    {
+      "id": "L5-085",
+      "text": "De que precisas para sentir que a tua vida está realizada daqui a alguns anos?"
+    },
+    {
+      "id": "L5-086",
+      "text": "Que tipo de relação queres que tenhamos com o dinheiro?"
+    },
+    {
+      "id": "L5-087",
+      "text": "Que fase da vida mais queres viver comigo?"
+    },
+    {
+      "id": "L5-088",
+      "text": "Como imaginas a nossa casa num dia de festa cheia de gente?"
+    },
+    {
+      "id": "L5-089",
+      "text": "O que queres deixar para trás antes de entrar na próxima fase da vida?"
+    },
+    {
+      "id": "L5-090",
+      "text": "Que livro, curso ou experiência gostavas de fazer comigo no futuro?"
+    },
+    {
+      "id": "L5-091",
+      "text": "Como gostavas que fosse a nossa rotina de cuidados com a saúde no futuro?"
+    },
+    {
+      "id": "L5-092",
+      "text": "O que achas que vamos valorizar mais com o tempo?"
+    },
+    {
+      "id": "L5-093",
+      "text": "Que tipo de viagem queres fazer quando estivermos na reforma?"
+    },
+    {
+      "id": "L5-094",
+      "text": "De que esperas que nunca tenhamos de abdicar?"
+    },
+    {
+      "id": "L5-095",
+      "text": "Qual é a primeira coisa que te imaginas a fazer comigo quando realizarmos um grande sonho?"
+    },
+    {
+      "id": "L5-096",
+      "text": "Que coisa queres que prometamos tentar no próximo ano?"
+    },
+    {
+      "id": "L5-097",
+      "text": "Que tipo de vida imaginas que teremos quando todos os planos atuais estiverem cumpridos?"
+    },
+    {
+      "id": "L5-098",
+      "text": "Que cheiro, som ou imagem associas ao nosso futuro ideal?"
+    },
+    {
+      "id": "L5-099",
+      "text": "Que parte do futuro queres descobrir comigo sem planear demasiado?"
+    },
+    {
+      "id": "L5-100",
+      "text": "Que história esperas estar a contar sobre nós daqui a trinta anos?"
+    }
+  ]
+}

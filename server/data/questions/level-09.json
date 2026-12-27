@@ -1,0 +1,407 @@
+{
+  "level": 9,
+  "title": "Compromisso e vida a dois",
+  "description": "Compromisso, casamento, responsabilidades e decisões importantes.",
+  "questions": [
+    {
+      "id": "L9-001",
+      "text": "O que significa para ti o casamento que o namoro não significa?"
+    },
+    {
+      "id": "L9-002",
+      "text": "O que significa compromisso para ti no dia a dia, e não só nas datas importantes?"
+    },
+    {
+      "id": "L9-003",
+      "text": "Como imaginas a divisão das tarefas e responsabilidades numa vida a dois?"
+    },
+    {
+      "id": "L9-004",
+      "text": "O que achas que tem de estar claro entre nós antes de darmos um passo maior?"
+    },
+    {
+      "id": "L9-005",
+      "text": "Como gostavas que organizássemos o dinheiro quando partilharmos a vida?"
+    },
+    {
+      "id": "L9-006",
+      "text": "Queres ter filhos? Como imaginas isso, e o que te assusta nessa ideia?"
+    },
+    {
+      "id": "L9-007",
+      "text": "Que tipo de pais imaginas que seríamos, ou que tipo de família sem filhos formaríamos?"
+    },
+    {
+      "id": "L9-008",
+      "text": "Que valores gostavas de passar a uma família nossa?"
+    },
+    {
+      "id": "L9-009",
+      "text": "O que esperas de mim nos momentos em que a vida ficar muito pesada?"
+    },
+    {
+      "id": "L9-010",
+      "text": "Como nos imaginas a tomar decisões importantes juntos?"
+    },
+    {
+      "id": "L9-011",
+      "text": "O que achas que nunca pode faltar num casamento?"
+    },
+    {
+      "id": "L9-012",
+      "text": "O que te assusta em comprometeres-te para a vida toda?"
+    },
+    {
+      "id": "L9-013",
+      "text": "O que achas que precisa de mudar em ti para construirmos uma vida juntos?"
+    },
+    {
+      "id": "L9-014",
+      "text": "Como gostavas que fosse a nossa relação com as nossas famílias depois de um compromisso maior?"
+    },
+    {
+      "id": "L9-015",
+      "text": "Que tipo de casamento viste de perto e não queres repetir?"
+    },
+    {
+      "id": "L9-016",
+      "text": "Que casamento admiras e porquê?"
+    },
+    {
+      "id": "L9-017",
+      "text": "Como nos imaginas a cuidar um do outro na doença?"
+    },
+    {
+      "id": "L9-018",
+      "text": "O que significa para ti estar comigo na saúde e na doença?"
+    },
+    {
+      "id": "L9-019",
+      "text": "Em que lugar imaginas a nossa vida a acontecer a longo prazo, e o que te faria mudar de ideias?"
+    },
+    {
+      "id": "L9-020",
+      "text": "O que achas que devemos combinar sobre carreiras e sacrifícios profissionais?"
+    },
+    {
+      "id": "L9-021",
+      "text": "Se um de nós recebesse uma proposta de trabalho noutro país, como decidiríamos?"
+    },
+    {
+      "id": "L9-022",
+      "text": "Como imaginas o funcionamento da nossa casa em termos de rotinas e regras?"
+    },
+    {
+      "id": "L9-023",
+      "text": "O que achas de termos conta conjunta, contas separadas ou um meio-termo?"
+    },
+    {
+      "id": "L9-024",
+      "text": "Que tipo de cerimónia ou celebração faria sentido para ti, se fizesse?"
+    },
+    {
+      "id": "L9-025",
+      "text": "Que promessa terias a certeza de conseguir cumprir comigo?"
+    },
+    {
+      "id": "L9-026",
+      "text": "O que esperas que façamos quando um de nós deixar de sentir a mesma paixão?"
+    },
+    {
+      "id": "L9-027",
+      "text": "Como devíamos lidar com crises sérias: só os dois, com a ajuda de amigos ou com terapia?"
+    },
+    {
+      "id": "L9-028",
+      "text": "O que achas que torna uma família forte?"
+    },
+    {
+      "id": "L9-029",
+      "text": "Como gostavas de educar uma criança em relação a limites e liberdade?"
+    },
+    {
+      "id": "L9-030",
+      "text": "Que tradições das nossas famílias queres manter, e quais queres deixar para trás?"
+    },
+    {
+      "id": "L9-031",
+      "text": "O que achas que um casal deve priorizar quando o dinheiro aperta?"
+    },
+    {
+      "id": "L9-032",
+      "text": "Como nos imaginas a cuidar dos nossos pais se precisarem?"
+    },
+    {
+      "id": "L9-033",
+      "text": "Qual é a tua maior expectativa sobre a vida a dois que talvez eu não conheça?"
+    },
+    {
+      "id": "L9-034",
+      "text": "O que consideras inegociável numa vida partilhada?"
+    },
+    {
+      "id": "L9-035",
+      "text": "Que papel queres que a religião ou a espiritualidade tenham na nossa família?"
+    },
+    {
+      "id": "L9-036",
+      "text": "Como achas que devemos lidar com dívidas, investimentos e grandes compras?"
+    },
+    {
+      "id": "L9-037",
+      "text": "O que entendes por parceria quando um ganha mais do que o outro?"
+    },
+    {
+      "id": "L9-038",
+      "text": "De que tipo de espaço individual precisas, mesmo vivendo juntos?"
+    },
+    {
+      "id": "L9-039",
+      "text": "O que achas que vai ser mais difícil na nossa convivência a longo prazo?"
+    },
+    {
+      "id": "L9-040",
+      "text": "Como imaginas a nossa vida sexual e afetiva ao longo dos anos?"
+    },
+    {
+      "id": "L9-041",
+      "text": "Que decisões achas que devem ser sempre tomadas a dois?"
+    },
+    {
+      "id": "L9-042",
+      "text": "O que esperas de mim como companhia de vida que ainda não disseste?"
+    },
+    {
+      "id": "L9-043",
+      "text": "Como queres que lidemos com a interferência de outras pessoas na nossa relação?"
+    },
+    {
+      "id": "L9-044",
+      "text": "O que achas que tem de existir para recomeçarmos depois de uma quebra de confiança?"
+    },
+    {
+      "id": "L9-045",
+      "text": "O que significa para ti construir um património juntos?"
+    },
+    {
+      "id": "L9-046",
+      "text": "O que achas que vai fortalecer o nosso compromisso com o tempo?"
+    },
+    {
+      "id": "L9-047",
+      "text": "Que tipo de rotina de casal queres proteger, mesmo com filhos, trabalho ou outras exigências?"
+    },
+    {
+      "id": "L9-048",
+      "text": "O que farias se sentisses que nos estamos a afastar depois de anos juntos?"
+    },
+    {
+      "id": "L9-049",
+      "text": "O que achas que precisamos de aprender antes de assumirmos mais responsabilidades juntos?"
+    },
+    {
+      "id": "L9-050",
+      "text": "Como imaginas dividir as tarefas da casa quando um de nós estiver com excesso de trabalho?"
+    },
+    {
+      "id": "L9-051",
+      "text": "Quanto tempo achas que um casal se deve conhecer antes de dar grandes passos?"
+    },
+    {
+      "id": "L9-052",
+      "text": "O que significa para ti ser uma família, mesmo antes de ter filhos?"
+    },
+    {
+      "id": "L9-053",
+      "text": "Que tipo de lar queres que os nossos filhos, sobrinhos ou afilhados recordem?"
+    },
+    {
+      "id": "L9-054",
+      "text": "Como imaginas a nossa vida se não pudermos ter filhos, caso os queiramos?"
+    },
+    {
+      "id": "L9-055",
+      "text": "O que achas da adoção?"
+    },
+    {
+      "id": "L9-056",
+      "text": "Como achas que devemos lidar com as nossas diferenças religiosas, políticas ou culturais?"
+    },
+    {
+      "id": "L9-057",
+      "text": "O que precisarias de ver em nós para teres a certeza de que é o momento certo para a próxima fase?"
+    },
+    {
+      "id": "L9-058",
+      "text": "O que te faz ter vontade de construir uma vida comigo?"
+    },
+    {
+      "id": "L9-059",
+      "text": "Como gostavas que celebrássemos os anos de compromisso?"
+    },
+    {
+      "id": "L9-060",
+      "text": "O que achas que significa ser leal numa vida a dois?"
+    },
+    {
+      "id": "L9-061",
+      "text": "Que tipo de acordo devíamos ter sobre redes sociais e privacidade?"
+    },
+    {
+      "id": "L9-062",
+      "text": "O que achas de vivermos perto ou longe das nossas famílias?"
+    },
+    {
+      "id": "L9-063",
+      "text": "Como nos imaginas a decidir mudanças de cidade ou de casa?"
+    },
+    {
+      "id": "L9-064",
+      "text": "O que achas que é responsabilidade de cada um e o que é responsabilidade do casal?"
+    },
+    {
+      "id": "L9-065",
+      "text": "Como devíamos cuidar da relação para não se tornar apenas uma parceria de tarefas?"
+    },
+    {
+      "id": "L9-066",
+      "text": "O que achas que é preciso para um casamento durar e continuar feliz?"
+    },
+    {
+      "id": "L9-067",
+      "text": "O que temes perder de ti ao assumires um compromisso maior?"
+    },
+    {
+      "id": "L9-068",
+      "text": "O que ganharias ao assumir um compromisso maior comigo?"
+    },
+    {
+      "id": "L9-069",
+      "text": "Que tipo de apoio esperas durante uma mudança de carreira?"
+    },
+    {
+      "id": "L9-070",
+      "text": "Como imaginas o nosso orçamento ideal: quanto para viver, poupar e aproveitar?"
+    },
+    {
+      "id": "L9-071",
+      "text": "O que achas que devemos fazer quando discordarmos sobre algo muito importante?"
+    },
+    {
+      "id": "L9-072",
+      "text": "Que tipo de exemplo de casal queres que sejamos para as pessoas à nossa volta?"
+    },
+    {
+      "id": "L9-073",
+      "text": "O que imaginas que vai ser mais bonito em envelhecer comigo?"
+    },
+    {
+      "id": "L9-074",
+      "text": "O que significa, para ti, escolher alguém todos os dias?"
+    },
+    {
+      "id": "L9-075",
+      "text": "O que esperas que prometamos um ao outro, com ou sem papel assinado?"
+    },
+    {
+      "id": "L9-076",
+      "text": "Que conversas achas que um casal deve ter antes de casar ou de ir viver junto?"
+    },
+    {
+      "id": "L9-077",
+      "text": "Como imaginas a divisão das épocas festivas entre as nossas famílias?"
+    },
+    {
+      "id": "L9-078",
+      "text": "O que achas de fazermos terapia de casal preventiva, antes de existir um problema?"
+    },
+    {
+      "id": "L9-079",
+      "text": "Que tipo de liberdade queres manter dentro do compromisso?"
+    },
+    {
+      "id": "L9-080",
+      "text": "O que achas que nos prepara melhor para os desafios de uma vida longa juntos?"
+    },
+    {
+      "id": "L9-081",
+      "text": "Que responsabilidade sentes que já assumiste por nós os dois?"
+    },
+    {
+      "id": "L9-082",
+      "text": "O que achas que tem de ser dito em voz alta antes de qualquer grande compromisso?"
+    },
+    {
+      "id": "L9-083",
+      "text": "Que casa devíamos construir primeiro: a física ou a emocional?"
+    },
+    {
+      "id": "L9-084",
+      "text": "Qual é a tua maior dúvida sobre construir uma vida comigo?"
+    },
+    {
+      "id": "L9-085",
+      "text": "O que te dá mais segurança na ideia de partilhar a vida comigo?"
+    },
+    {
+      "id": "L9-086",
+      "text": "Como nos imaginas a lidar juntos com uma grande perda?"
+    },
+    {
+      "id": "L9-087",
+      "text": "O que gostavas que fosse a regra de ouro da nossa casa?"
+    },
+    {
+      "id": "L9-088",
+      "text": "Como imaginas a nossa relação depois de os filhos, se os tivermos, saírem de casa?"
+    },
+    {
+      "id": "L9-089",
+      "text": "O que achas que significa partilhar a vida, e não só a casa?"
+    },
+    {
+      "id": "L9-090",
+      "text": "Que parte da tua independência é mais importante preservar?"
+    },
+    {
+      "id": "L9-091",
+      "text": "O que esperas de mim quando estiveres a passar por uma fase difícil e longa?"
+    },
+    {
+      "id": "L9-092",
+      "text": "Que tipo de pedido de casamento, ou de compromisso, combinaria connosco?"
+    },
+    {
+      "id": "L9-093",
+      "text": "O que achas que nunca devemos deixar de fazer depois do casamento?"
+    },
+    {
+      "id": "L9-094",
+      "text": "Como queres que lidemos com o cansaço e a rotina de uma vida longa juntos?"
+    },
+    {
+      "id": "L9-095",
+      "text": "O que achas que significa honrar um compromisso quando ele se torna difícil?"
+    },
+    {
+      "id": "L9-096",
+      "text": "Que expectativas sobre o casamento herdaste da tua família e queres rever?"
+    },
+    {
+      "id": "L9-097",
+      "text": "O que precisas de sentir para dizer sim a uma vida inteira com alguém?"
+    },
+    {
+      "id": "L9-098",
+      "text": "Que tipo de vida a dois te faria acordar feliz mesmo nos dias normais?"
+    },
+    {
+      "id": "L9-099",
+      "text": "O que gostavas que escrevêssemos num acordo de casal feito à mão?"
+    },
+    {
+      "id": "L9-100",
+      "text": "Porque é que escolherias construir uma vida comigo?"
+    }
+  ]
+}

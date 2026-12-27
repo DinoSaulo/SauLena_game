@@ -1,0 +1,407 @@
+{
+  "level": 7,
+  "title": "Conversas difíceis",
+  "description": "Honestidade, vulnerabilidade e assuntos que merecem ser falados.",
+  "questions": [
+    {
+      "id": "L7-001",
+      "text": "Há alguma coisa que eu fiz que te magoa ou te magoou e que eu não sei?"
+    },
+    {
+      "id": "L7-002",
+      "text": "Há algum assunto que evitas falar comigo? Porquê?"
+    },
+    {
+      "id": "L7-003",
+      "text": "Qual é a crítica que tens sobre mim e ainda não tiveste coragem de dizer?"
+    },
+    {
+      "id": "L7-004",
+      "text": "O que sentes que eu devia ter feito de forma diferente na nossa última grande discussão?"
+    },
+    {
+      "id": "L7-005",
+      "text": "Há alguma promessa minha que sentes que eu não cumpri?"
+    },
+    {
+      "id": "L7-006",
+      "text": "Em que momento sentiste que não te dei o apoio de que precisavas?"
+    },
+    {
+      "id": "L7-007",
+      "text": "O que gostavas que eu deixasse de fazer, mesmo que pareça pequeno?"
+    },
+    {
+      "id": "L7-008",
+      "text": "Há algum ressentimento que ainda guardas da nossa relação?"
+    },
+    {
+      "id": "L7-009",
+      "text": "Qual é a conversa que andamos sempre a adiar e que tem de acontecer?"
+    },
+    {
+      "id": "L7-010",
+      "text": "Há alguma coisa sobre o teu passado que gostavas de me contar e ainda não contaste?"
+    },
+    {
+      "id": "L7-011",
+      "text": "Em que situação sentiste que não te levei a sério?"
+    },
+    {
+      "id": "L7-012",
+      "text": "Há alguma coisa que fazes só para evitar conflitos comigo?"
+    },
+    {
+      "id": "L7-013",
+      "text": "O que te incomoda na forma como lido com as nossas discussões?"
+    },
+    {
+      "id": "L7-014",
+      "text": "Em que sentes que eu cometo injustiças contigo?"
+    },
+    {
+      "id": "L7-015",
+      "text": "Há alguma coisa que precisas de me perdoar e ainda não conseguiste?"
+    },
+    {
+      "id": "L7-016",
+      "text": "Há alguma coisa pela qual sentes que precisas de me pedir perdão?"
+    },
+    {
+      "id": "L7-017",
+      "text": "Em que sentes que mudei para pior?"
+    },
+    {
+      "id": "L7-018",
+      "text": "Há algum comportamento meu com outras pessoas que te incomoda?"
+    },
+    {
+      "id": "L7-019",
+      "text": "Qual é o teu maior medo em relação à nossa relação hoje?"
+    },
+    {
+      "id": "L7-020",
+      "text": "Do que sentes falta do início da nossa relação?"
+    },
+    {
+      "id": "L7-021",
+      "text": "Há algum desejo teu que sentes que eu não tenho em conta?"
+    },
+    {
+      "id": "L7-022",
+      "text": "Em que momento sentiste ciúmes e não me contaste?"
+    },
+    {
+      "id": "L7-023",
+      "text": "Qual é a coisa que eu digo que te magoa mais do que imagino?"
+    },
+    {
+      "id": "L7-024",
+      "text": "O que gostavas que combinássemos para discutirmos de uma forma mais justa?"
+    },
+    {
+      "id": "L7-025",
+      "text": "Há alguma decisão nossa de que te arrependas?"
+    },
+    {
+      "id": "L7-026",
+      "text": "Há alguma coisa que sentes que tens de fingir na nossa relação?"
+    },
+    {
+      "id": "L7-027",
+      "text": "Em que sentes que te anulas por mim?"
+    },
+    {
+      "id": "L7-028",
+      "text": "O que precisas que eu perceba sobre a tua forma de reagir quando estás com raiva?"
+    },
+    {
+      "id": "L7-029",
+      "text": "Há alguma coisa na minha família que te incomoda e que nunca disseste?"
+    },
+    {
+      "id": "L7-030",
+      "text": "Há alguma coisa nos meus amigos que te deixa desconfortável?"
+    },
+    {
+      "id": "L7-031",
+      "text": "Em que aspeto sentes que há desequilíbrio na nossa relação?"
+    },
+    {
+      "id": "L7-032",
+      "text": "Que expectativa tua não estou a conseguir corresponder?"
+    },
+    {
+      "id": "L7-033",
+      "text": "O que achas que eu faço que te afasta de mim?"
+    },
+    {
+      "id": "L7-034",
+      "text": "Há alguma mentira, mesmo pequena, que gostavas de esclarecer?"
+    },
+    {
+      "id": "L7-035",
+      "text": "Que limite teu sentes que eu já ultrapassei?"
+    },
+    {
+      "id": "L7-036",
+      "text": "O que achas que eu não quero ouvir, mas precisa de ser dito?"
+    },
+    {
+      "id": "L7-037",
+      "text": "Há alguma coisa que não tens coragem de me pedir?"
+    },
+    {
+      "id": "L7-038",
+      "text": "Em que sentes que te exijo demasiado?"
+    },
+    {
+      "id": "L7-039",
+      "text": "Em que sentes que te exijo de menos, ou deixo de me importar?"
+    },
+    {
+      "id": "L7-040",
+      "text": "O que sentes quando dou prioridade a outras coisas em vez de nós?"
+    },
+    {
+      "id": "L7-041",
+      "text": "Qual foi a frase minha numa discussão que nunca esqueceste?"
+    },
+    {
+      "id": "L7-042",
+      "text": "Há alguma coisa sobre a nossa intimidade que gostavas de mudar ou conversar?"
+    },
+    {
+      "id": "L7-043",
+      "text": "O que achas que nos impede de resolver certos problemas de uma vez por todas?"
+    },
+    {
+      "id": "L7-044",
+      "text": "Há algum padrão de discussão que repetimos e que gostavas de quebrar?"
+    },
+    {
+      "id": "L7-045",
+      "text": "Como te sentes quando evito admitir que errei?"
+    },
+    {
+      "id": "L7-046",
+      "text": "Em que sentes que precisas de te defender de mim?"
+    },
+    {
+      "id": "L7-047",
+      "text": "O que achas que eu te escondo, mesmo sem querer?"
+    },
+    {
+      "id": "L7-048",
+      "text": "Há alguma situação em que sentiste que não te respeitei?"
+    },
+    {
+      "id": "L7-049",
+      "text": "O que gostavas de me pedir para mudar, se tivesses a certeza de que eu não ficaria magoado ou magoada?"
+    },
+    {
+      "id": "L7-050",
+      "text": "Há algum assunto sobre dinheiro que te preocupa na nossa relação?"
+    },
+    {
+      "id": "L7-051",
+      "text": "Em que momento pensaste em desistir de nós?"
+    },
+    {
+      "id": "L7-052",
+      "text": "O que te fez continuar quando pensaste em desistir?"
+    },
+    {
+      "id": "L7-053",
+      "text": "Há alguma coisa que me contaste e sentes que eu não dei a devida importância?"
+    },
+    {
+      "id": "L7-054",
+      "text": "O que sentes que eu desvalorizo nos teus sentimentos?"
+    },
+    {
+      "id": "L7-055",
+      "text": "Qual é a parte da nossa rotina que te sufoca um bocadinho?"
+    },
+    {
+      "id": "L7-056",
+      "text": "Há alguma diferença entre nós que achas difícil de aceitar?"
+    },
+    {
+      "id": "L7-057",
+      "text": "Há alguma coisa que sentes que só tu fazes pela relação?"
+    },
+    {
+      "id": "L7-058",
+      "text": "O que achas que eu devia aprender a dar-te sem tu pedires?"
+    },
+    {
+      "id": "L7-059",
+      "text": "O que sentes quando brinco com assuntos que são sérios para ti?"
+    },
+    {
+      "id": "L7-060",
+      "text": "Há alguma coisa na nossa relação que aceitas, mas com que não concordas?"
+    },
+    {
+      "id": "L7-061",
+      "text": "Que tipo de comentário meu te causa insegurança?"
+    },
+    {
+      "id": "L7-062",
+      "text": "Que conversa difícil gostavas de ter comigo, mas com mais calma?"
+    },
+    {
+      "id": "L7-063",
+      "text": "Há alguma coisa que pensas sobre nós e tens medo de admitir em voz alta?"
+    },
+    {
+      "id": "L7-064",
+      "text": "Em que sentes que eu não confio em ti?"
+    },
+    {
+      "id": "L7-065",
+      "text": "Em que sentes que tu não confias totalmente em mim?"
+    },
+    {
+      "id": "L7-066",
+      "text": "O que precisas que eu faça para reconstruir a confiança que se abalou entre nós?"
+    },
+    {
+      "id": "L7-067",
+      "text": "Há alguma coisa que me pediste muitas vezes e te cansaste de pedir?"
+    },
+    {
+      "id": "L7-068",
+      "text": "Qual é o assunto em que sentes que nunca vamos estar de acordo?"
+    },
+    {
+      "id": "L7-069",
+      "text": "O que sentes quando tomo decisões sem te consultar?"
+    },
+    {
+      "id": "L7-070",
+      "text": "Há algum momento nosso de que te lembras com tristeza?"
+    },
+    {
+      "id": "L7-071",
+      "text": "O que farias de diferente se pudesses recomeçar a nossa relação?"
+    },
+    {
+      "id": "L7-072",
+      "text": "Em que aspetos sentes que dou como garantido aquilo que fazes por nós?"
+    },
+    {
+      "id": "L7-073",
+      "text": "Há alguma coisa que gostavas que eu te perguntasse, mas que eu nunca pergunto?"
+    },
+    {
+      "id": "L7-074",
+      "text": "Qual é a atitude minha que mais te faz sentir solidão dentro da relação?"
+    },
+    {
+      "id": "L7-075",
+      "text": "O que precisas de me dizer para ficares com o coração mais leve?"
+    },
+    {
+      "id": "L7-076",
+      "text": "Há algum sonho teu que sentes que eu não apoio?"
+    },
+    {
+      "id": "L7-077",
+      "text": "O que achas que devíamos deixar de varrer para debaixo do tapete?"
+    },
+    {
+      "id": "L7-078",
+      "text": "Que tipo de conflito te deixa mais sem saída comigo?"
+    },
+    {
+      "id": "L7-079",
+      "text": "O que sentes que eu ainda não te perdoei?"
+    },
+    {
+      "id": "L7-080",
+      "text": "Há alguma coisa sobre o futuro que tens medo de discutir comigo?"
+    },
+    {
+      "id": "L7-081",
+      "text": "Em que situação sentiste que escolhi outra pessoa ou outra coisa em vez de ti?"
+    },
+    {
+      "id": "L7-082",
+      "text": "Qual é a minha maior dificuldade na relação, na tua opinião?"
+    },
+    {
+      "id": "L7-083",
+      "text": "Qual é a tua maior dificuldade na relação, com toda a sinceridade?"
+    },
+    {
+      "id": "L7-084",
+      "text": "O que sentes que precisamos de ajuda para resolver?"
+    },
+    {
+      "id": "L7-085",
+      "text": "Há alguma regra não dita entre nós que gostavas de rever?"
+    },
+    {
+      "id": "L7-086",
+      "text": "O que sentes quando fico na defensiva?"
+    },
+    {
+      "id": "L7-087",
+      "text": "Há alguma coisa que fazes por mim que te custa mais do que imagino?"
+    },
+    {
+      "id": "L7-088",
+      "text": "O que gostavas que fosse diferente na forma como demonstro carinho?"
+    },
+    {
+      "id": "L7-089",
+      "text": "Que tipo de silêncio meu te preocupa?"
+    },
+    {
+      "id": "L7-090",
+      "text": "Qual é a pergunta que tens medo de me fazer?"
+    },
+    {
+      "id": "L7-091",
+      "text": "Há alguma comparação que fazes entre nós e outros casais que te incomoda?"
+    },
+    {
+      "id": "L7-092",
+      "text": "Que mágoa antiga ainda aparece nas nossas discussões de hoje?"
+    },
+    {
+      "id": "L7-093",
+      "text": "O que achas que eu precisava de fazer para sentires que te escolho todos os dias?"
+    },
+    {
+      "id": "L7-094",
+      "text": "Há alguma coisa que sentes que perdeste de ti desde que estás comigo?"
+    },
+    {
+      "id": "L7-095",
+      "text": "Em que situações sentes que só te escuto pela metade?"
+    },
+    {
+      "id": "L7-096",
+      "text": "O que gostavas que eu assumisse como responsabilidade minha?"
+    },
+    {
+      "id": "L7-097",
+      "text": "Que verdade sobre nós te dá medo, mas também alívio, de dizer?"
+    },
+    {
+      "id": "L7-098",
+      "text": "Há alguma coisa que queres que eu saiba antes que se torne um problema maior?"
+    },
+    {
+      "id": "L7-099",
+      "text": "De que precisas de mim depois desta conversa?"
+    },
+    {
+      "id": "L7-100",
+      "text": "Há alguma coisa que eu possa fazer hoje para te deixar mais em paz connosco?"
+    }
+  ]
+}

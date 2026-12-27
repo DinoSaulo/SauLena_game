@@ -1,0 +1,407 @@
+{
+  "level": 6,
+  "title": "Profundidade emocional",
+  "description": "Sentimentos mais intensos, desafios e amadurecimento.",
+  "questions": [
+    {
+      "id": "L6-001",
+      "text": "O que te ensinou a nossa fase mais difícil?"
+    },
+    {
+      "id": "L6-002",
+      "text": "Qual foi o momento da nossa relação em que tiveste mais medo de me perder?"
+    },
+    {
+      "id": "L6-003",
+      "text": "Que parte de ti ainda é difícil de mostrar, mesmo a mim?"
+    },
+    {
+      "id": "L6-004",
+      "text": "Que ferida antiga sentes que a nossa relação ajudou a sarar?"
+    },
+    {
+      "id": "L6-005",
+      "text": "Em que momento precisaste mais de mim e talvez eu não tenha percebido?"
+    },
+    {
+      "id": "L6-006",
+      "text": "O que sentes quando nos afastamos emocionalmente durante alguns dias?"
+    },
+    {
+      "id": "L6-007",
+      "text": "Que insegurança tua aparece mais na nossa relação?"
+    },
+    {
+      "id": "L6-008",
+      "text": "O que mais temes que nos aconteça?"
+    },
+    {
+      "id": "L6-009",
+      "text": "Que tipo de amor recebeste na infância e como é que isso aparece hoje entre nós?"
+    },
+    {
+      "id": "L6-010",
+      "text": "Qual foi a vez em que sentiste mais solidão, mesmo estando comigo?"
+    },
+    {
+      "id": "L6-011",
+      "text": "O que te faz sentir vergonha de pedir ajuda?"
+    },
+    {
+      "id": "L6-012",
+      "text": "Qual é a emoção que tens mais dificuldade em expressar-me?"
+    },
+    {
+      "id": "L6-013",
+      "text": "Que momento da tua vida antes de mim ainda te pesa no coração?"
+    },
+    {
+      "id": "L6-014",
+      "text": "Como costumas reagir quando sentes rejeição, e o que devia eu saber sobre isso?"
+    },
+    {
+      "id": "L6-015",
+      "text": "O que sentes quando fico em silêncio depois de uma discussão?"
+    },
+    {
+      "id": "L6-016",
+      "text": "Em que situação sentiste que eu cresci como pessoa?"
+    },
+    {
+      "id": "L6-017",
+      "text": "O que mudou dentro de ti desde que passámos pelo nosso pior momento?"
+    },
+    {
+      "id": "L6-018",
+      "text": "Que tipo de crítica te magoa mais, e porquê?"
+    },
+    {
+      "id": "L6-019",
+      "text": "Que lição sobre o perdão aprendeste na nossa relação?"
+    },
+    {
+      "id": "L6-020",
+      "text": "Qual foi a decisão difícil que tomaste a pensar em nós?"
+    },
+    {
+      "id": "L6-021",
+      "text": "Quando sentes que não estás a ser suficiente para mim?"
+    },
+    {
+      "id": "L6-022",
+      "text": "O que te faz sentir mais vulnerável comigo?"
+    },
+    {
+      "id": "L6-023",
+      "text": "Qual foi o momento em que mais te orgulhaste da tua honestidade comigo?"
+    },
+    {
+      "id": "L6-024",
+      "text": "Que perda na tua vida mudou a forma como amas?"
+    },
+    {
+      "id": "L6-025",
+      "text": "O que precisas de ouvir da minha parte quando tens medo?"
+    },
+    {
+      "id": "L6-026",
+      "text": "Que parte da tua história gostavas que eu compreendesse melhor?"
+    },
+    {
+      "id": "L6-027",
+      "text": "Em que momento sentiste que a nossa relação amadureceu?"
+    },
+    {
+      "id": "L6-028",
+      "text": "Que hábito emocional teu estás a tentar mudar?"
+    },
+    {
+      "id": "L6-029",
+      "text": "O que sentes quando te elogio à frente de outras pessoas?"
+    },
+    {
+      "id": "L6-030",
+      "text": "Como lidas com a tristeza quando não queres preocupar ninguém?"
+    },
+    {
+      "id": "L6-031",
+      "text": "O que te ensinaram as nossas discussões sobre ti?"
+    },
+    {
+      "id": "L6-032",
+      "text": "Que sentimento costumas esconder para evitar conflitos?"
+    },
+    {
+      "id": "L6-033",
+      "text": "Qual foi a vez em que te desiludi e como lidaste com isso?"
+    },
+    {
+      "id": "L6-034",
+      "text": "Qual é o medo que achas que eu tenho e nunca disse?"
+    },
+    {
+      "id": "L6-035",
+      "text": "O que gostavas de ter dito numa fase difícil nossa e não disseste?"
+    },
+    {
+      "id": "L6-036",
+      "text": "Que parte de mim sentes que ainda estás a conhecer?"
+    },
+    {
+      "id": "L6-037",
+      "text": "Que tipo de apoio te faz falta nos teus piores dias?"
+    },
+    {
+      "id": "L6-038",
+      "text": "Em que sentes que te ajudei a ter mais coragem?"
+    },
+    {
+      "id": "L6-039",
+      "text": "O que sentes quando pensas na nossa primeira grande crise?"
+    },
+    {
+      "id": "L6-040",
+      "text": "O que te faz chorar e quase nunca contas a ninguém?"
+    },
+    {
+      "id": "L6-041",
+      "text": "Que expectativa tua sobre o amor foi quebrada, para o bem ou para o mal?"
+    },
+    {
+      "id": "L6-042",
+      "text": "Qual é o maior sacrifício que já fizeste por alguém que amas?"
+    },
+    {
+      "id": "L6-043",
+      "text": "O que sentes que precisas de sarar por ti e o que podes sarar comigo?"
+    },
+    {
+      "id": "L6-044",
+      "text": "Em que momento sentiste que eu te vi verdadeiramente como és?"
+    },
+    {
+      "id": "L6-045",
+      "text": "Que tipo de solidão já sentiste e como é que ela te transformou?"
+    },
+    {
+      "id": "L6-046",
+      "text": "O que te faz sentir que estás a crescer como pessoa?"
+    },
+    {
+      "id": "L6-047",
+      "text": "O que significa para ti amadurecer dentro de uma relação?"
+    },
+    {
+      "id": "L6-048",
+      "text": "Que comportamento meu te causa ansiedade, mesmo sem eu ter má intenção?"
+    },
+    {
+      "id": "L6-049",
+      "text": "Qual é a tua maior luta interior neste momento da vida?"
+    },
+    {
+      "id": "L6-050",
+      "text": "Em que situação gostavas que eu tivesse mais paciência contigo?"
+    },
+    {
+      "id": "L6-051",
+      "text": "O que sentes quando passamos por uma fase de rotina muito pesada?"
+    },
+    {
+      "id": "L6-052",
+      "text": "Qual foi a última vez em que sentiste que alguém te compreendeu verdadeiramente?"
+    },
+    {
+      "id": "L6-053",
+      "text": "Que tipo de amor-próprio ainda estás a construir?"
+    },
+    {
+      "id": "L6-054",
+      "text": "O que mudou na forma como enfrentas os problemas desde que estamos juntos?"
+    },
+    {
+      "id": "L6-055",
+      "text": "O que sentes que perdeste e o que sentes que ganhaste por estares numa relação?"
+    },
+    {
+      "id": "L6-056",
+      "text": "Em que momento sentiste mais orgulho da forma como ultrapassámos alguma coisa?"
+    },
+    {
+      "id": "L6-057",
+      "text": "De que tipo de abraço precisas nos dias maus?"
+    },
+    {
+      "id": "L6-058",
+      "text": "O que te dá mais medo em entregares-te completamente a alguém?"
+    },
+    {
+      "id": "L6-059",
+      "text": "Que conversa nossa mudou a forma como pensas sobre alguma coisa?"
+    },
+    {
+      "id": "L6-060",
+      "text": "Em que momento sentiste que eu escolhi o caminho difícil por ti?"
+    },
+    {
+      "id": "L6-061",
+      "text": "O que nunca queres que eu esqueça sobre o que vivemos?"
+    },
+    {
+      "id": "L6-062",
+      "text": "Que dor achas que eu carrego e que talvez nem eu veja?"
+    },
+    {
+      "id": "L6-063",
+      "text": "Qual é a coisa que mais te desequilibra emocionalmente?"
+    },
+    {
+      "id": "L6-064",
+      "text": "Que tipo de palavras te reconstroem depois de um dia mau?"
+    },
+    {
+      "id": "L6-065",
+      "text": "O que sentes que aprendeste sobre paciência comigo?"
+    },
+    {
+      "id": "L6-066",
+      "text": "Qual foi o momento em que percebeste que podias mesmo confiar em mim?"
+    },
+    {
+      "id": "L6-067",
+      "text": "Que tipo de cuidado tens dificuldade em aceitar?"
+    },
+    {
+      "id": "L6-068",
+      "text": "O que sentes quando falo do meu passado?"
+    },
+    {
+      "id": "L6-069",
+      "text": "Em que situação sentiste que eu te defendi?"
+    },
+    {
+      "id": "L6-070",
+      "text": "Como gostavas que lidássemos com as crises que ainda estão para vir?"
+    },
+    {
+      "id": "L6-071",
+      "text": "Qual é a coisa mais difícil de admitires a ti?"
+    },
+    {
+      "id": "L6-072",
+      "text": "Que sonho teu tiveste de abandonar e como te sentes em relação a isso hoje?"
+    },
+    {
+      "id": "L6-073",
+      "text": "O que te faz sentir que vale a pena insistir quando tudo parece difícil?"
+    },
+    {
+      "id": "L6-074",
+      "text": "Que tipo de discussão nossa mexe mais contigo?"
+    },
+    {
+      "id": "L6-075",
+      "text": "O que aprendeste sobre o amor que nenhum livro ou filme te ensinou?"
+    },
+    {
+      "id": "L6-076",
+      "text": "De que parte de ti tens medo que eu deixe de gostar?"
+    },
+    {
+      "id": "L6-077",
+      "text": "Qual é a maior prova de amor que sentes que recebeste de mim?"
+    },
+    {
+      "id": "L6-078",
+      "text": "Que gesto teu por mim achas que eu nunca valorizei o suficiente?"
+    },
+    {
+      "id": "L6-079",
+      "text": "O que fazes quando sentes que estás a carregar tudo às costas?"
+    },
+    {
+      "id": "L6-080",
+      "text": "Em que momento precisaste de te perdoar por alguma coisa na nossa relação?"
+    },
+    {
+      "id": "L6-081",
+      "text": "Que sentimento sobre nós ainda não conseguiste pôr em palavras?"
+    },
+    {
+      "id": "L6-082",
+      "text": "O que sentes que mudou em mim nos momentos difíceis?"
+    },
+    {
+      "id": "L6-083",
+      "text": "Qual é a tua maneira de pedir carinho quando não o consegues pedir por palavras?"
+    },
+    {
+      "id": "L6-084",
+      "text": "Que padrão da tua família não queres repetir connosco?"
+    },
+    {
+      "id": "L6-085",
+      "text": "Que padrão da tua família gostavas de repetir connosco?"
+    },
+    {
+      "id": "L6-086",
+      "text": "O que te faz sentir que tens companhia neste mundo?"
+    },
+    {
+      "id": "L6-087",
+      "text": "Em que momento precisaste de ser forte e só querias receber cuidado?"
+    },
+    {
+      "id": "L6-088",
+      "text": "O que mais temes que eu descubra sobre ti?"
+    },
+    {
+      "id": "L6-089",
+      "text": "Como sabes que ultrapassaste mesmo uma mágoa?"
+    },
+    {
+      "id": "L6-090",
+      "text": "O que te deixa com o coração apertado quando pensas em nós?"
+    },
+    {
+      "id": "L6-091",
+      "text": "Qual foi o momento em que mais duvidaste de ti e o que eu fiz, ou não fiz?"
+    },
+    {
+      "id": "L6-092",
+      "text": "O que gostavas de me agradecer pelo nosso último momento difícil?"
+    },
+    {
+      "id": "L6-093",
+      "text": "O que sentes quando eu peço desculpa?"
+    },
+    {
+      "id": "L6-094",
+      "text": "Que tipo de mudança em mim mais temes?"
+    },
+    {
+      "id": "L6-095",
+      "text": "Em que momento sentiste mais liberdade comigo?"
+    },
+    {
+      "id": "L6-096",
+      "text": "Que limite teu só descobriste depois de estares numa relação comigo?"
+    },
+    {
+      "id": "L6-097",
+      "text": "Que tipo de amor achas que mereces e às vezes te esqueces de que mereces?"
+    },
+    {
+      "id": "L6-098",
+      "text": "O que sentes que só eu consigo acalmar em ti?"
+    },
+    {
+      "id": "L6-099",
+      "text": "Que recordação difícil se transformou em algo bonito entre nós?"
+    },
+    {
+      "id": "L6-100",
+      "text": "O que gostavas que eu soubesse sobre o teu coração neste momento?"
+    }
+  ]
+}

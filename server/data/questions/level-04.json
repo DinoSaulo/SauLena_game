@@ -1,0 +1,407 @@
+{
+  "level": 4,
+  "title": "Reflexão sobre a relação",
+  "description": "Sentimentos, companheirismo e a forma como convivem.",
+  "questions": [
+    {
+      "id": "L4-001",
+      "text": "Quando sentes que somos mesmo uma equipa?"
+    },
+    {
+      "id": "L4-002",
+      "text": "Em que momentos sentes mais o meu amor?"
+    },
+    {
+      "id": "L4-003",
+      "text": "O que achas que fazemos muito bem como casal?"
+    },
+    {
+      "id": "L4-004",
+      "text": "Em que aspeto achas que nos completamos?"
+    },
+    {
+      "id": "L4-005",
+      "text": "O que é que eu faço que te dá segurança na nossa relação?"
+    },
+    {
+      "id": "L4-006",
+      "text": "Qual é a forma como demonstro amor que mais valorizas?"
+    },
+    {
+      "id": "L4-007",
+      "text": "O que achas que podíamos melhorar na nossa maneira de conversar?"
+    },
+    {
+      "id": "L4-008",
+      "text": "Quando sentes que eu te ouço verdadeiramente?"
+    },
+    {
+      "id": "L4-009",
+      "text": "O que aprendeste sobre ti desde que estamos juntos?"
+    },
+    {
+      "id": "L4-010",
+      "text": "Em que situações sentes que precisas de mais espaço, e como posso respeitar isso?"
+    },
+    {
+      "id": "L4-011",
+      "text": "O que achas que nos mantém unidos nos dias difíceis?"
+    },
+    {
+      "id": "L4-012",
+      "text": "Qual é o nosso maior ponto forte enquanto dupla?"
+    },
+    {
+      "id": "L4-013",
+      "text": "Como sabes que está tudo bem entre nós, mesmo sem dizermos nada?"
+    },
+    {
+      "id": "L4-014",
+      "text": "O que significa companheirismo para ti no dia a dia?"
+    },
+    {
+      "id": "L4-015",
+      "text": "O que é que eu faço que te faz sentir respeito da minha parte?"
+    },
+    {
+      "id": "L4-016",
+      "text": "Em que momento sentes que estamos mais em sintonia?"
+    },
+    {
+      "id": "L4-017",
+      "text": "O que mudou na forma como me vês desde o início da nossa relação?"
+    },
+    {
+      "id": "L4-018",
+      "text": "Como preferes que te apoie quando estás sob pressão?"
+    },
+    {
+      "id": "L4-019",
+      "text": "O que achas que eu ainda não percebi sobre ti?"
+    },
+    {
+      "id": "L4-020",
+      "text": "Que hábito nosso achas que fortalece a relação?"
+    },
+    {
+      "id": "L4-021",
+      "text": "O que sentes que dá equilíbrio à nossa convivência?"
+    },
+    {
+      "id": "L4-022",
+      "text": "Em que situação te sentes mais à vontade para mostrar a tua vulnerabilidade comigo?"
+    },
+    {
+      "id": "L4-023",
+      "text": "O que admiras na forma como eu lido com os problemas?"
+    },
+    {
+      "id": "L4-024",
+      "text": "Como costumamos resolver os desacordos, e o que achas disso?"
+    },
+    {
+      "id": "L4-025",
+      "text": "O que te faz sentir que estou presente, mesmo quando ando a correr de um lado para o outro?"
+    },
+    {
+      "id": "L4-026",
+      "text": "Que tipo de gesto meu te faz sentir prioridade?"
+    },
+    {
+      "id": "L4-027",
+      "text": "O que achas que aprendeste sobre o amor comigo?"
+    },
+    {
+      "id": "L4-028",
+      "text": "Qual é a coisa que eu faço que mais agradeces em silêncio?"
+    },
+    {
+      "id": "L4-029",
+      "text": "Como sentes que dividimos as responsabilidades da vida?"
+    },
+    {
+      "id": "L4-030",
+      "text": "Em que área da nossa vida sentes que crescemos juntos?"
+    },
+    {
+      "id": "L4-031",
+      "text": "O que achas que torna a nossa relação diferente das outras que já conheceste?"
+    },
+    {
+      "id": "L4-032",
+      "text": "Que tipo de conversa nossa te deixa com a sensação de estares mais perto de mim?"
+    },
+    {
+      "id": "L4-033",
+      "text": "Como percebes quando preciso de carinho, mesmo sem eu pedir?"
+    },
+    {
+      "id": "L4-034",
+      "text": "O que gostavas que eu soubesse sobre a forma como gostas de receber amor?"
+    },
+    {
+      "id": "L4-035",
+      "text": "Qual é a melhor forma de te ajudar quando estás triste?"
+    },
+    {
+      "id": "L4-036",
+      "text": "O que é, para ti, sentires-te em casa comigo?"
+    },
+    {
+      "id": "L4-037",
+      "text": "Qual foi a última vez em que sentiste muito orgulho de nós?"
+    },
+    {
+      "id": "L4-038",
+      "text": "O que achas que fazemos melhor hoje do que no início?"
+    },
+    {
+      "id": "L4-039",
+      "text": "Como achas que lidamos com as diferenças de opinião?"
+    },
+    {
+      "id": "L4-040",
+      "text": "De que precisas de mim nos dias em que estás sem energia?"
+    },
+    {
+      "id": "L4-041",
+      "text": "Em que sentes que eu te incentivo a ser uma pessoa melhor?"
+    },
+    {
+      "id": "L4-042",
+      "text": "O que achas que ainda estamos a aprender um com o outro?"
+    },
+    {
+      "id": "L4-043",
+      "text": "Que atitude minha te faz confiar mais em mim?"
+    },
+    {
+      "id": "L4-044",
+      "text": "Qual é a tua sensação quando passamos muitos dias sem tempo de qualidade?"
+    },
+    {
+      "id": "L4-045",
+      "text": "Como gostas que celebremos as conquistas um do outro?"
+    },
+    {
+      "id": "L4-046",
+      "text": "O que achas que os outros não veem na nossa relação?"
+    },
+    {
+      "id": "L4-047",
+      "text": "De que forma sentes que eu respeito a tua individualidade?"
+    },
+    {
+      "id": "L4-048",
+      "text": "Que coisa simples podia eu fazer mais vezes para sentires que te valorizo?"
+    },
+    {
+      "id": "L4-049",
+      "text": "Como defines uma boa parceria?"
+    },
+    {
+      "id": "L4-050",
+      "text": "Em que momento sentiste que eu te escolhi outra vez?"
+    },
+    {
+      "id": "L4-051",
+      "text": "O que sentes quando trabalhamos juntos em alguma coisa?"
+    },
+    {
+      "id": "L4-052",
+      "text": "Qual é a coisa que mais te tranquiliza na nossa relação?"
+    },
+    {
+      "id": "L4-053",
+      "text": "O que achas que nós os dois precisamos de praticar mais?"
+    },
+    {
+      "id": "L4-054",
+      "text": "Que tipo de silêncio nosso é confortável para ti?"
+    },
+    {
+      "id": "L4-055",
+      "text": "Como percebes que alguma coisa me aborreceu antes de eu dizer?"
+    },
+    {
+      "id": "L4-056",
+      "text": "O que gostavas que fizéssemos de forma diferente depois de uma discussão?"
+    },
+    {
+      "id": "L4-057",
+      "text": "Em que situação sentiste que eu te compreendi verdadeiramente?"
+    },
+    {
+      "id": "L4-058",
+      "text": "Que parte da nossa rotina achas que diz muito sobre quem somos?"
+    },
+    {
+      "id": "L4-059",
+      "text": "O que achas que eu valorizo mais em ti?"
+    },
+    {
+      "id": "L4-060",
+      "text": "O que torna fácil conviver comigo, e o que torna difícil?"
+    },
+    {
+      "id": "L4-061",
+      "text": "Como sabes que podes contar comigo?"
+    },
+    {
+      "id": "L4-062",
+      "text": "O que é romance para ti hoje, comparado com o início?"
+    },
+    {
+      "id": "L4-063",
+      "text": "Que cuidado meu achas que passa despercebido, mas é importante?"
+    },
+    {
+      "id": "L4-064",
+      "text": "O que sentes que construímos juntos que nenhum de nós construiria sem o outro?"
+    },
+    {
+      "id": "L4-065",
+      "text": "Que tipo de atenção minha te faz mais falta quando ando com a cabeça noutro sítio?"
+    },
+    {
+      "id": "L4-066",
+      "text": "Como gostas de receber consolo depois de um dia mau?"
+    },
+    {
+      "id": "L4-067",
+      "text": "O que mais te surpreendeu em viver comigo?"
+    },
+    {
+      "id": "L4-068",
+      "text": "Em que momento sentes que somos amigos, além de um casal?"
+    },
+    {
+      "id": "L4-069",
+      "text": "Que palavra minha tem mais peso para ti?"
+    },
+    {
+      "id": "L4-070",
+      "text": "O que achas que mantém a nossa relação leve?"
+    },
+    {
+      "id": "L4-071",
+      "text": "Em que situação sentes que formamos uma boa equipa diante dos outros?"
+    },
+    {
+      "id": "L4-072",
+      "text": "O que achas que eu faço por amor que não é fácil para mim?"
+    },
+    {
+      "id": "L4-073",
+      "text": "Qual é a forma mais clara de te mostrar que sinto a tua falta?"
+    },
+    {
+      "id": "L4-074",
+      "text": "O que é fidelidade para ti, para além do óbvio?"
+    },
+    {
+      "id": "L4-075",
+      "text": "Como te sentes quando peço a tua opinião sobre algo importante?"
+    },
+    {
+      "id": "L4-076",
+      "text": "O que achas que podíamos fazer para nos ouvirmos melhor?"
+    },
+    {
+      "id": "L4-077",
+      "text": "O que é que eu faço que te ajuda a descontrair?"
+    },
+    {
+      "id": "L4-078",
+      "text": "Em que momentos sentes que eu te admiro?"
+    },
+    {
+      "id": "L4-079",
+      "text": "Como gostavas que lidássemos com o stress do trabalho em casa?"
+    },
+    {
+      "id": "L4-080",
+      "text": "O que achas que faço de diferente quando estou de bem connosco?"
+    },
+    {
+      "id": "L4-081",
+      "text": "Que tipo de elogio meu guardas durante mais tempo?"
+    },
+    {
+      "id": "L4-082",
+      "text": "O que achas que precisamos de preservar, aconteça o que acontecer?"
+    },
+    {
+      "id": "L4-083",
+      "text": "Em que sentes que mudei para melhor desde que estamos juntos?"
+    },
+    {
+      "id": "L4-084",
+      "text": "Como sabes que estamos bem, mesmo depois de uma discussão?"
+    },
+    {
+      "id": "L4-085",
+      "text": "O que mais gostas na forma como dividimos o nosso tempo?"
+    },
+    {
+      "id": "L4-086",
+      "text": "Que atitude minha te fez sentir que eu te conheço mesmo?"
+    },
+    {
+      "id": "L4-087",
+      "text": "Que pequena coisa faço que te mostra que me lembrei de ti?"
+    },
+    {
+      "id": "L4-088",
+      "text": "Em que situações preferias que eu te desse um conselho, e em quais só que te ouvisse?"
+    },
+    {
+      "id": "L4-089",
+      "text": "O que achas que nos faz rir tanto juntos?"
+    },
+    {
+      "id": "L4-090",
+      "text": "Como percebes que me estou a esforçar por nós?"
+    },
+    {
+      "id": "L4-091",
+      "text": "O que achas que eu devia saber sobre a tua maneira de lidar com conflitos?"
+    },
+    {
+      "id": "L4-092",
+      "text": "O que é parceria quando um de nós está a passar por um mau momento?"
+    },
+    {
+      "id": "L4-093",
+      "text": "Qual é o maior presente que esta relação te deu até agora?"
+    },
+    {
+      "id": "L4-094",
+      "text": "Que parte de ti sentes que só mostras comigo?"
+    },
+    {
+      "id": "L4-095",
+      "text": "O que gostavas de ouvir mais vezes da minha parte?"
+    },
+    {
+      "id": "L4-096",
+      "text": "Como podemos cuidar melhor da nossa amizade dentro do namoro?"
+    },
+    {
+      "id": "L4-097",
+      "text": "Que tipo de atitude minha te traz mais tranquilidade quando estamos longe?"
+    },
+    {
+      "id": "L4-098",
+      "text": "Qual é a coisa que fazemos juntos que te dá mais paz?"
+    },
+    {
+      "id": "L4-099",
+      "text": "O que sentes que eu percebo sobre ti que pouca gente percebe?"
+    },
+    {
+      "id": "L4-100",
+      "text": "O que te faz sentir que esta relação é um lugar seguro?"
+    }
+  ]
+}

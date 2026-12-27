@@ -1,0 +1,407 @@
+{
+  "level": 10,
+  "title": "Intimidade e reflexão profunda",
+  "description": "Perguntas intensas e filosóficas para fechar a noite com o coração aberto.",
+  "questions": [
+    {
+      "id": "L10-001",
+      "text": "Se hoje fosse a nossa última noite na Terra, sobre o que te apetecia conversar?"
+    },
+    {
+      "id": "L10-002",
+      "text": "O que sentes por mim para o qual ainda não encontraste palavras?"
+    },
+    {
+      "id": "L10-003",
+      "text": "Se pudesses ver a nossa relação inteira do princípio ao fim, o que gostavas de saber?"
+    },
+    {
+      "id": "L10-004",
+      "text": "O que achas que nos uniu: o acaso, uma escolha ou algo maior?"
+    },
+    {
+      "id": "L10-005",
+      "text": "O que gostavas que eu recordasse de ti se um dia já cá não estivesses?"
+    },
+    {
+      "id": "L10-006",
+      "text": "Em que momento sentiste que me amavas de uma forma como nunca tinhas amado antes?"
+    },
+    {
+      "id": "L10-007",
+      "text": "O que é a intimidade para ti, para além do físico?"
+    },
+    {
+      "id": "L10-008",
+      "text": "Qual é a coisa mais verdadeira que me podias dizer agora?"
+    },
+    {
+      "id": "L10-009",
+      "text": "O que vês em mim que eu ainda não consigo ver?"
+    },
+    {
+      "id": "L10-010",
+      "text": "Se tivéssemos só mais um dia juntos, como gostavas de o passar?"
+    },
+    {
+      "id": "L10-011",
+      "text": "O que achas que o amor é, no fundo?"
+    },
+    {
+      "id": "L10-012",
+      "text": "O que sentes quando olhas para mim sem que eu repare?"
+    },
+    {
+      "id": "L10-013",
+      "text": "Em que momento sentiste que eu te vi por inteiro?"
+    },
+    {
+      "id": "L10-014",
+      "text": "Que parte da tua alma sentes que só eu conheço?"
+    },
+    {
+      "id": "L10-015",
+      "text": "O que gostavas de me agradecer e nunca agradeceste?"
+    },
+    {
+      "id": "L10-016",
+      "text": "Se pudesses oferecer-me uma única recordação tua, qual seria?"
+    },
+    {
+      "id": "L10-017",
+      "text": "O que te ensinou sobre ti amar alguém como eu?"
+    },
+    {
+      "id": "L10-018",
+      "text": "O que mudou na tua maneira de ver o mundo depois de mim?"
+    },
+    {
+      "id": "L10-019",
+      "text": "Qual é o teu maior desejo para mim, mesmo que não te envolva?"
+    },
+    {
+      "id": "L10-020",
+      "text": "O que sentes que eu despertei em ti?"
+    },
+    {
+      "id": "L10-021",
+      "text": "Se a nossa história terminasse amanhã, do que terias mais orgulho?"
+    },
+    {
+      "id": "L10-022",
+      "text": "O que gostavas de me perguntar se soubesses que eu responderia com total sinceridade?"
+    },
+    {
+      "id": "L10-023",
+      "text": "O que mais te faz sentir a vida a pulsar quando estás comigo?"
+    },
+    {
+      "id": "L10-024",
+      "text": "O que acreditas que acontece ao amor depois de partirmos deste mundo?"
+    },
+    {
+      "id": "L10-025",
+      "text": "Que medo só consegues confessar a olhar nos meus olhos?"
+    },
+    {
+      "id": "L10-026",
+      "text": "O que significa hoje para ti a expressão para sempre?"
+    },
+    {
+      "id": "L10-027",
+      "text": "Que promessa me farias agora, sem pensar no amanhã?"
+    },
+    {
+      "id": "L10-028",
+      "text": "O que sentes que ainda nos falta viver?"
+    },
+    {
+      "id": "L10-029",
+      "text": "O que gostavas que eu soubesse sobre o que sentes nos nossos silêncios?"
+    },
+    {
+      "id": "L10-030",
+      "text": "Em que momento tiveste a certeza de que eu era a pessoa certa, ou ainda não tiveste?"
+    },
+    {
+      "id": "L10-031",
+      "text": "O que achas que eu nunca vou perceber por completo sobre ti, e não faz mal?"
+    },
+    {
+      "id": "L10-032",
+      "text": "O que significa para ti receber um amor incondicional?"
+    },
+    {
+      "id": "L10-033",
+      "text": "Que parte de mim protegerias de tudo e de todos?"
+    },
+    {
+      "id": "L10-034",
+      "text": "O que sentes quando imaginas a tua vida sem me teres conhecido?"
+    },
+    {
+      "id": "L10-035",
+      "text": "Se pudesses escrever uma única frase no nosso futuro, qual seria?"
+    },
+    {
+      "id": "L10-036",
+      "text": "O que gostavas que se dissesse sobre nós no último dia das nossas vidas?"
+    },
+    {
+      "id": "L10-037",
+      "text": "Qual é a forma mais profunda de amor que já sentiste?"
+    },
+    {
+      "id": "L10-038",
+      "text": "O que gostavas de me dizer agora que eu precisava de ouvir há muito tempo?"
+    },
+    {
+      "id": "L10-039",
+      "text": "O que achas que somos um para o outro que nenhuma palavra define?"
+    },
+    {
+      "id": "L10-040",
+      "text": "O que sentes que eu sarei em ti sem saber?"
+    },
+    {
+      "id": "L10-041",
+      "text": "O que gostavas de sarar em mim, se pudesses?"
+    },
+    {
+      "id": "L10-042",
+      "text": "Qual seria a tua última mensagem para mim, se tivesses de a escrever hoje?"
+    },
+    {
+      "id": "L10-043",
+      "text": "O que sentes quando pensas que um dia vamos envelhecer e despedir-nos?"
+    },
+    {
+      "id": "L10-044",
+      "text": "Que verdade sobre ti descobriste através de nós?"
+    },
+    {
+      "id": "L10-045",
+      "text": "O que temos que não queres perder de maneira nenhuma?"
+    },
+    {
+      "id": "L10-046",
+      "text": "Se pudesses sentir durante um minuto o que eu sinto por ti, o que achas que descobririas?"
+    },
+    {
+      "id": "L10-047",
+      "text": "O que mais desejas que construamos de invisível?"
+    },
+    {
+      "id": "L10-048",
+      "text": "O que te faz sentir que esta relação é maior do que nós os dois?"
+    },
+    {
+      "id": "L10-049",
+      "text": "Se a tua vida fosse contada em três momentos, em qual deles eu estaria?"
+    },
+    {
+      "id": "L10-050",
+      "text": "O que é, para ti, estar completamente presente com alguém?"
+    },
+    {
+      "id": "L10-051",
+      "text": "O que gostavas que eu fizesse por ti no teu último dia?"
+    },
+    {
+      "id": "L10-052",
+      "text": "O que achas que o universo, ou a vida, nos quis ensinar ao juntar-nos?"
+    },
+    {
+      "id": "L10-053",
+      "text": "O que sentiste da primeira vez que disseste amo-te, ou que o ouviste de mim?"
+    },
+    {
+      "id": "L10-054",
+      "text": "Que parte da nossa história contarias a alguém que perdeu a fé no amor?"
+    },
+    {
+      "id": "L10-055",
+      "text": "O que sentes que ainda precisas de me perdoar para amares com mais liberdade?"
+    },
+    {
+      "id": "L10-056",
+      "text": "O que gostavas que eu compreendesse sobre a tua forma de amar?"
+    },
+    {
+      "id": "L10-057",
+      "text": "Que tipo de saudade imaginas que sentirias de mim?"
+    },
+    {
+      "id": "L10-058",
+      "text": "O que esperas que eu leve de ti para sempre, aconteça o que acontecer?"
+    },
+    {
+      "id": "L10-059",
+      "text": "O que achas que torna um amor eterno, mesmo que a vida não o seja?"
+    },
+    {
+      "id": "L10-060",
+      "text": "O que achas que eu devia saber sobre ti antes de passarmos a vida inteira juntos?"
+    },
+    {
+      "id": "L10-061",
+      "text": "O que é a vulnerabilidade para ti neste preciso momento?"
+    },
+    {
+      "id": "L10-062",
+      "text": "Qual é o gesto meu que, para ti, resume tudo o que eu sinto?"
+    },
+    {
+      "id": "L10-063",
+      "text": "O que gostavas de viver comigo que ainda não tiveste coragem de sugerir?"
+    },
+    {
+      "id": "L10-064",
+      "text": "O que sentes que devemos um ao outro?"
+    },
+    {
+      "id": "L10-065",
+      "text": "Se pudesses reescrever o teu passado, chegarias até mim pelo mesmo caminho?"
+    },
+    {
+      "id": "L10-066",
+      "text": "O que sentes quando imaginas o nosso último abraço?"
+    },
+    {
+      "id": "L10-067",
+      "text": "O que achas que deixamos um no outro que nunca vai desaparecer?"
+    },
+    {
+      "id": "L10-068",
+      "text": "O que é a paz para ti quando pensas em nós?"
+    },
+    {
+      "id": "L10-069",
+      "text": "O que gostavas de me dizer se tivesses a certeza de que eu nunca te julgaria?"
+    },
+    {
+      "id": "L10-070",
+      "text": "Que pergunta gostavas que eu te fizesse agora?"
+    },
+    {
+      "id": "L10-071",
+      "text": "Qual é a recordação que gostavas de reviver no último momento da tua vida?"
+    },
+    {
+      "id": "L10-072",
+      "text": "O que achas que ainda não descobrimos um sobre o outro, depois de tudo?"
+    },
+    {
+      "id": "L10-073",
+      "text": "O que sentes que o amor te exigiu que mais ninguém te exigiu?"
+    },
+    {
+      "id": "L10-074",
+      "text": "O que gostavas que soubéssemos fazer melhor antes que seja tarde?"
+    },
+    {
+      "id": "L10-075",
+      "text": "Qual é a tua maior esperança para o que seremos daqui a uma vida inteira?"
+    },
+    {
+      "id": "L10-076",
+      "text": "Que parte de ti está guardada à espera do momento certo para eu a conhecer?"
+    },
+    {
+      "id": "L10-077",
+      "text": "O que sentirias se pudesses ouvir tudo o que eu penso sobre ti?"
+    },
+    {
+      "id": "L10-078",
+      "text": "O que achas que o amor fez ao teu medo de morrer, ou de perder?"
+    },
+    {
+      "id": "L10-079",
+      "text": "Se pudéssemos conversar com o casal que seremos no fim da vida, o que lhe perguntarias?"
+    },
+    {
+      "id": "L10-080",
+      "text": "O que significa para ti ser a casa de alguém?"
+    },
+    {
+      "id": "L10-081",
+      "text": "O que gostavas de me ter dito no dia em que nos conhecemos, sabendo o que sabes hoje?"
+    },
+    {
+      "id": "L10-082",
+      "text": "O que achas que torna especial este preciso momento entre nós?"
+    },
+    {
+      "id": "L10-083",
+      "text": "Que palavra gostavas que definisse a nossa história no fim de tudo?"
+    },
+    {
+      "id": "L10-084",
+      "text": "O que estás a sentir agora, depois de todas estas perguntas?"
+    },
+    {
+      "id": "L10-085",
+      "text": "O que mudou em ti ao longo deste jogo?"
+    },
+    {
+      "id": "L10-086",
+      "text": "Que pergunta de hoje mexeu mais contigo, e porquê?"
+    },
+    {
+      "id": "L10-087",
+      "text": "O que queres prometer a ti depois desta conversa?"
+    },
+    {
+      "id": "L10-088",
+      "text": "O que queres que façamos de diferente a partir de amanhã?"
+    },
+    {
+      "id": "L10-089",
+      "text": "Qual é a coisa mais bonita que aprendeste sobre mim hoje?"
+    },
+    {
+      "id": "L10-090",
+      "text": "Se este momento tivesse um nome, qual seria?"
+    },
+    {
+      "id": "L10-091",
+      "text": "Sobre o que sentes que precisamos de conversar mais vezes, com esta mesma profundidade?"
+    },
+    {
+      "id": "L10-092",
+      "text": "O que desejas para nós quando acordarmos amanhã?"
+    },
+    {
+      "id": "L10-093",
+      "text": "Que gesto queres fazer agora, sem dizer nada?"
+    },
+    {
+      "id": "L10-094",
+      "text": "Se a vida acabasse amanhã, o que te apetecia ter vivido comigo hoje?"
+    },
+    {
+      "id": "L10-095",
+      "text": "O que achas que encontrámos um no outro?"
+    },
+    {
+      "id": "L10-096",
+      "text": "O que mais gostavas de agradecer à vida por nós?"
+    },
+    {
+      "id": "L10-097",
+      "text": "Que segredo bonito sobre o que sentes guardaste até agora?"
+    },
+    {
+      "id": "L10-098",
+      "text": "O que queres que eu sinta quando pensar em ti daqui a muitos anos?"
+    },
+    {
+      "id": "L10-099",
+      "text": "Que pergunta sobre nós achas que só o tempo vai responder?"
+    },
+    {
+      "id": "L10-100",
+      "text": "Depois de tudo o que conversámos hoje, o que me queres dizer a olhar nos meus olhos?"
+    }
+  ]
+}

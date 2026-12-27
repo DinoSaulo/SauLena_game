@@ -1,0 +1,407 @@
+{
+  "level": 1,
+  "title": "Leve e divertido",
+  "description": "Perguntas descontraídas sobre a relação e o vosso dia a dia.",
+  "questions": [
+    {
+      "id": "L1-001",
+      "text": "Qual é o primeiro sinal que notas quando alguma coisa não está bem entre nós?"
+    },
+    {
+      "id": "L1-002",
+      "text": "Qual é a parte do teu dia em que mais gostas de estar comigo?"
+    },
+    {
+      "id": "L1-003",
+      "text": "Que pequeno gesto meu torna o teu dia melhor sem eu sequer dar por isso?"
+    },
+    {
+      "id": "L1-004",
+      "text": "Qual é o nosso programa de domingo perfeito?"
+    },
+    {
+      "id": "L1-005",
+      "text": "Que tarefa doméstica farias para sempre só para não teres de fazer outra?"
+    },
+    {
+      "id": "L1-006",
+      "text": "O que é que eu faço que te irrita só um bocadinho, mas que mesmo assim achas querido?"
+    },
+    {
+      "id": "L1-007",
+      "text": "Qual é a mensagem minha que mais gostas de receber durante o dia?"
+    },
+    {
+      "id": "L1-008",
+      "text": "Qual foi a primeira coisa em que reparaste em mim?"
+    },
+    {
+      "id": "L1-009",
+      "text": "Que comida pedimos sempre quando não conseguimos decidir?"
+    },
+    {
+      "id": "L1-010",
+      "text": "Qual é o teu momento preferido da nossa rotina?"
+    },
+    {
+      "id": "L1-011",
+      "text": "O que achas que eu penso quando estou em silêncio a olhar para o vazio?"
+    },
+    {
+      "id": "L1-012",
+      "text": "Que série devíamos começar a ver juntos e porquê?"
+    },
+    {
+      "id": "L1-013",
+      "text": "Qual é a coisa mais querida que eu faço quando tenho sono?"
+    },
+    {
+      "id": "L1-014",
+      "text": "Que hábito meu acabaste por apanhar sem querer?"
+    },
+    {
+      "id": "L1-015",
+      "text": "Qual é a tua forma preferida de receber carinho num dia normal?"
+    },
+    {
+      "id": "L1-016",
+      "text": "O que gostavas que fizéssemos mais vezes durante a semana?"
+    },
+    {
+      "id": "L1-017",
+      "text": "Qual é o sítio da casa onde mais gostas de estar comigo?"
+    },
+    {
+      "id": "L1-018",
+      "text": "Qual foi a última vez que te fiz rir a sério?"
+    },
+    {
+      "id": "L1-019",
+      "text": "Qual é o nosso tipo de conversa preferido antes de dormir?"
+    },
+    {
+      "id": "L1-020",
+      "text": "Que música associas a mim quando passa na rádio?"
+    },
+    {
+      "id": "L1-021",
+      "text": "Que pormenor meu achas que pouca gente repara?"
+    },
+    {
+      "id": "L1-022",
+      "text": "Qual é a coisa mais simples que eu faço e que achas romântica?"
+    },
+    {
+      "id": "L1-023",
+      "text": "Se hoje tivéssemos uma tarde livre, o que te apetecia fazer?"
+    },
+    {
+      "id": "L1-024",
+      "text": "Qual é a minha mania de que mais gostas?"
+    },
+    {
+      "id": "L1-025",
+      "text": "Em que tipo de situação achas que fico mais à vontade?"
+    },
+    {
+      "id": "L1-026",
+      "text": "Qual foi o melhor elogio que já te fiz, na tua opinião?"
+    },
+    {
+      "id": "L1-027",
+      "text": "Qual é o cheiro que te faz lembrar de mim?"
+    },
+    {
+      "id": "L1-028",
+      "text": "O que mais gostas na maneira como eu conto histórias?"
+    },
+    {
+      "id": "L1-029",
+      "text": "Que comida eu faço, ou compro, de que mais gostas?"
+    },
+    {
+      "id": "L1-030",
+      "text": "Qual é a parte mais divertida de ir às compras comigo?"
+    },
+    {
+      "id": "L1-031",
+      "text": "De que alcunha nossa gostas mais e de onde é que ela veio?"
+    },
+    {
+      "id": "L1-032",
+      "text": "O que achas que eu faria primeiro se ganhasse um dia inteiro de folga só para mim?"
+    },
+    {
+      "id": "L1-033",
+      "text": "Qual é a coisa que eu digo que te acalma sempre?"
+    },
+    {
+      "id": "L1-034",
+      "text": "Qual é a tua maneira preferida de passar uma noite de chuva comigo?"
+    },
+    {
+      "id": "L1-035",
+      "text": "Qual foi o momento mais engraçado que tivemos esta semana?"
+    },
+    {
+      "id": "L1-036",
+      "text": "O que gostavas que eu te perguntasse mais vezes?"
+    },
+    {
+      "id": "L1-037",
+      "text": "Qual é a melhor parte de chegar a casa e encontrar-me lá?"
+    },
+    {
+      "id": "L1-038",
+      "text": "Que hábito meu achas que combina mais com os teus?"
+    },
+    {
+      "id": "L1-039",
+      "text": "Que tipo de mensagem minha te faz sorrir a meio do trabalho?"
+    },
+    {
+      "id": "L1-040",
+      "text": "Qual é a nossa piada privada preferida?"
+    },
+    {
+      "id": "L1-041",
+      "text": "O que é que eu faço de manhã que achas engraçado?"
+    },
+    {
+      "id": "L1-042",
+      "text": "Qual é o teu lanche preferido para partilhar comigo?"
+    },
+    {
+      "id": "L1-043",
+      "text": "Que atividade parva fazemos que não trocarias por nada?"
+    },
+    {
+      "id": "L1-044",
+      "text": "O que achas que mudou mais na nossa rotina desde que começámos a namorar?"
+    },
+    {
+      "id": "L1-045",
+      "text": "Qual é a tua recordação preferida de um dia normal ao meu lado?"
+    },
+    {
+      "id": "L1-046",
+      "text": "Qual é a melhor maneira de me animar quando estou de mau humor, na tua opinião?"
+    },
+    {
+      "id": "L1-047",
+      "text": "Que jogo devíamos jogar juntos mais vezes?"
+    },
+    {
+      "id": "L1-048",
+      "text": "Qual é a coisa de que eu me esqueço sempre e a que tu já te habituaste?"
+    },
+    {
+      "id": "L1-049",
+      "text": "O que mais gostas de fazer quando estamos os dois em silêncio?"
+    },
+    {
+      "id": "L1-050",
+      "text": "Qual é a nossa maior conquista doméstica até hoje?"
+    },
+    {
+      "id": "L1-051",
+      "text": "De que mania minha sentes mais falta quando estamos longe?"
+    },
+    {
+      "id": "L1-052",
+      "text": "Qual foi a última coisa que eu fiz que te surpreendeu pela positiva?"
+    },
+    {
+      "id": "L1-053",
+      "text": "Que sítio do nosso bairro ou da nossa cidade tem tudo a ver connosco?"
+    },
+    {
+      "id": "L1-054",
+      "text": "Qual é a melhor parte de cozinhar ou comer comigo?"
+    },
+    {
+      "id": "L1-055",
+      "text": "De que roupa minha gostas mais?"
+    },
+    {
+      "id": "L1-056",
+      "text": "O que achas que os nossos amigos dizem de nós como casal?"
+    },
+    {
+      "id": "L1-057",
+      "text": "De que pequena tradição nossa gostas mais?"
+    },
+    {
+      "id": "L1-058",
+      "text": "Qual é a primeira coisa que me contas quando acontece algo bom?"
+    },
+    {
+      "id": "L1-059",
+      "text": "Qual é a maneira mais rápida de me fazer rir, pela tua experiência?"
+    },
+    {
+      "id": "L1-060",
+      "text": "O que achas que eu mais admiro em ti?"
+    },
+    {
+      "id": "L1-061",
+      "text": "Que tipo de passeio barato connosco aceitas sempre?"
+    },
+    {
+      "id": "L1-062",
+      "text": "Que palavra resume como te sentes quando estamos juntos num dia tranquilo?"
+    },
+    {
+      "id": "L1-063",
+      "text": "Qual foi o melhor pequeno-almoço que já tomámos juntos?"
+    },
+    {
+      "id": "L1-064",
+      "text": "O que achas que eu faço quando não estás a olhar?"
+    },
+    {
+      "id": "L1-065",
+      "text": "Qual é o teu emoji preferido para me enviar e o que significa?"
+    },
+    {
+      "id": "L1-066",
+      "text": "Qual é a coisa mais fixe que já aprendi contigo?"
+    },
+    {
+      "id": "L1-067",
+      "text": "Que coisa do dia a dia gostavas de transformar num ritual nosso?"
+    },
+    {
+      "id": "L1-068",
+      "text": "Em que momento do dia sentes mais saudades minhas?"
+    },
+    {
+      "id": "L1-069",
+      "text": "O que gostavas de me ensinar que eu ainda não sei?"
+    },
+    {
+      "id": "L1-070",
+      "text": "Qual é a melhor forma de me acordar sem me pôr de mau humor?"
+    },
+    {
+      "id": "L1-071",
+      "text": "Que comportamento meu nas festas achas mais engraçado?"
+    },
+    {
+      "id": "L1-072",
+      "text": "Qual é a coisa mais doce que já fiz quando estavas doente?"
+    },
+    {
+      "id": "L1-073",
+      "text": "Que tipo de filme gostas mais de ver comigo do que sem mim?"
+    },
+    {
+      "id": "L1-074",
+      "text": "Qual foi a última conversa parva que tivemos e de que adoraste?"
+    },
+    {
+      "id": "L1-075",
+      "text": "Que mania tua achas que eu já aprendi a amar?"
+    },
+    {
+      "id": "L1-076",
+      "text": "Qual é a tua maneira preferida de começar o fim de semana comigo?"
+    },
+    {
+      "id": "L1-077",
+      "text": "O que achas que eu devia experimentar pelo menos uma vez?"
+    },
+    {
+      "id": "L1-078",
+      "text": "Qual é a playlist que mais combina connosco?"
+    },
+    {
+      "id": "L1-079",
+      "text": "O que é que eu faço que te faz sentir em casa?"
+    },
+    {
+      "id": "L1-080",
+      "text": "Qual seria o nosso pedido perfeito numa pastelaria?"
+    },
+    {
+      "id": "L1-081",
+      "text": "De que parte mais gostas quando viajamos, mesmo que seja perto?"
+    },
+    {
+      "id": "L1-082",
+      "text": "Qual foi a última pequena prenda que te dei de que gostaste mesmo?"
+    },
+    {
+      "id": "L1-083",
+      "text": "O que mais gostas de me ver a fazer?"
+    },
+    {
+      "id": "L1-084",
+      "text": "Que talento tenho eu e às vezes me esqueço de que tenho?"
+    },
+    {
+      "id": "L1-085",
+      "text": "Qual é a melhor hora do dia para conversar comigo, na tua opinião?"
+    },
+    {
+      "id": "L1-086",
+      "text": "Qual é a nossa combinação perfeita de comida e filme?"
+    },
+    {
+      "id": "L1-087",
+      "text": "Qual foi a primeira mensagem minha que te lembras de ter recebido?"
+    },
+    {
+      "id": "L1-088",
+      "text": "O que gostavas de fazer comigo no próximo feriado?"
+    },
+    {
+      "id": "L1-089",
+      "text": "Qual é a coisa mais engraçada que já fiz para te agradar?"
+    },
+    {
+      "id": "L1-090",
+      "text": "Qual é a nossa maneira de fazer as pazes depois de uma discussão parva?"
+    },
+    {
+      "id": "L1-091",
+      "text": "Que coisa sobre mim contarias primeiro a alguém que não me conhece?"
+    },
+    {
+      "id": "L1-092",
+      "text": "Qual é a tua parte preferida do meu sorriso, ou da minha gargalhada?"
+    },
+    {
+      "id": "L1-093",
+      "text": "Que pequena mudança tornaria a nossa casa ainda mais acolhedora?"
+    },
+    {
+      "id": "L1-094",
+      "text": "Que sítio gostavas de conhecer comigo ainda este ano?"
+    },
+    {
+      "id": "L1-095",
+      "text": "Qual é o nosso tempo preferido para sairmos juntos?"
+    },
+    {
+      "id": "L1-096",
+      "text": "O que achas que tenho de mais parecido com a tua família?"
+    },
+    {
+      "id": "L1-097",
+      "text": "Qual é a tua forma preferida de me dizer que gostas de mim sem usar palavras?"
+    },
+    {
+      "id": "L1-098",
+      "text": "Qual foi o melhor dia que tivemos sem gastar quase nada?"
+    },
+    {
+      "id": "L1-099",
+      "text": "O que mais gostas de me ouvir contar sobre o meu dia?"
+    },
+    {
+      "id": "L1-100",
+      "text": "Qual é a coisa mais engraçada que fazemos quando estamos só os dois em casa?"
+    }
+  ]
+}

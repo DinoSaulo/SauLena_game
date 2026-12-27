@@ -1,0 +1,407 @@
+{
+  "level": 3,
+  "title": "Experiências partilhadas",
+  "description": "Recordações, histórias e momentos que já viveram juntos.",
+  "questions": [
+    {
+      "id": "L3-001",
+      "text": "Qual foi o nosso pior encontro?"
+    },
+    {
+      "id": "L3-002",
+      "text": "Qual foi o nosso melhor encontro até hoje e o que o tornou especial?"
+    },
+    {
+      "id": "L3-003",
+      "text": "Do que te lembras mais do dia em que nos conhecemos?"
+    },
+    {
+      "id": "L3-004",
+      "text": "Qual foi a primeira viagem que fizemos juntos e o que mais te marcou nela?"
+    },
+    {
+      "id": "L3-005",
+      "text": "Qual foi o momento em que percebeste que estavas a gostar de mim a sério?"
+    },
+    {
+      "id": "L3-006",
+      "text": "Qual foi a situação mais caótica que já enfrentámos juntos e de que conseguimos rir depois?"
+    },
+    {
+      "id": "L3-007",
+      "text": "Qual foi a primeira vez que sentiste que podias ser exatamente quem és comigo?"
+    },
+    {
+      "id": "L3-008",
+      "text": "Qual foi a refeição mais memorável que já partilhámos?"
+    },
+    {
+      "id": "L3-009",
+      "text": "Como foi o nosso primeiro beijo do teu ponto de vista?"
+    },
+    {
+      "id": "L3-010",
+      "text": "Qual é a fotografia nossa de que mais gostas e qual é a história por trás dela?"
+    },
+    {
+      "id": "L3-011",
+      "text": "Qual foi a nossa primeira discussão e o que te lembras dela hoje?"
+    },
+    {
+      "id": "L3-012",
+      "text": "Qual foi o momento em que tiveste mais orgulho de mim?"
+    },
+    {
+      "id": "L3-013",
+      "text": "Qual foi a aventura mais inesperada que vivemos?"
+    },
+    {
+      "id": "L3-014",
+      "text": "O que te lembras da primeira vez que conheceste alguém da minha família?"
+    },
+    {
+      "id": "L3-015",
+      "text": "Qual foi a prenda que te dei que mais te emocionou?"
+    },
+    {
+      "id": "L3-016",
+      "text": "Qual foi a noite mais divertida que já tivemos juntos?"
+    },
+    {
+      "id": "L3-017",
+      "text": "Qual foi a vez em que cuidei de ti e isso fez a diferença?"
+    },
+    {
+      "id": "L3-018",
+      "text": "Qual foi o sítio mais bonito que já vimos juntos?"
+    },
+    {
+      "id": "L3-019",
+      "text": "Que recordação nossa te faz rir sem razão quando pensas nela?"
+    },
+    {
+      "id": "L3-020",
+      "text": "Qual foi a decisão que tomámos juntos e que correu mesmo bem?"
+    },
+    {
+      "id": "L3-021",
+      "text": "Qual foi o pior aperto que passámos numa viagem?"
+    },
+    {
+      "id": "L3-022",
+      "text": "Qual foi o primeiro filme que vimos juntos e o que achaste dele na altura?"
+    },
+    {
+      "id": "L3-023",
+      "text": "Qual foi a primeira mensagem que te deixou em suspenso à espera da minha resposta?"
+    },
+    {
+      "id": "L3-024",
+      "text": "Qual foi o dia em que sentiste mais a minha falta?"
+    },
+    {
+      "id": "L3-025",
+      "text": "Qual foi a nossa conversa mais longa e sobre o que era?"
+    },
+    {
+      "id": "L3-026",
+      "text": "Qual foi a vez em que nos divertimos mais sem termos planeado nada?"
+    },
+    {
+      "id": "L3-027",
+      "text": "Qual foi a festa ou o evento em que nos divertimos mais juntos?"
+    },
+    {
+      "id": "L3-028",
+      "text": "O que te lembras do nosso primeiro aniversário de namoro?"
+    },
+    {
+      "id": "L3-029",
+      "text": "Qual foi a primeira vez que me viste chorar, ou que eu te vi chorar, e o que sentiste?"
+    },
+    {
+      "id": "L3-030",
+      "text": "Qual foi a mudança mais importante que vivemos juntos?"
+    },
+    {
+      "id": "L3-031",
+      "text": "Que música te leva diretamente a um momento nosso?"
+    },
+    {
+      "id": "L3-032",
+      "text": "Qual foi a vez em que nos perdemos e acabámos por encontrar algo melhor?"
+    },
+    {
+      "id": "L3-033",
+      "text": "Qual foi a coisa mais corajosa que fizemos juntos?"
+    },
+    {
+      "id": "L3-034",
+      "text": "Qual foi a primeira alcunha que te dei e o que achaste dela?"
+    },
+    {
+      "id": "L3-035",
+      "text": "Qual foi a primeira vez que cozinhámos juntos e como correu?"
+    },
+    {
+      "id": "L3-036",
+      "text": "Qual foi o momento em que mais sentiste que eu estava a cuidar de ti?"
+    },
+    {
+      "id": "L3-037",
+      "text": "Qual foi a surpresa mais fixe que algum de nós já fez ao outro?"
+    },
+    {
+      "id": "L3-038",
+      "text": "Qual foi o dia mais difícil que atravessámos juntos?"
+    },
+    {
+      "id": "L3-039",
+      "text": "Qual é a recordação mais parva que, por alguma razão, nunca esqueceste?"
+    },
+    {
+      "id": "L3-040",
+      "text": "Qual foi a primeira vez que me apresentaste como o teu par?"
+    },
+    {
+      "id": "L3-041",
+      "text": "Qual foi o sítio onde passámos mais vergonha juntos?"
+    },
+    {
+      "id": "L3-042",
+      "text": "Qual foi o momento em que percebeste que eu te conhecia bem?"
+    },
+    {
+      "id": "L3-043",
+      "text": "O que te lembras da primeira noite em que dormimos na mesma casa?"
+    },
+    {
+      "id": "L3-044",
+      "text": "Qual foi o melhor conselho que eu já te dei?"
+    },
+    {
+      "id": "L3-045",
+      "text": "Qual foi a vez em que nos rimos tanto que chegou a doer a barriga?"
+    },
+    {
+      "id": "L3-046",
+      "text": "Que experiência nossa gostavas de repetir exatamente igual?"
+    },
+    {
+      "id": "L3-047",
+      "text": "Qual foi a pior ideia que tivemos juntos e que ficou para a história?"
+    },
+    {
+      "id": "L3-048",
+      "text": "Qual foi a primeira prenda que compraste para mim e como a escolheste?"
+    },
+    {
+      "id": "L3-049",
+      "text": "Qual foi a primeira vez que sentiste ciúmes de mim?"
+    },
+    {
+      "id": "L3-050",
+      "text": "Em que viagem sentiste mais proximidade entre nós?"
+    },
+    {
+      "id": "L3-051",
+      "text": "Qual foi o momento em que mais sentiste um frio na barriga comigo por perto?"
+    },
+    {
+      "id": "L3-052",
+      "text": "Qual foi a vez em que resolvemos um problema juntos e sentimos orgulho?"
+    },
+    {
+      "id": "L3-053",
+      "text": "Qual é a memória mais antiga que tens de mim?"
+    },
+    {
+      "id": "L3-054",
+      "text": "Qual foi o maior mal-entendido que já tivemos?"
+    },
+    {
+      "id": "L3-055",
+      "text": "Qual foi o momento em que sentiste que nos tínhamos tornado uma família?"
+    },
+    {
+      "id": "L3-056",
+      "text": "Qual foi o concerto, a peça ou o evento mais marcante que vimos juntos?"
+    },
+    {
+      "id": "L3-057",
+      "text": "Qual foi a primeira vez que cuidaste de mim quando estive doente?"
+    },
+    {
+      "id": "L3-058",
+      "text": "Qual foi o fim de semana mais preguiçoso e perfeito que já tivemos?"
+    },
+    {
+      "id": "L3-059",
+      "text": "Qual foi o primeiro grande plano que fizemos e concretizámos?"
+    },
+    {
+      "id": "L3-060",
+      "text": "Qual foi o momento mais romântico que vivemos sem querer?"
+    },
+    {
+      "id": "L3-061",
+      "text": "Qual foi a vez em que te surpreendi com uma reação que não esperavas?"
+    },
+    {
+      "id": "L3-062",
+      "text": "Qual foi a comida mais estranha que provámos juntos?"
+    },
+    {
+      "id": "L3-063",
+      "text": "Qual foi a primeira vez que percebeste que eu me preocupava contigo?"
+    },
+    {
+      "id": "L3-064",
+      "text": "Qual foi o momento em que mais nos sentimos uma equipa contra o mundo?"
+    },
+    {
+      "id": "L3-065",
+      "text": "O que te lembras do dia em que decidimos namorar?"
+    },
+    {
+      "id": "L3-066",
+      "text": "Qual foi a nossa melhor noite de conversa até de madrugada?"
+    },
+    {
+      "id": "L3-067",
+      "text": "Qual foi a situação em que mais admiraste a minha calma, ou a minha coragem?"
+    },
+    {
+      "id": "L3-068",
+      "text": "Qual foi a última vez que fizemos juntos alguma coisa pela primeira vez?"
+    },
+    {
+      "id": "L3-069",
+      "text": "Qual foi a vez em que um plano nosso correu completamente mal?"
+    },
+    {
+      "id": "L3-070",
+      "text": "Qual foi o momento em que sentiste mais saudades de casa estando comigo?"
+    },
+    {
+      "id": "L3-071",
+      "text": "Qual foi o melhor dos teus aniversários que passámos juntos?"
+    },
+    {
+      "id": "L3-072",
+      "text": "Qual foi a coisa mais difícil que tivemos de decidir juntos?"
+    },
+    {
+      "id": "L3-073",
+      "text": "Que recordação nossa gostavas de contar aos teus netos?"
+    },
+    {
+      "id": "L3-074",
+      "text": "Como foi a primeira vez que conheceste os meus amigos e como te sentiste?"
+    },
+    {
+      "id": "L3-075",
+      "text": "Qual foi a vez em que discutimos mais por causa de um caminho ou de um mapa?"
+    },
+    {
+      "id": "L3-076",
+      "text": "Qual foi a primeira vez que te riste de uma piada minha que mais ninguém percebeu?"
+    },
+    {
+      "id": "L3-077",
+      "text": "Qual foi a manhã mais bonita que já tivemos juntos?"
+    },
+    {
+      "id": "L3-078",
+      "text": "Qual foi o sítio onde sentiste que podias viver comigo?"
+    },
+    {
+      "id": "L3-079",
+      "text": "Que objeto da casa guarda uma recordação nossa?"
+    },
+    {
+      "id": "L3-080",
+      "text": "Qual foi o primeiro grande gasto que fizemos juntos?"
+    },
+    {
+      "id": "L3-081",
+      "text": "Qual foi a vez em que fizemos as pazes de uma forma inesquecível?"
+    },
+    {
+      "id": "L3-082",
+      "text": "Qual foi o momento em que percebeste que eu tinha mudado alguma coisa em ti?"
+    },
+    {
+      "id": "L3-083",
+      "text": "Qual foi a experiência mais nova que experimentámos como casal?"
+    },
+    {
+      "id": "L3-084",
+      "text": "Qual foi a primeira vez que passámos uma data importante longe um do outro?"
+    },
+    {
+      "id": "L3-085",
+      "text": "Qual foi o dia em que percebeste que confiavas em mim?"
+    },
+    {
+      "id": "L3-086",
+      "text": "Qual foi a pior chuva, frio ou calor que apanhámos juntos?"
+    },
+    {
+      "id": "L3-087",
+      "text": "Qual foi o momento em que sentiste mais orgulho de nós os dois como casal?"
+    },
+    {
+      "id": "L3-088",
+      "text": "Qual foi o primeiro hábito que criámos como casal?"
+    },
+    {
+      "id": "L3-089",
+      "text": "Qual foi a última vez que sentiste borboletas no estômago por minha causa?"
+    },
+    {
+      "id": "L3-090",
+      "text": "Qual foi a vez em que mais nos ajudámos num momento de stress?"
+    },
+    {
+      "id": "L3-091",
+      "text": "Que sítio visitámos de que não gostámos, mas que nos deu boas gargalhadas?"
+    },
+    {
+      "id": "L3-092",
+      "text": "Qual foi a declaração mais sincera que já te fiz?"
+    },
+    {
+      "id": "L3-093",
+      "text": "Que momento nosso achas que eu já nem me lembro, mas tu guardas com carinho?"
+    },
+    {
+      "id": "L3-094",
+      "text": "Qual foi o primeiro sonho que realizámos juntos?"
+    },
+    {
+      "id": "L3-095",
+      "text": "Qual foi o momento em que sentiste que nos entendíamos sem palavras?"
+    },
+    {
+      "id": "L3-096",
+      "text": "Qual foi a viagem mais curta e mais divertida que já fizemos?"
+    },
+    {
+      "id": "L3-097",
+      "text": "Qual foi a última vez em que pensaste: que sorte que eu tenho?"
+    },
+    {
+      "id": "L3-098",
+      "text": "Qual foi a situação em que mostrámos mais paciência um com o outro?"
+    },
+    {
+      "id": "L3-099",
+      "text": "Qual foi a primeira vez que fizemos planos para o futuro em voz alta?"
+    },
+    {
+      "id": "L3-100",
+      "text": "Que momento deste último ano mais gostavas de guardar para sempre?"
+    }
+  ]
+}

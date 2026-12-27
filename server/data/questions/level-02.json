@@ -1,0 +1,407 @@
+{
+  "level": 2,
+  "title": "Criatividade e imaginação",
+  "description": "Cenários criativos para imaginar juntos e ver a relação por novos ângulos.",
+  "questions": [
+    {
+      "id": "L2-001",
+      "text": "Se tivéssemos uma máquina do tempo, para que época gostavas de viajar comigo?"
+    },
+    {
+      "id": "L2-002",
+      "text": "Se pudéssemos viver dentro de qualquer filme, que universo escolherias para nós?"
+    },
+    {
+      "id": "L2-003",
+      "text": "Se ganhássemos uma casa em qualquer parte do mundo, onde seria e como seria?"
+    },
+    {
+      "id": "L2-004",
+      "text": "Se pudesses ter um superpoder só para usar na nossa relação, qual seria?"
+    },
+    {
+      "id": "L2-005",
+      "text": "Se a nossa história fosse um livro, como seria a capa?"
+    },
+    {
+      "id": "L2-006",
+      "text": "Se pudéssemos criar um feriado só nosso, o que celebraríamos e como?"
+    },
+    {
+      "id": "L2-007",
+      "text": "Se pudéssemos jantar com qualquer casal da história ou da ficção, quem escolherias?"
+    },
+    {
+      "id": "L2-008",
+      "text": "Se tivéssemos de viver um ano numa pequena cidade de outro país, qual seria?"
+    },
+    {
+      "id": "L2-009",
+      "text": "Se pudesses inventar uma lei só para a nossa casa, qual seria?"
+    },
+    {
+      "id": "L2-010",
+      "text": "Se fôssemos donos de um pequeno negócio juntos, o que seria?"
+    },
+    {
+      "id": "L2-011",
+      "text": "Se pudéssemos reviver um dia qualquer com outro final, que dia seria?"
+    },
+    {
+      "id": "L2-012",
+      "text": "Se pudesses desenhar o nosso quarto de sonho, o que teria?"
+    },
+    {
+      "id": "L2-013",
+      "text": "Se tivéssemos de criar uma receita com o nosso nome, que ingredientes teria?"
+    },
+    {
+      "id": "L2-014",
+      "text": "Se pudesses ver-me em qualquer profissão durante um dia, qual seria?"
+    },
+    {
+      "id": "L2-015",
+      "text": "Se fôssemos astronautas numa missão de um ano, como passaríamos o tempo?"
+    },
+    {
+      "id": "L2-016",
+      "text": "Se pudesses dar à nossa relação uma banda sonora com cinco músicas, quais seriam?"
+    },
+    {
+      "id": "L2-017",
+      "text": "Se pudéssemos ter um dia inteiro sem regra nenhuma, o que faríamos?"
+    },
+    {
+      "id": "L2-018",
+      "text": "Se pudéssemos aprender juntos qualquer competência de forma instantânea, qual seria?"
+    },
+    {
+      "id": "L2-019",
+      "text": "Se tivéssemos um carro antigo para uma viagem sem destino, para onde iríamos?"
+    },
+    {
+      "id": "L2-020",
+      "text": "Se pudesses congelar um momento nosso para revisitar quando quisesses, qual seria?"
+    },
+    {
+      "id": "L2-021",
+      "text": "Se fôssemos personagens de um videojogo, quais seriam as nossas habilidades?"
+    },
+    {
+      "id": "L2-022",
+      "text": "Se pudesses escrever uma carta para nós daqui a vinte anos, o que perguntarias?"
+    },
+    {
+      "id": "L2-023",
+      "text": "Se pudéssemos ter um animal fantástico de estimação, qual seria?"
+    },
+    {
+      "id": "L2-024",
+      "text": "Se pudesses trocar de vida com qualquer pessoa durante uma semana, levando-me contigo, quem seria?"
+    },
+    {
+      "id": "L2-025",
+      "text": "Se a nossa relação fosse uma paisagem, como seria?"
+    },
+    {
+      "id": "L2-026",
+      "text": "Se pudéssemos construir uma casa na árvore, o que não poderia faltar?"
+    },
+    {
+      "id": "L2-027",
+      "text": "Se pudesses acrescentar uma hora extra ao dia só para nós, o que faríamos nela?"
+    },
+    {
+      "id": "L2-028",
+      "text": "Se pudéssemos ficar invisíveis durante um dia juntos, que asneiras faríamos?"
+    },
+    {
+      "id": "L2-029",
+      "text": "Se pudesses planear um encontro com orçamento ilimitado, como seria?"
+    },
+    {
+      "id": "L2-030",
+      "text": "Se pudesses planear um encontro quase sem dinheiro nenhum, como seria?"
+    },
+    {
+      "id": "L2-031",
+      "text": "Se pudéssemos ver um momento da nossa vida em câmara lenta, qual escolherias?"
+    },
+    {
+      "id": "L2-032",
+      "text": "Se pudesses ler a minha mente durante um minuto, em que momento escolherias fazê-lo?"
+    },
+    {
+      "id": "L2-033",
+      "text": "Se fôssemos personagens de uma série, qual seria o enredo da primeira temporada?"
+    },
+    {
+      "id": "L2-034",
+      "text": "Se pudesses dar-me um título de nobreza inventado, qual seria?"
+    },
+    {
+      "id": "L2-035",
+      "text": "Se pudéssemos ter um jardim mágico, o que plantaríamos nele?"
+    },
+    {
+      "id": "L2-036",
+      "text": "Se fôssemos inventores, que problema do dia a dia do casal resolveríamos?"
+    },
+    {
+      "id": "L2-037",
+      "text": "Se pudesses conversar comigo em criança, o que me dirias?"
+    },
+    {
+      "id": "L2-038",
+      "text": "Se pudéssemos passar um mês sem internet numa cabana, como seriam os nossos dias?"
+    },
+    {
+      "id": "L2-039",
+      "text": "Se pudesses escolher uma cor para representar cada um de nós, quais seriam?"
+    },
+    {
+      "id": "L2-040",
+      "text": "Se fôssemos um casal de detetives, qual seria o nosso primeiro caso?"
+    },
+    {
+      "id": "L2-041",
+      "text": "Se pudesses criar um prémio para me dar, como se chamaria?"
+    },
+    {
+      "id": "L2-042",
+      "text": "Se a nossa relação fosse um prato, qual seria a receita?"
+    },
+    {
+      "id": "L2-043",
+      "text": "Se pudéssemos viver em qualquer época da história durante um ano, qual seria?"
+    },
+    {
+      "id": "L2-044",
+      "text": "Se pudesses criar um ritual anual só nosso, como seria?"
+    },
+    {
+      "id": "L2-045",
+      "text": "Se pudéssemos enviar uma mensagem a nós próprios no dia em que nos conhecemos, o que diríamos?"
+    },
+    {
+      "id": "L2-046",
+      "text": "Se fôssemos uma constelação, que forma teríamos?"
+    },
+    {
+      "id": "L2-047",
+      "text": "Se pudesses transformar uma recordação nossa num quadro, qual seria?"
+    },
+    {
+      "id": "L2-048",
+      "text": "Se pudéssemos ter qualquer artista a tocar só para nós numa noite, quem seria?"
+    },
+    {
+      "id": "L2-049",
+      "text": "Se pudesses inventar uma palavra nova para descrever o que temos, qual seria?"
+    },
+    {
+      "id": "L2-050",
+      "text": "Se fôssemos dar a volta ao mundo de comboio, qual seria a primeira paragem?"
+    },
+    {
+      "id": "L2-051",
+      "text": "Se pudesses escolher um dom para eu ter, qual seria?"
+    },
+    {
+      "id": "L2-052",
+      "text": "Se pudéssemos conversar com os nossos netos imaginários, o que lhes contarias sobre nós?"
+    },
+    {
+      "id": "L2-053",
+      "text": "Se nós os dois fôssemos uma invenção, qual seria a nossa utilidade?"
+    },
+    {
+      "id": "L2-054",
+      "text": "Se pudesses escrever uma regra para todos os casais do mundo, qual seria?"
+    },
+    {
+      "id": "L2-055",
+      "text": "Se pudéssemos acordar amanhã a falar uma língua nova, qual escolherias?"
+    },
+    {
+      "id": "L2-056",
+      "text": "Se pudesses transformar a nossa história num musical, qual seria a música principal?"
+    },
+    {
+      "id": "L2-057",
+      "text": "Se pudéssemos viver no fundo do mar ou numa estação espacial, o que escolherias?"
+    },
+    {
+      "id": "L2-058",
+      "text": "Se tivéssemos de criar um brasão para a nossa família, o que teria?"
+    },
+    {
+      "id": "L2-059",
+      "text": "Se pudesses levar-me a conhecer qualquer lugar do teu passado, qual seria?"
+    },
+    {
+      "id": "L2-060",
+      "text": "Se pudéssemos fazer uma viagem só com o que coubesse numa mochila, para onde iríamos?"
+    },
+    {
+      "id": "L2-061",
+      "text": "Se fosses escrever um poema sobre mim, com que palavra começarias?"
+    },
+    {
+      "id": "L2-062",
+      "text": "Se pudéssemos mudar de cidade amanhã sem nenhum problema prático, para onde iríamos?"
+    },
+    {
+      "id": "L2-063",
+      "text": "Se pudesses criar uma aplicação para casais, o que faria?"
+    },
+    {
+      "id": "L2-064",
+      "text": "Se pudéssemos passar uma tarde connosco próprios de há dez anos, o que faríamos?"
+    },
+    {
+      "id": "L2-065",
+      "text": "Se a nossa casa tivesse uma divisão secreta, para que serviria?"
+    },
+    {
+      "id": "L2-066",
+      "text": "Se pudesses dar um nome à nossa maneira de amar, qual seria?"
+    },
+    {
+      "id": "L2-067",
+      "text": "Se tivéssemos de dar uma aula juntos, qual seria o tema?"
+    },
+    {
+      "id": "L2-068",
+      "text": "Se pudesses carregar num botão para saltar a parte aborrecida de qualquer tarefa, qual escolherias?"
+    },
+    {
+      "id": "L2-069",
+      "text": "Se pudesses escolher um filme para vermos todos os anos no mesmo dia, qual seria?"
+    },
+    {
+      "id": "L2-070",
+      "text": "Se pudesses descrever o nosso futuro como um quadro, que cenas teria?"
+    },
+    {
+      "id": "L2-071",
+      "text": "Se pudéssemos ter uma conversa juntos com qualquer pessoa que já morreu, quem seria?"
+    },
+    {
+      "id": "L2-072",
+      "text": "Se pudesses transformar uma qualidade minha num objeto, o que seria?"
+    },
+    {
+      "id": "L2-073",
+      "text": "Se fizéssemos hoje uma cápsula do tempo, o que poríamos lá dentro?"
+    },
+    {
+      "id": "L2-074",
+      "text": "Se pudéssemos ter um dia em que toda a gente fizesse o que disséssemos, o que mandaríamos?"
+    },
+    {
+      "id": "L2-075",
+      "text": "Se pudesses escolher uma paisagem para ver da nossa janela todas as manhãs, qual seria?"
+    },
+    {
+      "id": "L2-076",
+      "text": "Se fôssemos uma dupla de exploradores, que lugar desconhecido iríamos descobrir?"
+    },
+    {
+      "id": "L2-077",
+      "text": "Se pudesses misturar uma memória minha com uma tua para criar um dia perfeito, como seria?"
+    },
+    {
+      "id": "L2-078",
+      "text": "Se pudéssemos gravar um documentário sobre a nossa vida, qual seria o título?"
+    },
+    {
+      "id": "L2-079",
+      "text": "Se pudesses ter qualquer animal falante como conselheiro do casal, qual seria?"
+    },
+    {
+      "id": "L2-080",
+      "text": "Se pudéssemos voltar à infância e brincar juntos, qual seria a brincadeira?"
+    },
+    {
+      "id": "L2-081",
+      "text": "Se pudesses criar um sabor de gelado inspirado em mim, qual seria?"
+    },
+    {
+      "id": "L2-082",
+      "text": "Se pudéssemos passar uma temporada numa quinta, quem trataria de quê?"
+    },
+    {
+      "id": "L2-083",
+      "text": "Se pudesses oferecer-me uma estrela, que nome teria?"
+    },
+    {
+      "id": "L2-084",
+      "text": "Se pudéssemos trocar de profissão durante um ano, o que gostavas que fizéssemos?"
+    },
+    {
+      "id": "L2-085",
+      "text": "Se pudesses escolher a cidade onde vamos envelhecer, qual seria?"
+    },
+    {
+      "id": "L2-086",
+      "text": "Se a nossa relação tivesse um slogan, qual seria?"
+    },
+    {
+      "id": "L2-087",
+      "text": "Se pudesses planear o nosso dia perfeito de manhã à noite, como seria?"
+    },
+    {
+      "id": "L2-088",
+      "text": "Se fôssemos chefs de um restaurante temático, qual seria o tema?"
+    },
+    {
+      "id": "L2-089",
+      "text": "Se pudesses aprender qualquer coisa que eu sei fazer, o que escolherias?"
+    },
+    {
+      "id": "L2-090",
+      "text": "Se pudéssemos passar um fim de semana dentro de qualquer obra de arte, qual seria?"
+    },
+    {
+      "id": "L2-091",
+      "text": "Se pudesses transformar o nosso primeiro encontro num conto de fadas, como começaria?"
+    },
+    {
+      "id": "L2-092",
+      "text": "Se pudéssemos inventar uma tradição de Natal ou de passagem de ano, qual seria?"
+    },
+    {
+      "id": "L2-093",
+      "text": "Se pudesses desenhar um mapa da nossa relação, quais seriam os lugares mais importantes?"
+    },
+    {
+      "id": "L2-094",
+      "text": "Se pudéssemos ter um robô ajudante, que personalidade teria?"
+    },
+    {
+      "id": "L2-095",
+      "text": "Se pudesses dar um conselho ao casal que seremos daqui a dez anos, qual seria?"
+    },
+    {
+      "id": "L2-096",
+      "text": "Se pudéssemos ser outra espécie durante um dia, o que seríamos?"
+    },
+    {
+      "id": "L2-097",
+      "text": "Se pudesses colecionar alguma coisa comigo, o que seria?"
+    },
+    {
+      "id": "L2-098",
+      "text": "Se tivéssemos um jornal só do casal, qual seria a manchete de hoje?"
+    },
+    {
+      "id": "L2-099",
+      "text": "Se pudesses escolher um superpoder para mim e outro para ti, quais combinariam?"
+    },
+    {
+      "id": "L2-100",
+      "text": "Se a nossa vida fosse uma viagem de estrada, em que parte do caminho estaríamos agora?"
+    }
+  ]
+}

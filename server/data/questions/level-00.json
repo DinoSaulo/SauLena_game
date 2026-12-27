@@ -1,0 +1,407 @@
+{
+  "level": 0,
+  "title": "Humor e diversão",
+  "description": "Perguntas engraçadas para rir juntos, explorar diferenças e quebrar o gelo.",
+  "questions": [
+    {
+      "id": "L0-001",
+      "text": "Onde estão as nossas maiores diferenças?"
+    },
+    {
+      "id": "L0-002",
+      "text": "Qual de nós sobreviveria menos tempo numa ilha deserta?"
+    },
+    {
+      "id": "L0-003",
+      "text": "Qual é a mania mais engraçada que o outro tem?"
+    },
+    {
+      "id": "L0-004",
+      "text": "Se fôssemos uma dupla de comédia, qual seria o nome do nosso espetáculo?"
+    },
+    {
+      "id": "L0-005",
+      "text": "Qual de nós seria pior como concorrente de um reality show, e porquê?"
+    },
+    {
+      "id": "L0-006",
+      "text": "Que música combina com a maneira como eu acordo de manhã?"
+    },
+    {
+      "id": "L0-007",
+      "text": "Se eu fosse um animal, qual seria e porquê?"
+    },
+    {
+      "id": "L0-008",
+      "text": "Qual é a palavra ou expressão que eu digo tanto que já se tornou a minha imagem de marca?"
+    },
+    {
+      "id": "L0-009",
+      "text": "Quem de nós perderia mais depressa num jogo às escondidas?"
+    },
+    {
+      "id": "L0-010",
+      "text": "Qual é a coisa mais estranha que já me viste comer?"
+    },
+    {
+      "id": "L0-011",
+      "text": "Se fôssemos personagens de desenhos animados, quem seríamos?"
+    },
+    {
+      "id": "L0-012",
+      "text": "Qual dos meus hábitos imitarias numa paródia sobre mim?"
+    },
+    {
+      "id": "L0-013",
+      "text": "Quem de nós ganharia uma competição de quem dorme mais?"
+    },
+    {
+      "id": "L0-014",
+      "text": "Qual é o meu pior talento escondido?"
+    },
+    {
+      "id": "L0-015",
+      "text": "Se a nossa relação fosse um filme, qual seria o género e o título?"
+    },
+    {
+      "id": "L0-016",
+      "text": "Qual de nós seria expulso primeiro de uma biblioteca?"
+    },
+    {
+      "id": "L0-017",
+      "text": "Qual é a coisa mais dramática que eu faço quando tenho fome?"
+    },
+    {
+      "id": "L0-018",
+      "text": "Se tivesses de me descrever com apenas três emojis, quais seriam?"
+    },
+    {
+      "id": "L0-019",
+      "text": "Quem de nós tem mais probabilidade de se rir num momento totalmente inadequado?"
+    },
+    {
+      "id": "L0-020",
+      "text": "Qual é a minha maneira mais engraçada de dançar?"
+    },
+    {
+      "id": "L0-021",
+      "text": "Se eu tivesse uma frase de assinatura de super-herói, qual seria?"
+    },
+    {
+      "id": "L0-022",
+      "text": "Quem de nós se perderia num centro comercial que já conhece?"
+    },
+    {
+      "id": "L0-023",
+      "text": "Qual é a desculpa mais esfarrapada que eu já dei para não fazer alguma coisa?"
+    },
+    {
+      "id": "L0-024",
+      "text": "Se abríssemos um restaurante, qual seria o prato que correria mal?"
+    },
+    {
+      "id": "L0-025",
+      "text": "Quem de nós seria o primeiro a desistir de uma dieta?"
+    },
+    {
+      "id": "L0-026",
+      "text": "Qual foi a coisa mais parva que já nos fez discutir?"
+    },
+    {
+      "id": "L0-027",
+      "text": "Se eu fosse o vilão de um filme, qual seria o meu plano maléfico?"
+    },
+    {
+      "id": "L0-028",
+      "text": "Quem ganha em teimosia, e por quanto?"
+    },
+    {
+      "id": "L0-029",
+      "text": "Que objeto da casa combina mais com a minha personalidade?"
+    },
+    {
+      "id": "L0-030",
+      "text": "Qual de nós seria mais inútil num apocalipse zombie?"
+    },
+    {
+      "id": "L0-031",
+      "text": "Qual foi a vez em que eu passei mais vergonha à tua frente?"
+    },
+    {
+      "id": "L0-032",
+      "text": "Se pudesses trocar de corpo comigo durante um dia, qual seria a primeira coisa que farias?"
+    },
+    {
+      "id": "L0-033",
+      "text": "Quem de nós canta pior no duche?"
+    },
+    {
+      "id": "L0-034",
+      "text": "Qual é a cara mais engraçada que eu faço quando me estou a concentrar em alguma coisa?"
+    },
+    {
+      "id": "L0-035",
+      "text": "Se fôssemos uma banda, quem tocaria o quê e qual seria o nome?"
+    },
+    {
+      "id": "L0-036",
+      "text": "Que mania minha achas que eu nem percebo que tenho?"
+    },
+    {
+      "id": "L0-037",
+      "text": "Quem de nós demora mais a escolher o que ver na televisão?"
+    },
+    {
+      "id": "L0-038",
+      "text": "Se eu fosse um tempero, qual seria?"
+    },
+    {
+      "id": "L0-039",
+      "text": "Qual é a coisa mais absurda com que eu já me entusiasmei?"
+    },
+    {
+      "id": "L0-040",
+      "text": "Quem de nós leva mais a sério um jogo de tabuleiro em família?"
+    },
+    {
+      "id": "L0-041",
+      "text": "Que alcunha nunca terias coragem de me dar em público?"
+    },
+    {
+      "id": "L0-042",
+      "text": "Se tivéssemos uma mascote do casal, qual seria?"
+    },
+    {
+      "id": "L0-043",
+      "text": "Quem de nós tem a gargalhada mais escandalosa?"
+    },
+    {
+      "id": "L0-044",
+      "text": "Qual seria o título da minha autobiografia se fosses tu a escrevê-la?"
+    },
+    {
+      "id": "L0-045",
+      "text": "Qual de nós seria pior a conduzir o carro de fuga num assalto de cinema?"
+    },
+    {
+      "id": "L0-046",
+      "text": "Que comida resume na perfeição a nossa relação?"
+    },
+    {
+      "id": "L0-047",
+      "text": "Quem tem mais probabilidade de enviar uma mensagem à pessoa errada?"
+    },
+    {
+      "id": "L0-048",
+      "text": "Qual é o meu superpoder mais inútil?"
+    },
+    {
+      "id": "L0-049",
+      "text": "Se eu fosse uma aplicação de telemóvel, o que faria?"
+    },
+    {
+      "id": "L0-050",
+      "text": "Qual foi a pior ideia que eu já tive e em que tu alinhaste na mesma?"
+    },
+    {
+      "id": "L0-051",
+      "text": "Quem de nós chora mais a ver filmes?"
+    },
+    {
+      "id": "L0-052",
+      "text": "Se tivéssemos de fugir de um jardim zoológico, que animal escolheríamos como meio de transporte?"
+    },
+    {
+      "id": "L0-053",
+      "text": "Que peça de roupa minha esconderias se pudesses?"
+    },
+    {
+      "id": "L0-054",
+      "text": "Quem de nós é pior a guardar segredo sobre uma prenda surpresa?"
+    },
+    {
+      "id": "L0-055",
+      "text": "Se a nossa casa tivesse uma regra absurda, qual seria?"
+    },
+    {
+      "id": "L0-056",
+      "text": "Qual é a coisa mais ridícula que eu já disse a dormir ou meio a dormir?"
+    },
+    {
+      "id": "L0-057",
+      "text": "Quem de nós seria eliminado primeiro de um programa de culinária?"
+    },
+    {
+      "id": "L0-058",
+      "text": "Se eu fosse uma estação do ano, qual seria?"
+    },
+    {
+      "id": "L0-059",
+      "text": "Qual é a minha reação mais exagerada a um inseto?"
+    },
+    {
+      "id": "L0-060",
+      "text": "Quem de nós tem mais probabilidade de falar com animais na rua?"
+    },
+    {
+      "id": "L0-061",
+      "text": "Qual seria o nome do nosso canal de YouTube e sobre o que seria?"
+    },
+    {
+      "id": "L0-062",
+      "text": "Qual é a minha maneira de fazer beicinho que mais te faz rir?"
+    },
+    {
+      "id": "L0-063",
+      "text": "Quem de nós sobreviveria mais tempo sem telemóvel?"
+    },
+    {
+      "id": "L0-064",
+      "text": "Se pudesses apagar uma fotografia minha da existência, qual seria?"
+    },
+    {
+      "id": "L0-065",
+      "text": "Qual é a música que mais detestas ouvir-me cantar?"
+    },
+    {
+      "id": "L0-066",
+      "text": "Quem de nós seria o pior espião do mundo?"
+    },
+    {
+      "id": "L0-067",
+      "text": "Se eu fosse uma personagem de telenovela, qual seria o meu papel?"
+    },
+    {
+      "id": "L0-068",
+      "text": "Qual foi a compra mais inútil que algum de nós já fez?"
+    },
+    {
+      "id": "L0-069",
+      "text": "Quem de nós tem mais probabilidade de tropeçar no nada?"
+    },
+    {
+      "id": "L0-070",
+      "text": "Qual é a minha opinião mais polémica sobre comida?"
+    },
+    {
+      "id": "L0-071",
+      "text": "Se participássemos nos Jogos Sem Fronteiras, em que prova faríamos pior figura?"
+    },
+    {
+      "id": "L0-072",
+      "text": "Qual é a coisa que eu faço que parece de avô ou avó?"
+    },
+    {
+      "id": "L0-073",
+      "text": "Quem de nós seria melhor a vender coisas inúteis?"
+    },
+    {
+      "id": "L0-074",
+      "text": "Se eu tivesse uma música tema a tocar sempre que entrasse num sítio, qual seria?"
+    },
+    {
+      "id": "L0-075",
+      "text": "Qual é o meu pior hábito na hora de partilhar a cama?"
+    },
+    {
+      "id": "L0-076",
+      "text": "Quem de nós se assusta mais com filmes de terror?"
+    },
+    {
+      "id": "L0-077",
+      "text": "Qual foi a situação mais embaraçosa que vivemos juntos em público?"
+    },
+    {
+      "id": "L0-078",
+      "text": "Se pudéssemos ter um robô em casa, que tarefa lhe darias só a ele?"
+    },
+    {
+      "id": "L0-079",
+      "text": "Qual dos meus amigos achas mais parecido comigo, e em quê?"
+    },
+    {
+      "id": "L0-080",
+      "text": "Quem de nós se esquece mais vezes de onde deixou as coisas?"
+    },
+    {
+      "id": "L0-081",
+      "text": "Se eu fosse uma sobremesa, qual seria?"
+    },
+    {
+      "id": "L0-082",
+      "text": "Qual é a coisa que eu digo que soa sempre mais séria do que eu queria?"
+    },
+    {
+      "id": "L0-083",
+      "text": "Quem de nós seria pior a montar um móvel a seguir as instruções?"
+    },
+    {
+      "id": "L0-084",
+      "text": "Qual é a minha teoria mais maluca sobre algum assunto?"
+    },
+    {
+      "id": "L0-085",
+      "text": "Se fôssemos um casal de um filme de ação, qual seria a nossa cena mais cliché?"
+    },
+    {
+      "id": "L0-086",
+      "text": "Quem de nós tem mais probabilidade de falar com a televisão?"
+    },
+    {
+      "id": "L0-087",
+      "text": "Qual é a pior prenda que me podias dar de propósito, só para ver a minha reação?"
+    },
+    {
+      "id": "L0-088",
+      "text": "Quem de nós ganharia num duelo de caretas?"
+    },
+    {
+      "id": "L0-089",
+      "text": "Se eu tivesse de trabalhar num circo, qual seria o meu número?"
+    },
+    {
+      "id": "L0-090",
+      "text": "Qual é o barulho mais estranho que eu faço sem dar por isso?"
+    },
+    {
+      "id": "L0-091",
+      "text": "Quem de nós faz mais drama quando está doente?"
+    },
+    {
+      "id": "L0-092",
+      "text": "Se nós os dois fôssemos um meme, qual seria?"
+    },
+    {
+      "id": "L0-093",
+      "text": "Qual é o meu passatempo que achas mais esquisito?"
+    },
+    {
+      "id": "L0-094",
+      "text": "Quem de nós seria mais rápido a gastar um prémio do Euromilhões em disparates?"
+    },
+    {
+      "id": "L0-095",
+      "text": "Qual é a minha pose clássica nas fotografias?"
+    },
+    {
+      "id": "L0-096",
+      "text": "Se tivéssemos de dar nome a um barco, qual seria?"
+    },
+    {
+      "id": "L0-097",
+      "text": "Quem de nós tem mais probabilidade de se desatar a rir a meio de um raspanete?"
+    },
+    {
+      "id": "L0-098",
+      "text": "Qual é a coisa mais estranha que já me viste achar normal?"
+    },
+    {
+      "id": "L0-099",
+      "text": "Se eu fosse um emoji, qual seria na maior parte do tempo?"
+    },
+    {
+      "id": "L0-100",
+      "text": "Quem de nós tem mais dificuldade em aceitar que perdeu uma discussão parva?"
+    }
+  ]
+}

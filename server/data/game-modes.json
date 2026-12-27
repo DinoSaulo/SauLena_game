@@ -1,0 +1,23 @@
+{
+  "defaultMode": "equilibrado",
+  "modes": [
+    {
+      "id": "rapido",
+      "name": "Rápido",
+      "description": "Uma passagem leve por todos os níveis, para quando há pouco tempo.",
+      "questionsPerLevel": [2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1]
+    },
+    {
+      "id": "equilibrado",
+      "name": "Equilibrado",
+      "description": "O ponto certo entre risos e profundidade, para uma noite a dois.",
+      "questionsPerLevel": [3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2]
+    },
+    {
+      "id": "longo",
+      "name": "Longo",
+      "description": "Todas as etapas com calma, para quando têm a noite inteira.",
+      "questionsPerLevel": [6, 6, 6, 6, 5, 5, 5, 5, 4, 4, 4]
+    }
+  ]
+}
