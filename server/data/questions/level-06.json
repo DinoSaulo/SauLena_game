@@ -402,6 +402,406 @@
     {
       "id": "L6-100",
       "text": "O que gostavas que eu soubesse sobre o teu coração neste momento?"
+    },
+    {
+      "id": "L6-101",
+      "text": "Que ferida antiga tua acorda quando sentes que eu me afasto?"
+    },
+    {
+      "id": "L6-102",
+      "text": "O que aprendeste em criança sobre mostrar tristeza?"
+    },
+    {
+      "id": "L6-103",
+      "text": "Quando te sentes em baixo, preferes que eu me aproxime ou que espere que venhas ter comigo?"
+    },
+    {
+      "id": "L6-104",
+      "text": "Que emoção tua achas que eu às vezes interpreto mal?"
+    },
+    {
+      "id": "L6-105",
+      "text": "Em que momento da tua vida sentiste que tinhas de ser forte demais?"
+    },
+    {
+      "id": "L6-106",
+      "text": "O que te faz sentir que perdes o teu valor dentro de uma discussão?"
+    },
+    {
+      "id": "L6-107",
+      "text": "Que parte de ti tens medo de que seja demasiado para mim?"
+    },
+    {
+      "id": "L6-108",
+      "text": "Que tipo de abandono, mesmo pequeno, ainda te pesa?"
+    },
+    {
+      "id": "L6-109",
+      "text": "O que é que a tua família te ensinou sobre pedir carinho?"
+    },
+    {
+      "id": "L6-110",
+      "text": "Qual é a tua maneira de te protegeres quando sentes mágoa?"
+    },
+    {
+      "id": "L6-111",
+      "text": "Que necessidade tua tens dificuldade em admitir até a ti?"
+    },
+    {
+      "id": "L6-112",
+      "text": "O que sentes no corpo quando estamos em conflito?"
+    },
+    {
+      "id": "L6-113",
+      "text": "Em que situação sentiste que eu te dei aquilo que nunca tinhas recebido?"
+    },
+    {
+      "id": "L6-114",
+      "text": "Que medo antigo achas que eu ajudei a acalmar?"
+    },
+    {
+      "id": "L6-115",
+      "text": "O que gostavas que eu soubesse sobre a tua infância e nunca contaste?"
+    },
+    {
+      "id": "L6-116",
+      "text": "Quando foi a última vez que choraste e o que te levou a isso?"
+    },
+    {
+      "id": "L6-117",
+      "text": "Que tipo de silêncio meu te faz imaginar o pior?"
+    },
+    {
+      "id": "L6-118",
+      "text": "O que te faz sentir verdadeira segurança nos meus braços?"
+    },
+    {
+      "id": "L6-119",
+      "text": "Que crença sobre o amor estás a tentar desaprender?"
+    },
+    {
+      "id": "L6-120",
+      "text": "Em que momento sentiste que podias mostrar-me o teu lado mais frágil?"
+    },
+    {
+      "id": "L6-121",
+      "text": "O que precisas de ouvir quando sentes que falhaste?"
+    },
+    {
+      "id": "L6-122",
+      "text": "Que parte da tua história ainda estás a fazer as pazes contigo?"
+    },
+    {
+      "id": "L6-123",
+      "text": "O que te custa mais aceitar em ti?"
+    },
+    {
+      "id": "L6-124",
+      "text": "Como reages quando sentes que ninguém te vê, e o que precisas nessa altura?"
+    },
+    {
+      "id": "L6-125",
+      "text": "Que tipo de amor tiveste de conquistar e que gostavas que fosse simplesmente dado?"
+    },
+    {
+      "id": "L6-126",
+      "text": "Em que momento da nossa relação te sentiste mais vulnerável e o que te ajudou?"
+    },
+    {
+      "id": "L6-127",
+      "text": "O que te faz ter vontade de fugir quando as coisas ficam intensas?"
+    },
+    {
+      "id": "L6-128",
+      "text": "E o que te segura ao meu lado quando tudo se torna demasiado?"
+    },
+    {
+      "id": "L6-129",
+      "text": "Que palavra minha numa discussão toca numa ferida tua?"
+    },
+    {
+      "id": "L6-130",
+      "text": "O que achas que eu preciso quando fico em silêncio?"
+    },
+    {
+      "id": "L6-131",
+      "text": "Que perda da tua vida ainda trazes contigo todos os dias?"
+    },
+    {
+      "id": "L6-132",
+      "text": "O que te dá mais medo: perder-me ou perder-te a ti dentro da relação?"
+    },
+    {
+      "id": "L6-133",
+      "text": "Em que momento sentiste que eu te amei pelo teu pior e não só pelo teu melhor?"
+    },
+    {
+      "id": "L6-134",
+      "text": "O que te ajuda a acreditar que o teu valor não depende do que fazes?"
+    },
+    {
+      "id": "L6-135",
+      "text": "Que hábito emocional herdaste e gostavas de deixar com a tua geração?"
+    },
+    {
+      "id": "L6-136",
+      "text": "Como podemos cuidar um do outro quando os dois estamos em baixo ao mesmo tempo?"
+    },
+    {
+      "id": "L6-137",
+      "text": "O que é que a solidão te ensinou antes de me conheceres?"
+    },
+    {
+      "id": "L6-138",
+      "text": "Que tipo de toque te acalma quando a ansiedade aperta?"
+    },
+    {
+      "id": "L6-139",
+      "text": "Em que situação sentiste que eu não te compreendi, e como resolvemos?"
+    },
+    {
+      "id": "L6-140",
+      "text": "O que gostavas de me pedir quando estás triste mas não consegues?"
+    },
+    {
+      "id": "L6-141",
+      "text": "Que parte de ti só aparece quando te sentes completamente em segurança?"
+    },
+    {
+      "id": "L6-142",
+      "text": "O que achas que eu escondo quando digo que está tudo bem?"
+    },
+    {
+      "id": "L6-143",
+      "text": "Que tipo de desilusão te marcou ao ponto de mudares a forma como confias?"
+    },
+    {
+      "id": "L6-144",
+      "text": "O que sentes quando eu te digo que tenho orgulho em ti?"
+    },
+    {
+      "id": "L6-145",
+      "text": "Em que momento duvidaste do meu amor e o que mudou?"
+    },
+    {
+      "id": "L6-146",
+      "text": "Que expectativa tua sobre mim achas que é injusta para os dois?"
+    },
+    {
+      "id": "L6-147",
+      "text": "O que te faz sentir que estás a repetir algo dos teus pais na nossa relação?"
+    },
+    {
+      "id": "L6-148",
+      "text": "Que tipo de medo te faz controlar mais as coisas?"
+    },
+    {
+      "id": "L6-149",
+      "text": "O que é que a nossa fase mais difícil revelou sobre ti?"
+    },
+    {
+      "id": "L6-150",
+      "text": "Em que situação aprendeste a perdoar-me de verdade?"
+    },
+    {
+      "id": "L6-151",
+      "text": "Que coisa tua precisas que eu aceite sem tentar mudar?"
+    },
+    {
+      "id": "L6-152",
+      "text": "O que te faz sentir mais só dentro de uma relação, mesmo comigo?"
+    },
+    {
+      "id": "L6-153",
+      "text": "Que tipo de força descobriste em ti desde que estamos juntos?"
+    },
+    {
+      "id": "L6-154",
+      "text": "O que te emociona mais quando pensas no caminho que fizemos?"
+    },
+    {
+      "id": "L6-155",
+      "text": "Em que momento sentiste que tinhas de esconder uma emoção de mim?"
+    },
+    {
+      "id": "L6-156",
+      "text": "Que tipo de cansaço emocional tens carregado sem me dizer?"
+    },
+    {
+      "id": "L6-157",
+      "text": "O que é que eu faço que te devolve a calma num dia caótico?"
+    },
+    {
+      "id": "L6-158",
+      "text": "Que memória difícil gostavas que eu te ajudasse a guardar de outra maneira?"
+    },
+    {
+      "id": "L6-159",
+      "text": "O que significa para ti seres aceite sem condições?"
+    },
+    {
+      "id": "L6-160",
+      "text": "Como posso estar presente quando sentes uma dor que eu não consigo resolver?"
+    },
+    {
+      "id": "L6-161",
+      "text": "Que tipo de comentário sobre o teu corpo, trabalho ou família te fere mais?"
+    },
+    {
+      "id": "L6-162",
+      "text": "O que te faz sentir que precisas de provar o teu valor?"
+    },
+    {
+      "id": "L6-163",
+      "text": "Em que situação sentiste que eu te compreendi melhor do que tu te compreendias?"
+    },
+    {
+      "id": "L6-164",
+      "text": "Que parte do teu passado ainda influencia as nossas discussões?"
+    },
+    {
+      "id": "L6-165",
+      "text": "O que precisas que eu faça quando ficas com ciúmes?"
+    },
+    {
+      "id": "L6-166",
+      "text": "Que tipo de vergonha ainda te acompanha?"
+    },
+    {
+      "id": "L6-167",
+      "text": "O que gostavas que eu dissesse à criança que foste?"
+    },
+    {
+      "id": "L6-168",
+      "text": "Em que momento sentiste mais gratidão por me teres na tua vida?"
+    },
+    {
+      "id": "L6-169",
+      "text": "Que tipo de amor-próprio te falta para te sentires mais livre comigo?"
+    },
+    {
+      "id": "L6-170",
+      "text": "O que te faz sentir que mereces descanso e cuidado?"
+    },
+    {
+      "id": "L6-171",
+      "text": "Que tipo de emoção minha te assusta mais e porquê?"
+    },
+    {
+      "id": "L6-172",
+      "text": "Como reages quando eu fico triste, e como gostavas de reagir?"
+    },
+    {
+      "id": "L6-173",
+      "text": "O que te impede às vezes de me dizer o que precisas?"
+    },
+    {
+      "id": "L6-174",
+      "text": "Que medo achas que partilhamos sem o termos nomeado?"
+    },
+    {
+      "id": "L6-175",
+      "text": "Em que momento da tua vida aprendeste a fechar-te, e como podemos abrir essa porta devagar?"
+    },
+    {
+      "id": "L6-176",
+      "text": "O que é que a tua maior perda te ensinou sobre o amor?"
+    },
+    {
+      "id": "L6-177",
+      "text": "Que tipo de apoio emocional gostavas de me saber dar melhor?"
+    },
+    {
+      "id": "L6-178",
+      "text": "O que sentes quando pensas que um dia um de nós vai perder o outro?"
+    },
+    {
+      "id": "L6-179",
+      "text": "Em que situação sentiste que o nosso amor amadureceu de repente?"
+    },
+    {
+      "id": "L6-180",
+      "text": "Que tipo de ternura te custa receber?"
+    },
+    {
+      "id": "L6-181",
+      "text": "O que achas que eu ainda não sei sobre a forma como sofres?"
+    },
+    {
+      "id": "L6-182",
+      "text": "Que parte de ti achas que eu ajudei a curar sem saber?"
+    },
+    {
+      "id": "L6-183",
+      "text": "O que precisas para te sentires em paz depois de uma discussão?"
+    },
+    {
+      "id": "L6-184",
+      "text": "Que tipo de pensamento negativo sobre ti volta quando estamos mal?"
+    },
+    {
+      "id": "L6-185",
+      "text": "O que é que eu faço que te faz sentir que não estás a mais?"
+    },
+    {
+      "id": "L6-186",
+      "text": "Em que momento sentiste coragem para mudar algo em ti por nós?"
+    },
+    {
+      "id": "L6-187",
+      "text": "Que tipo de lágrima te custa mais deixar cair à minha frente?"
+    },
+    {
+      "id": "L6-188",
+      "text": "O que é que a vulnerabilidade te deu nesta relação?"
+    },
+    {
+      "id": "L6-189",
+      "text": "Que dor minha achas que precisava de mais atenção tua?"
+    },
+    {
+      "id": "L6-190",
+      "text": "O que é para ti um porto seguro?"
+    },
+    {
+      "id": "L6-191",
+      "text": "Em que situação sentiste que eu te protegi de ti?"
+    },
+    {
+      "id": "L6-192",
+      "text": "Que tipo de esperança te mantém quando a vida aperta?"
+    },
+    {
+      "id": "L6-193",
+      "text": "O que gostavas que eu nunca deixasse de fazer quando estás frágil?"
+    },
+    {
+      "id": "L6-194",
+      "text": "Que emoção tua gostavas que eu acolhesse com mais calma?"
+    },
+    {
+      "id": "L6-195",
+      "text": "O que sentes que ainda estás a aprender sobre deixar-te amar?"
+    },
+    {
+      "id": "L6-196",
+      "text": "Em que momento deixaste de filtrar o que me contavas?"
+    },
+    {
+      "id": "L6-197",
+      "text": "Que tipo de mudança emocional em ti te deixa orgulho?"
+    },
+    {
+      "id": "L6-198",
+      "text": "O que gostavas de me agradecer pelos teus dias mais difíceis?"
+    },
+    {
+      "id": "L6-199",
+      "text": "Que parte do teu coração ainda está à espera de ser vista?"
+    },
+    {
+      "id": "L6-200",
+      "text": "O que precisas de mim agora, neste momento, para te sentires mais perto?"
     }
   ]
 }

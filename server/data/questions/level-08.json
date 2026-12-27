@@ -402,6 +402,406 @@
     {
       "id": "L8-100",
       "text": "Se a vida fosse um livro, que lição gostavas que o teu capítulo atual deixasse?"
+    },
+    {
+      "id": "L8-101",
+      "text": "Que valor teu nunca negociarias, nem por amor?"
+    },
+    {
+      "id": "L8-102",
+      "text": "O que te faz sentir que um dia foi bem gasto?"
+    },
+    {
+      "id": "L8-103",
+      "text": "Que pergunta sobre a vida te acompanha desde a adolescência?"
+    },
+    {
+      "id": "L8-104",
+      "text": "Que tipo de pessoa queres ser quando ninguém está a ver?"
+    },
+    {
+      "id": "L8-105",
+      "text": "O que significa para ti viver com coerência?"
+    },
+    {
+      "id": "L8-106",
+      "text": "Que lição de vida aprendeste com um avô, uma avó ou alguém mais velho?"
+    },
+    {
+      "id": "L8-107",
+      "text": "O que te dá paz quando pensas na tua própria finitude?"
+    },
+    {
+      "id": "L8-108",
+      "text": "Que tipo de trabalho faria sentido para ti mesmo sem salário?"
+    },
+    {
+      "id": "L8-109",
+      "text": "O que achas que torna uma vida significativa: grandes feitos ou pequenos gestos?"
+    },
+    {
+      "id": "L8-110",
+      "text": "Que hábito te ajuda a manter-te fiel aos teus valores?"
+    },
+    {
+      "id": "L8-111",
+      "text": "Em que comunidade, causa ou tradição sentes que tens raízes?"
+    },
+    {
+      "id": "L8-112",
+      "text": "Que tipo de sucesso te deixaria com um vazio por dentro?"
+    },
+    {
+      "id": "L8-113",
+      "text": "O que é para ti uma boa vida a dois?"
+    },
+    {
+      "id": "L8-114",
+      "text": "Que decisão difícil tomaste por causa dos teus princípios?"
+    },
+    {
+      "id": "L8-115",
+      "text": "O que achas que devemos aos que vieram antes de nós?"
+    },
+    {
+      "id": "L8-116",
+      "text": "Que tipo de gratidão praticas, ou gostavas de praticar, no dia a dia?"
+    },
+    {
+      "id": "L8-117",
+      "text": "O que te faz levantar da cama nos dias em que nada parece fazer sentido?"
+    },
+    {
+      "id": "L8-118",
+      "text": "Que valor gostavas que a nossa casa transmitisse a quem lá entrasse?"
+    },
+    {
+      "id": "L8-119",
+      "text": "O que significa para ti ser uma pessoa generosa?"
+    },
+    {
+      "id": "L8-120",
+      "text": "Que tipo de injustiça te tira o sono?"
+    },
+    {
+      "id": "L8-121",
+      "text": "O que achas que a vida te deve, e o que achas que tu deves à vida?"
+    },
+    {
+      "id": "L8-122",
+      "text": "Que parte do teu propósito ainda está por descobrir?"
+    },
+    {
+      "id": "L8-123",
+      "text": "O que mudou na tua ideia de felicidade desde que estamos juntos?"
+    },
+    {
+      "id": "L8-124",
+      "text": "Que tipo de legado queres deixar nas pessoas, e não nas coisas?"
+    },
+    {
+      "id": "L8-125",
+      "text": "O que te ensinou o fracasso que o sucesso nunca te ensinaria?"
+    },
+    {
+      "id": "L8-126",
+      "text": "Que relação queres ter com a natureza e com o planeta?"
+    },
+    {
+      "id": "L8-127",
+      "text": "O que significa para ti uma vida simples?"
+    },
+    {
+      "id": "L8-128",
+      "text": "Que prioridade tua mudou quando percebeste que o tempo é limitado?"
+    },
+    {
+      "id": "L8-129",
+      "text": "O que achas que nos torna boas pessoas, em conjunto?"
+    },
+    {
+      "id": "L8-130",
+      "text": "Que tipo de ambição tens medo de admitir?"
+    },
+    {
+      "id": "L8-131",
+      "text": "O que é para ti a verdadeira riqueza de uma relação?"
+    },
+    {
+      "id": "L8-132",
+      "text": "Que tipo de coragem admiras mais nos outros?"
+    },
+    {
+      "id": "L8-133",
+      "text": "Em que momentos sentes que a vida te está a escapar entre os dedos?"
+    },
+    {
+      "id": "L8-134",
+      "text": "Que crença espiritual ou filosófica te ajuda nos momentos difíceis?"
+    },
+    {
+      "id": "L8-135",
+      "text": "O que gostavas que os teus pais tivessem feito de diferente na vida deles?"
+    },
+    {
+      "id": "L8-136",
+      "text": "Que lição queres aprender antes de envelhecer?"
+    },
+    {
+      "id": "L8-137",
+      "text": "O que achas que a amizade e o amor têm em comum?"
+    },
+    {
+      "id": "L8-138",
+      "text": "Que tipo de comunidade gostavas de ajudar a construir?"
+    },
+    {
+      "id": "L8-139",
+      "text": "O que te faz sentir útil?"
+    },
+    {
+      "id": "L8-140",
+      "text": "Que significado tem o trabalho na tua identidade?"
+    },
+    {
+      "id": "L8-141",
+      "text": "Que frase gostavas que resumisse a tua vida no fim?"
+    },
+    {
+      "id": "L8-142",
+      "text": "Que tipo de liberdade é mais importante para ti?"
+    },
+    {
+      "id": "L8-143",
+      "text": "O que te ensinou a dor sobre aquilo que realmente valorizas?"
+    },
+    {
+      "id": "L8-144",
+      "text": "Que tipo de vida te parece vazia, mesmo que pareça perfeita por fora?"
+    },
+    {
+      "id": "L8-145",
+      "text": "O que significa para ti ser fiel a uma promessa?"
+    },
+    {
+      "id": "L8-146",
+      "text": "Que pequeno ato de bondade mudou um dia teu?"
+    },
+    {
+      "id": "L8-147",
+      "text": "O que achas que nos dá sentido como casal?"
+    },
+    {
+      "id": "L8-148",
+      "text": "Que tipo de felicidade queres que procuremos juntos?"
+    },
+    {
+      "id": "L8-149",
+      "text": "O que aceitarias sacrificar por aquilo em que acreditas?"
+    },
+    {
+      "id": "L8-150",
+      "text": "Que livro, pessoa ou viagem mudou a tua maneira de ver o mundo?"
+    },
+    {
+      "id": "L8-151",
+      "text": "O que te ajuda a perdoar quem te magoou?"
+    },
+    {
+      "id": "L8-152",
+      "text": "Que tipo de exemplo gostavas de ser para as crianças à tua volta?"
+    },
+    {
+      "id": "L8-153",
+      "text": "O que achas que mais importa: ser feliz ou ser boa pessoa?"
+    },
+    {
+      "id": "L8-154",
+      "text": "Que parte da tua vida gostavas de simplificar?"
+    },
+    {
+      "id": "L8-155",
+      "text": "O que significa para ti envelhecer com sabedoria?"
+    },
+    {
+      "id": "L8-156",
+      "text": "Que tipo de ideal te move?"
+    },
+    {
+      "id": "L8-157",
+      "text": "O que te faz sentir humildade?"
+    },
+    {
+      "id": "L8-158",
+      "text": "Que hábito de vida achas que nos tornaria pessoas melhores juntos?"
+    },
+    {
+      "id": "L8-159",
+      "text": "O que achas que as pessoas esquecem mais quando estão demasiado ocupadas?"
+    },
+    {
+      "id": "L8-160",
+      "text": "Que tipo de diferença queres fazer no mundo, por pequena que seja?"
+    },
+    {
+      "id": "L8-161",
+      "text": "O que te dá esperança quando olhas para as gerações mais novas?"
+    },
+    {
+      "id": "L8-162",
+      "text": "Que tipo de arrependimento queres evitar a todo o custo?"
+    },
+    {
+      "id": "L8-163",
+      "text": "O que é para ti uma decisão bem tomada?"
+    },
+    {
+      "id": "L8-164",
+      "text": "Que valor nosso achas que nos protege nos momentos de crise?"
+    },
+    {
+      "id": "L8-165",
+      "text": "O que te faz sentir que a tua vida está alinhada com quem és?"
+    },
+    {
+      "id": "L8-166",
+      "text": "Que tipo de fé tens nas pessoas?"
+    },
+    {
+      "id": "L8-167",
+      "text": "O que significa para ti cuidar de alguém?"
+    },
+    {
+      "id": "L8-168",
+      "text": "Que tipo de vida queres ter aos setenta anos?"
+    },
+    {
+      "id": "L8-169",
+      "text": "O que achas que torna um amor maduro?"
+    },
+    {
+      "id": "L8-170",
+      "text": "Que coisa aprendeste tarde demais e gostavas de ter aprendido cedo?"
+    },
+    {
+      "id": "L8-171",
+      "text": "O que te faz sentir parte da tua família?"
+    },
+    {
+      "id": "L8-172",
+      "text": "Que tipo de trabalho voluntário ou causa gostavas que fizéssemos juntos?"
+    },
+    {
+      "id": "L8-173",
+      "text": "O que achas que é preciso para viver sem medo?"
+    },
+    {
+      "id": "L8-174",
+      "text": "Que prioridade nossa achas que devíamos rever?"
+    },
+    {
+      "id": "L8-175",
+      "text": "O que te faz sentir a vida a pulsar, longe das responsabilidades?"
+    },
+    {
+      "id": "L8-176",
+      "text": "Que ideia sobre o sucesso herdaste e já não te serve?"
+    },
+    {
+      "id": "L8-177",
+      "text": "O que é para ti estar presente na própria vida?"
+    },
+    {
+      "id": "L8-178",
+      "text": "Que tipo de memória queres ter quando olhares para trás?"
+    },
+    {
+      "id": "L8-179",
+      "text": "O que achas que nos une além do amor?"
+    },
+    {
+      "id": "L8-180",
+      "text": "Que princípio gostavas que os nossos filhos, sobrinhos ou afilhados levassem de nós?"
+    },
+    {
+      "id": "L8-181",
+      "text": "O que te ensinaram os momentos de solidão sobre ti?"
+    },
+    {
+      "id": "L8-182",
+      "text": "Que tipo de ritmo de vida te faz bem?"
+    },
+    {
+      "id": "L8-183",
+      "text": "O que significa para ti viver com intenção?"
+    },
+    {
+      "id": "L8-184",
+      "text": "Que tipo de partilha te parece essencial numa vida a dois?"
+    },
+    {
+      "id": "L8-185",
+      "text": "Para que achas que vale mais a pena poupar dinheiro?"
+    },
+    {
+      "id": "L8-186",
+      "text": "Que coisa fazes que te liga ao que és de verdade?"
+    },
+    {
+      "id": "L8-187",
+      "text": "O que te faz sentir em paz com as tuas escolhas?"
+    },
+    {
+      "id": "L8-188",
+      "text": "Que tipo de mudança no mundo gostavas de testemunhar?"
+    },
+    {
+      "id": "L8-189",
+      "text": "O que achas que um casal pode dar ao mundo?"
+    },
+    {
+      "id": "L8-190",
+      "text": "Que pergunta gostavas de ter resposta antes de morrer?"
+    },
+    {
+      "id": "L8-191",
+      "text": "O que te faz sentir gratidão pela pessoa que és hoje?"
+    },
+    {
+      "id": "L8-192",
+      "text": "Que tipo de vida queres que tenhamos quando o trabalho deixar de ser o centro?"
+    },
+    {
+      "id": "L8-193",
+      "text": "O que é para ti a coragem de recomeçar?"
+    },
+    {
+      "id": "L8-194",
+      "text": "Que tipo de amor achas que muda o mundo?"
+    },
+    {
+      "id": "L8-195",
+      "text": "O que te ensinou estar comigo sobre aquilo que é essencial?"
+    },
+    {
+      "id": "L8-196",
+      "text": "Que valor gostavas que eu te ajudasse a viver melhor?"
+    },
+    {
+      "id": "L8-197",
+      "text": "O que achas que fica de nós quando já cá não estivermos?"
+    },
+    {
+      "id": "L8-198",
+      "text": "Que tipo de vida queres construir que te deixe orgulho em cada dia normal?"
+    },
+    {
+      "id": "L8-199",
+      "text": "O que significa para ti que a nossa relação tenha um propósito?"
+    },
+    {
+      "id": "L8-200",
+      "text": "Se pudesses resumir a tua filosofia de vida numa frase, qual seria?"
     }
   ]
 }

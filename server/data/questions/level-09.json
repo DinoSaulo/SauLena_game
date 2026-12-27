@@ -402,6 +402,406 @@
     {
       "id": "L9-100",
       "text": "Porque é que escolherias construir uma vida comigo?"
+    },
+    {
+      "id": "L9-101",
+      "text": "O que significa para ti escolher alguém mesmo nos dias em que não apetece?"
+    },
+    {
+      "id": "L9-102",
+      "text": "Que compromisso pequeno do dia a dia achas que vale mais do que um grande gesto?"
+    },
+    {
+      "id": "L9-103",
+      "text": "Como gostavas que decidíssemos onde viver quando um de nós quiser mudar e o outro não?"
+    },
+    {
+      "id": "L9-104",
+      "text": "O que é para ti uma divisão justa do dinheiro numa vida a dois?"
+    },
+    {
+      "id": "L9-105",
+      "text": "Que tipo de transparência financeira esperas de mim?"
+    },
+    {
+      "id": "L9-106",
+      "text": "Como gostavas que lidássemos com uma dívida inesperada de um de nós?"
+    },
+    {
+      "id": "L9-107",
+      "text": "O que achas que deve acontecer quando um de nós ganha muito mais do que o outro?"
+    },
+    {
+      "id": "L9-108",
+      "text": "Que tipo de casamento, união ou compromisso faz sentido para ti, se fizer algum?"
+    },
+    {
+      "id": "L9-109",
+      "text": "O que te assusta na ideia de partilhar tudo com alguém para sempre?"
+    },
+    {
+      "id": "L9-110",
+      "text": "Que tradição das nossas famílias gostavas de levar para a nossa casa?"
+    },
+    {
+      "id": "L9-111",
+      "text": "E que tradição das nossas famílias preferias não repetir?"
+    },
+    {
+      "id": "L9-112",
+      "text": "Como gostavas que dividíssemos os natais e as férias entre as famílias?"
+    },
+    {
+      "id": "L9-113",
+      "text": "O que esperas da minha relação com os teus pais?"
+    },
+    {
+      "id": "L9-114",
+      "text": "Que limite achas que devemos pôr às opiniões da família sobre a nossa vida?"
+    },
+    {
+      "id": "L9-115",
+      "text": "Se tivermos filhos, que tipo de educação queres dar-lhes?"
+    },
+    {
+      "id": "L9-116",
+      "text": "Se não tivermos filhos, como imaginas a nossa família?"
+    },
+    {
+      "id": "L9-117",
+      "text": "Como gostavas que decidíssemos sobre ter ou não ter filhos, se ainda não decidimos?"
+    },
+    {
+      "id": "L9-118",
+      "text": "Que tipo de pai, mãe ou figura de referência achas que eu seria?"
+    },
+    {
+      "id": "L9-119",
+      "text": "O que achas que nunca deve faltar numa casa com crianças, sejam nossas ou de visita?"
+    },
+    {
+      "id": "L9-120",
+      "text": "Como gostavas que dividíssemos as tarefas se a vida ficar mais pesada?"
+    },
+    {
+      "id": "L9-121",
+      "text": "Que tipo de apoio esperas de mim se perderes o emprego?"
+    },
+    {
+      "id": "L9-122",
+      "text": "Como gostavas que cuidássemos um do outro se um de nós ficar doente durante muito tempo?"
+    },
+    {
+      "id": "L9-123",
+      "text": "O que é para ti estar presente na saúde e na doença no dia a dia?"
+    },
+    {
+      "id": "L9-124",
+      "text": "Que tipo de acordo devíamos ter sobre amizades com antigos amores?"
+    },
+    {
+      "id": "L9-125",
+      "text": "O que é para ti fidelidade emocional?"
+    },
+    {
+      "id": "L9-126",
+      "text": "Como gostavas que reagíssemos se um de nós sentir atração por outra pessoa?"
+    },
+    {
+      "id": "L9-127",
+      "text": "O que precisa de existir para continuarmos juntos depois de uma grande crise?"
+    },
+    {
+      "id": "L9-128",
+      "text": "Que sinais te diriam que precisamos de ajuda profissional como casal?"
+    },
+    {
+      "id": "L9-129",
+      "text": "Como gostavas que fosse a nossa casa em termos de arrumação e de regras?"
+    },
+    {
+      "id": "L9-130",
+      "text": "Que tipo de espaço pessoal precisas dentro de uma casa partilhada?"
+    },
+    {
+      "id": "L9-131",
+      "text": "O que achas que devíamos decidir juntos e o que pode cada um decidir por si?"
+    },
+    {
+      "id": "L9-132",
+      "text": "Como gostavas que lidássemos com animais de estimação, se os tivermos?"
+    },
+    {
+      "id": "L9-133",
+      "text": "Que tipo de vida social queres manter depois de assumirmos mais compromissos?"
+    },
+    {
+      "id": "L9-134",
+      "text": "O que achas que torna um compromisso vivo ao fim de muitos anos?"
+    },
+    {
+      "id": "L9-135",
+      "text": "Que tipo de ritual gostavas de ter para renovar o nosso compromisso?"
+    },
+    {
+      "id": "L9-136",
+      "text": "Como gostavas que festejássemos o nosso compromisso, com muita gente ou só nós?"
+    },
+    {
+      "id": "L9-137",
+      "text": "O que esperas de mim quando estiveres em baixo durante semanas?"
+    },
+    {
+      "id": "L9-138",
+      "text": "Que tipo de mudança profissional minha precisarias de discutir antes comigo?"
+    },
+    {
+      "id": "L9-139",
+      "text": "Como achas que devemos lidar com os nossos pais quando precisarem de cuidados?"
+    },
+    {
+      "id": "L9-140",
+      "text": "Que tipo de casa gostavas de comprar ou alugar para começar uma vida em comum?"
+    },
+    {
+      "id": "L9-141",
+      "text": "O que achas que devíamos fazer antes de dar o próximo passo na relação?"
+    },
+    {
+      "id": "L9-142",
+      "text": "Que tipo de testamento, seguro ou proteção achas que um casal deve ter?"
+    },
+    {
+      "id": "L9-143",
+      "text": "Como gostavas que falássemos de dinheiro: todas as semanas, todos os meses ou só quando for preciso?"
+    },
+    {
+      "id": "L9-144",
+      "text": "O que te dá confiança de que vamos conseguir enfrentar o que aí vem?"
+    },
+    {
+      "id": "L9-145",
+      "text": "Que tipo de papel queres ter na casa: quem planeia, quem executa, quem anima?"
+    },
+    {
+      "id": "L9-146",
+      "text": "Como gostavas que reagíssemos se a vida nos obrigar a viver com pouco?"
+    },
+    {
+      "id": "L9-147",
+      "text": "O que achas que é inegociável numa casa partilhada?"
+    },
+    {
+      "id": "L9-148",
+      "text": "Que tipo de liberdade precisas de manter mesmo vivendo comigo?"
+    },
+    {
+      "id": "L9-149",
+      "text": "Como gostavas que lidássemos com a rotina para não apagar o romance?"
+    },
+    {
+      "id": "L9-150",
+      "text": "O que significa para ti construir algo que dure?"
+    },
+    {
+      "id": "L9-151",
+      "text": "Que tipo de compromisso com a nossa saúde devíamos assumir?"
+    },
+    {
+      "id": "L9-152",
+      "text": "Como gostavas que dividíssemos o cuidado emocional da relação?"
+    },
+    {
+      "id": "L9-153",
+      "text": "O que achas que devemos fazer quando os nossos objetivos de vida chocarem?"
+    },
+    {
+      "id": "L9-154",
+      "text": "Que tipo de cerimónia, ritual ou momento simbólico te emocionaria?"
+    },
+    {
+      "id": "L9-155",
+      "text": "Como gostavas que contássemos às nossas famílias uma grande decisão?"
+    },
+    {
+      "id": "L9-156",
+      "text": "O que achas que precisamos de aprender sobre gestão de conflitos antes de viver uma vida inteira juntos?"
+    },
+    {
+      "id": "L9-157",
+      "text": "Que tipo de lar queres que seja o nosso nos dias maus?"
+    },
+    {
+      "id": "L9-158",
+      "text": "Como gostavas que decidíssemos sobre grandes compras, como carro ou casa?"
+    },
+    {
+      "id": "L9-159",
+      "text": "O que é para ti honrar a palavra dada numa relação?"
+    },
+    {
+      "id": "L9-160",
+      "text": "Que tipo de ajuda aceitarias dos nossos pais, e que tipo recusarias?"
+    },
+    {
+      "id": "L9-161",
+      "text": "Como gostavas que fosse a nossa relação com a religião, a cultura e as festas tradicionais?"
+    },
+    {
+      "id": "L9-162",
+      "text": "O que achas que vai pôr à prova o nosso compromisso nos próximos anos?"
+    },
+    {
+      "id": "L9-163",
+      "text": "Que tipo de sacrifício farias por nós sem pensar duas vezes?"
+    },
+    {
+      "id": "L9-164",
+      "text": "E que tipo de sacrifício achas que nunca te devo pedir?"
+    },
+    {
+      "id": "L9-165",
+      "text": "Como gostavas que lidássemos com uma mudança de país?"
+    },
+    {
+      "id": "L9-166",
+      "text": "O que significa para ti sermos uma equipa na gestão da casa?"
+    },
+    {
+      "id": "L9-167",
+      "text": "Que tipo de conversa devíamos ter uma vez por ano sobre a nossa vida a dois?"
+    },
+    {
+      "id": "L9-168",
+      "text": "Como gostavas que protegêssemos o nosso tempo a dois quando houver crianças ou mais responsabilidades?"
+    },
+    {
+      "id": "L9-169",
+      "text": "O que achas que devemos fazer para que nenhum de nós carregue mais peso do que consegue?"
+    },
+    {
+      "id": "L9-170",
+      "text": "Que tipo de promessa te parece realista para uma vida inteira?"
+    },
+    {
+      "id": "L9-171",
+      "text": "Como gostavas que decidíssemos o nome de um filho, de um animal ou de uma casa?"
+    },
+    {
+      "id": "L9-172",
+      "text": "O que achas que deve acontecer quando um de nós quiser mudar radicalmente de vida?"
+    },
+    {
+      "id": "L9-173",
+      "text": "Que tipo de família alargada gostavas que formássemos com os nossos amigos?"
+    },
+    {
+      "id": "L9-174",
+      "text": "Como gostavas que fosse a nossa reforma em termos práticos?"
+    },
+    {
+      "id": "L9-175",
+      "text": "O que te faz ter vontade de assumir mais compromissos comigo?"
+    },
+    {
+      "id": "L9-176",
+      "text": "Que tipo de hesitação ainda tens sobre o nosso futuro em comum?"
+    },
+    {
+      "id": "L9-177",
+      "text": "Como gostavas que respeitássemos as diferenças nas nossas carreiras?"
+    },
+    {
+      "id": "L9-178",
+      "text": "O que significa para ti partilhar a responsabilidade pelo bem-estar do outro?"
+    },
+    {
+      "id": "L9-179",
+      "text": "Que tipo de decisões preferes que eu tome por nós quando estiveres indisponível?"
+    },
+    {
+      "id": "L9-180",
+      "text": "Como gostavas que lidássemos com os bens herdados ou com património de família?"
+    },
+    {
+      "id": "L9-181",
+      "text": "O que achas que torna um lar acolhedor para os dois?"
+    },
+    {
+      "id": "L9-182",
+      "text": "Que tipo de cuidados com a casa te fazem sentir respeito?"
+    },
+    {
+      "id": "L9-183",
+      "text": "Como gostavas que fosse a nossa relação daqui a vinte anos, em termos de compromisso?"
+    },
+    {
+      "id": "L9-184",
+      "text": "O que esperas de mim quando eu falhar uma promessa?"
+    },
+    {
+      "id": "L9-185",
+      "text": "Que tipo de crise achas que nos tornaria mais fortes, e qual te assusta?"
+    },
+    {
+      "id": "L9-186",
+      "text": "Como gostavas que mantivéssemos a nossa individualidade dentro de uma vida partilhada?"
+    },
+    {
+      "id": "L9-187",
+      "text": "O que achas que devemos aprender com os casamentos das nossas famílias?"
+    },
+    {
+      "id": "L9-188",
+      "text": "Que tipo de responsabilidade social queremos assumir enquanto casal?"
+    },
+    {
+      "id": "L9-189",
+      "text": "Que gesto simbólico gostavas que repetíssemos todos os anos para lembrar o nosso compromisso?"
+    },
+    {
+      "id": "L9-190",
+      "text": "O que significa para ti que a nossa casa seja de nós os dois?"
+    },
+    {
+      "id": "L9-191",
+      "text": "Que tipo de hábito financeiro gostavas que criássemos juntos?"
+    },
+    {
+      "id": "L9-192",
+      "text": "Como gostavas que lidássemos com a perda de alguém muito próximo?"
+    },
+    {
+      "id": "L9-193",
+      "text": "O que achas que precisamos de fazer para continuar a escolher-nos daqui a trinta anos?"
+    },
+    {
+      "id": "L9-194",
+      "text": "Que tipo de ajuda pediríamos se a relação estivesse em risco?"
+    },
+    {
+      "id": "L9-195",
+      "text": "Como gostavas que fosse o nosso pedido, ou a nossa conversa decisiva, sobre um futuro juntos?"
+    },
+    {
+      "id": "L9-196",
+      "text": "O que significa para ti dizer sim todos os dias?"
+    },
+    {
+      "id": "L9-197",
+      "text": "Que tipo de vida a dois queres construir para que seja um sítio de descanso?"
+    },
+    {
+      "id": "L9-198",
+      "text": "O que achas que nos falta para estarmos onde queremos estar como casal?"
+    },
+    {
+      "id": "L9-199",
+      "text": "Que coisa gostavas de prometer-me hoje sobre o nosso futuro em comum?"
+    },
+    {
+      "id": "L9-200",
+      "text": "Porque é que achas que vale a pena comprometermo-nos um com o outro?"
     }
   ]
 }

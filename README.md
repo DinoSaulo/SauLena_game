@@ -100,8 +100,9 @@ parceiro tratado por "tu":
 }
 ```
 
-- **Banco atual:** 1100 perguntas (100 por nível), escritas por IA e revistas para usar linguagem neutra
-  em género e evitar repetições.
+- **Banco atual:** 2200 perguntas (200 por nível), escritas por IA com base em abordagens de terapia de casal
+  (mapas do amor e reparação de Gottman, vinculação, terapia focada nas emoções, desejo segundo Esther Perel),
+  revistas para usar linguagem neutra em género e evitar repetições.
 - **Quantas perguntas de cada nível entram numa partida** é decidido pelo modo de jogo, em
   `server/data/game-modes.json`: cada modo tem um nome, uma descrição e uma lista `questionsPerLevel` com um
   número por nível (mínimo 1, para nenhum nível ser saltado). Para acrescentar ou ajustar modos basta editar

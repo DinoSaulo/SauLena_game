@@ -402,6 +402,406 @@
     {
       "id": "L7-100",
       "text": "Há alguma coisa que eu possa fazer hoje para te deixar mais em paz connosco?"
+    },
+    {
+      "id": "L7-101",
+      "text": "Quando discutimos, em que momento sentes que eu deixo de te ouvir?"
+    },
+    {
+      "id": "L7-102",
+      "text": "Há alguma forma como eu te critico que soa mais a ataque do que a pedido?"
+    },
+    {
+      "id": "L7-103",
+      "text": "Já sentiste desprezo na minha voz ou no meu olhar? Quando?"
+    },
+    {
+      "id": "L7-104",
+      "text": "Que assunto sentes que eu desvio sempre que o tentas abordar?"
+    },
+    {
+      "id": "L7-105",
+      "text": "Em que discussões sentes que eu me fecho e te deixo a falar para as paredes?"
+    },
+    {
+      "id": "L7-106",
+      "text": "Há alguma coisa que eu faço que te faz sentir que não te respeito como igual?"
+    },
+    {
+      "id": "L7-107",
+      "text": "Que necessidade tua sentes que tens pedido de mil formas sem resultado?"
+    },
+    {
+      "id": "L7-108",
+      "text": "Há algum momento em que tiveste medo da minha reação e por isso te calaste?"
+    },
+    {
+      "id": "L7-109",
+      "text": "O que te custa pedir-me por medo de parecer exigente?"
+    },
+    {
+      "id": "L7-110",
+      "text": "Há algum ressentimento pequeno que se tem tornado grande?"
+    },
+    {
+      "id": "L7-111",
+      "text": "Em que tarefas, emocionais ou práticas, sentes que carregas mais do que eu?"
+    },
+    {
+      "id": "L7-112",
+      "text": "Há alguma piada minha sobre ti que já não tem graça?"
+    },
+    {
+      "id": "L7-113",
+      "text": "Que promessa nossa sentes que deixámos cair sem conversar?"
+    },
+    {
+      "id": "L7-114",
+      "text": "Há algum comportamento meu nas redes sociais que te incomoda?"
+    },
+    {
+      "id": "L7-115",
+      "text": "Em que situações sentes que eu ponho outras pessoas à frente de nós?"
+    },
+    {
+      "id": "L7-116",
+      "text": "Que conversa sobre intimidade ou desejo temos evitado?"
+    },
+    {
+      "id": "L7-117",
+      "text": "Há alguma diferença no nosso desejo que te preocupa?"
+    },
+    {
+      "id": "L7-118",
+      "text": "O que te faz sentir que tens de competir com o meu trabalho, telemóvel ou passatempos?"
+    },
+    {
+      "id": "L7-119",
+      "text": "Há alguma coisa sobre a minha família que precisamos de resolver a dois?"
+    },
+    {
+      "id": "L7-120",
+      "text": "Que limite precisas que eu respeite melhor a partir de hoje?"
+    },
+    {
+      "id": "L7-121",
+      "text": "Há algum hábito meu de gastar ou poupar dinheiro que te inquieta?"
+    },
+    {
+      "id": "L7-122",
+      "text": "Em que momento sentiste que eu não estive do teu lado?"
+    },
+    {
+      "id": "L7-123",
+      "text": "Há algo que eu disse numa discussão e de que nunca me pedi desculpa?"
+    },
+    {
+      "id": "L7-124",
+      "text": "Que tipo de comparação faço que te fere?"
+    },
+    {
+      "id": "L7-125",
+      "text": "Há alguma decisão que tomei sem ti e que ainda te incomoda?"
+    },
+    {
+      "id": "L7-126",
+      "text": "Em que é que sentes que eu tento controlar-te?"
+    },
+    {
+      "id": "L7-127",
+      "text": "Há algum segredo teu que te pesa guardar?"
+    },
+    {
+      "id": "L7-128",
+      "text": "Que conversa sobre o futuro sentes que eu evito?"
+    },
+    {
+      "id": "L7-129",
+      "text": "Há alguma coisa que eu faço que te faz sentir vergonha em público?"
+    },
+    {
+      "id": "L7-130",
+      "text": "Que parte da divisão de tarefas te parece injusta neste momento?"
+    },
+    {
+      "id": "L7-131",
+      "text": "Em que situações sentes que eu só reparo no que fazes mal?"
+    },
+    {
+      "id": "L7-132",
+      "text": "Há algum momento em que pensaste que eu já não te amava como antes?"
+    },
+    {
+      "id": "L7-133",
+      "text": "Que tipo de ciúme meu te sufoca?"
+    },
+    {
+      "id": "L7-134",
+      "text": "E que tipo de ciúme teu achas que eu não compreendo?"
+    },
+    {
+      "id": "L7-135",
+      "text": "Há algum pedido de desculpa que ainda esperas de mim?"
+    },
+    {
+      "id": "L7-136",
+      "text": "Em que é que sentes que cometo injustiças quando estou sem energia?"
+    },
+    {
+      "id": "L7-137",
+      "text": "Que coisa te irrita em mim e tens guardado para não criar problemas?"
+    },
+    {
+      "id": "L7-138",
+      "text": "Há alguma situação do passado que voltamos sempre a discutir sem a resolver?"
+    },
+    {
+      "id": "L7-139",
+      "text": "O que precisamos de combinar para não nos magoarmos quando estamos com raiva?"
+    },
+    {
+      "id": "L7-140",
+      "text": "Há algum tema em que sentes que não tens voz na relação?"
+    },
+    {
+      "id": "L7-141",
+      "text": "Em que momento sentiste mais solidão comigo ao lado?"
+    },
+    {
+      "id": "L7-142",
+      "text": "Há algo que eu prometi mudar e não mudei?"
+    },
+    {
+      "id": "L7-143",
+      "text": "Que comportamento teu achas que me magoa e queres assumir?"
+    },
+    {
+      "id": "L7-144",
+      "text": "Há algum receio sobre o nosso futuro que tens guardado só para ti?"
+    },
+    {
+      "id": "L7-145",
+      "text": "Que tipo de pressão sentes vinda de mim?"
+    },
+    {
+      "id": "L7-146",
+      "text": "Há alguma expectativa da minha família ou da tua que pesa na nossa relação?"
+    },
+    {
+      "id": "L7-147",
+      "text": "Em que situação sentiste que eu te desvalorizei à frente de outras pessoas?"
+    },
+    {
+      "id": "L7-148",
+      "text": "Que palavra ou gesto meu numa discussão gostavas que eu nunca mais repetisse?"
+    },
+    {
+      "id": "L7-149",
+      "text": "Há alguma parte da tua vida que sentes que eu não respeito?"
+    },
+    {
+      "id": "L7-150",
+      "text": "Que tipo de afastamento meu te deixa mais insegurança?"
+    },
+    {
+      "id": "L7-151",
+      "text": "Há algum ponto em que sentes que já não temos os mesmos valores?"
+    },
+    {
+      "id": "L7-152",
+      "text": "O que te faz hesitar quando pensas no nosso futuro?"
+    },
+    {
+      "id": "L7-153",
+      "text": "Há alguma coisa que eu faço por obrigação e que tu sentes?"
+    },
+    {
+      "id": "L7-154",
+      "text": "Em que é que achas que eu me defendo em vez de ouvir?"
+    },
+    {
+      "id": "L7-155",
+      "text": "Há algum pedido meu que sentes como uma exigência?"
+    },
+    {
+      "id": "L7-156",
+      "text": "Que coisa precisamos de perdoar um ao outro para seguirmos mais leves?"
+    },
+    {
+      "id": "L7-157",
+      "text": "Há alguma situação em que mentiste para evitar uma discussão comigo?"
+    },
+    {
+      "id": "L7-158",
+      "text": "Em que escolhas tuas sentes que eu duvido da tua capacidade?"
+    },
+    {
+      "id": "L7-159",
+      "text": "Há alguma amizade minha que te deixa desconfortável e porquê?"
+    },
+    {
+      "id": "L7-160",
+      "text": "Que conversa gostavas que tivéssemos com a ajuda de um terapeuta?"
+    },
+    {
+      "id": "L7-161",
+      "text": "Há alguma coisa na nossa vida sexual que gostavas de mudar e ainda não disseste?"
+    },
+    {
+      "id": "L7-162",
+      "text": "Em que situação sentiste que eu te tratei como um problema a resolver?"
+    },
+    {
+      "id": "L7-163",
+      "text": "Há algum hábito meu de saúde ou de cuidado pessoal que te preocupa?"
+    },
+    {
+      "id": "L7-164",
+      "text": "O que te faz sentir que tens de andar com cuidado à minha volta?"
+    },
+    {
+      "id": "L7-165",
+      "text": "Há algum tema em que sentes que eu nunca cedo?"
+    },
+    {
+      "id": "L7-166",
+      "text": "E onde achas que a tua teimosia nos custa mais?"
+    },
+    {
+      "id": "L7-167",
+      "text": "Que tipo de crítica minha te fica a ecoar dias depois?"
+    },
+    {
+      "id": "L7-168",
+      "text": "Há alguma coisa que eu faço quando bebo, quando tenho sono ou quando tenho fome, que te afasta?"
+    },
+    {
+      "id": "L7-169",
+      "text": "Em que momento sentiste que a relação estava em perigo?"
+    },
+    {
+      "id": "L7-170",
+      "text": "Há alguma coisa de que tens saudades e que achas que perdemos?"
+    },
+    {
+      "id": "L7-171",
+      "text": "Que mudança minha te deixaria mais tranquilidade?"
+    },
+    {
+      "id": "L7-172",
+      "text": "Há alguma forma como reajo aos teus sentimentos que te faz sentir exagero?"
+    },
+    {
+      "id": "L7-173",
+      "text": "Em que situação sentiste que eu te pressionei para concordar comigo?"
+    },
+    {
+      "id": "L7-174",
+      "text": "Há algo que precisas de me dizer sobre o meu tom de voz?"
+    },
+    {
+      "id": "L7-175",
+      "text": "Que tipo de ausência minha te pesa mais?"
+    },
+    {
+      "id": "L7-176",
+      "text": "Há algum compromisso nosso que precisa de ser renegociado?"
+    },
+    {
+      "id": "L7-177",
+      "text": "Em que é que sentes que eu te culpo por coisas que não dependem de ti?"
+    },
+    {
+      "id": "L7-178",
+      "text": "Há alguma conversa que começámos e deixámos a meio?"
+    },
+    {
+      "id": "L7-179",
+      "text": "Que coisa te custa admitir que fizeste mal comigo?"
+    },
+    {
+      "id": "L7-180",
+      "text": "Há alguma forma de carinho que te dou e que, na verdade, não te chega?"
+    },
+    {
+      "id": "L7-181",
+      "text": "Em que situações sentes que eu fujo à responsabilidade?"
+    },
+    {
+      "id": "L7-182",
+      "text": "Há algum medo teu sobre fidelidade ou confiança que precisamos de conversar?"
+    },
+    {
+      "id": "L7-183",
+      "text": "O que precisamos de fazer para que te sintas mais segurança depois de uma discussão?"
+    },
+    {
+      "id": "L7-184",
+      "text": "Há alguma rotina nossa que se tornou um peso?"
+    },
+    {
+      "id": "L7-185",
+      "text": "Em que é que achas que nos tornámos demasiado confortáveis?"
+    },
+    {
+      "id": "L7-186",
+      "text": "Há alguma coisa que eu digo aos outros sobre nós que te incomoda?"
+    },
+    {
+      "id": "L7-187",
+      "text": "Que tipo de desculpa minha já não te convence?"
+    },
+    {
+      "id": "L7-188",
+      "text": "Há alguma decisão que adiamos por medo de discutir?"
+    },
+    {
+      "id": "L7-189",
+      "text": "Em que situação sentiste que eu escolhi ter razão em vez de nos aproximarmos?"
+    },
+    {
+      "id": "L7-190",
+      "text": "Há alguma coisa que eu nunca te pergunto porque tenho medo da resposta?"
+    },
+    {
+      "id": "L7-191",
+      "text": "Que conversa difícil te deixaria mais alívio se a tivéssemos hoje?"
+    },
+    {
+      "id": "L7-192",
+      "text": "Há alguma coisa em ti que sentes que eu tento mudar à força?"
+    },
+    {
+      "id": "L7-193",
+      "text": "Em que é que sentes que eu podia esforçar-me mais pela nossa relação?"
+    },
+    {
+      "id": "L7-194",
+      "text": "Há alguma regra nossa que já não faz sentido?"
+    },
+    {
+      "id": "L7-195",
+      "text": "Que tipo de reconhecimento te falta da minha parte?"
+    },
+    {
+      "id": "L7-196",
+      "text": "Há algum momento recente em que te fechaste e eu não percebi?"
+    },
+    {
+      "id": "L7-197",
+      "text": "Em que situação sentiste que eu não estive à altura do que prometemos um ao outro?"
+    },
+    {
+      "id": "L7-198",
+      "text": "Há alguma coisa que precisas de ouvir de mim para fechar uma ferida antiga?"
+    },
+    {
+      "id": "L7-199",
+      "text": "O que podemos fazer depois desta pergunta para cuidar um do outro?"
+    },
+    {
+      "id": "L7-200",
+      "text": "Que verdade gostavas que eu ouvisse hoje sem me defender?"
     }
   ]
 }
