@@ -1,8 +1,27 @@
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Both src/config.ts and the bundled dist/index.js sit one directory below the package root.
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+/**
+ * Loads `server/.env` and then the repository's root `.env`, if they exist. Variables already set in
+ * the environment (e.g. on Render) always win, and a file never overrides another one loaded earlier.
+ */
+export function loadEnvFiles(): string[] {
+  const loaded: string[] = [];
+  for (const file of [path.join(packageRoot, '.env'), path.join(packageRoot, '..', '.env')]) {
+    if (!existsSync(file)) continue;
+    const before = new Set(Object.keys(process.env));
+    const snapshot = { ...process.env };
+    process.loadEnvFile(file);
+    // Restore anything that was already defined, so earlier sources keep precedence.
+    for (const key of before) process.env[key] = snapshot[key];
+    loaded.push(file);
+  }
+  return loaded;
+}
 
 function intFromEnv(name: string, fallback: number): number {
   const raw = process.env[name];

@@ -1,9 +1,10 @@
-import { loadConfig } from './config.js';
+import { loadConfig, loadEnvFiles } from './config.js';
 import { createGameServer } from './gameServer.js';
 import { openDatabase } from './persistence/database.js';
 import { loadGameModes } from './questions/gameModes.js';
 import { loadQuestionBank } from './questions/questionBank.js';
 
+const envFiles = loadEnvFiles();
 const config = loadConfig();
 if (process.env.NODE_ENV === 'production' && !config.databaseUrl) {
   console.warn(
@@ -31,6 +32,7 @@ server.httpServer.listen(config.port, () => {
   console.log(`[server] ${questionBank.levels.length} levels, ${questionCount} questions loaded`);
   console.log(`[server] game modes: ${gameModes.modes.map((m) => `${m.id} (${m.totalQuestions})`).join(', ')}`);
   console.log(`[server] database: ${config.databaseUrl ? 'PostgreSQL (DATABASE_URL)' : `embedded PGlite at ${config.localDatabaseDir}`}`);
+  if (envFiles.length > 0) console.log(`[server] env files: ${envFiles.join(', ')}`);
   console.log(`[server] listening on http://localhost:${config.port}`);
 });
 

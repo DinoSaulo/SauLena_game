@@ -344,7 +344,8 @@ describe('persistence', () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
-  });
+    // Boots an on-disk embedded PostgreSQL twice, which is slow on some machines (Windows disks).
+  }, 30_000);
 
   it('never stores the raw player token', async () => {
     const { service, repository } = await makeService();
