@@ -91,113 +91,115 @@ export class RoomService {
     return { defaultMode: this.modes.defaultMode.id, modes: this.modes.modes.map(toGameModeInfo) };
   }
 
-  createRoom(name: unknown, mode?: unknown, deviceId?: unknown): RoomSessionResponse {
+  async createRoom(name: unknown, mode?: unknown, deviceId?: unknown): Promise<RoomSessionResponse> {
     const playerName = sanitizePlayerName(name);
     const gameMode = mode === undefined || mode === null ? this.modes.defaultMode : this.parseMode(mode);
-    return this.repository.transaction(() => {
-      const code = this.uniqueRoomCode();
+    return this.repository.transaction(async (repo) => {
+      const code = await this.uniqueRoomCode(repo);
       const roomId = randomUUID();
       const now = this.timestamp();
-      this.repository.insertRoom({ id: roomId, code, mode: gameMode.id, now });
-      return { code, ...this.addPlayer(roomId, ROOM_OWNER_SEAT, playerName, parseDeviceId(deviceId), now) };
+      await repo.insertRoom({ id: roomId, code, mode: gameMode.id, now });
+      return { code, ...(await this.addPlayer(repo, roomId, ROOM_OWNER_SEAT, playerName, parseDeviceId(deviceId), now)) };
     });
   }
 
-  joinRoom(rawCode: unknown, name: unknown, deviceId?: unknown): RoomSessionResponse {
+  async joinRoom(rawCode: unknown, name: unknown, deviceId?: unknown): Promise<RoomSessionResponse> {
     const code = parseRoomCode(rawCode);
     const playerName = sanitizePlayerName(name);
-    return this.repository.transaction(() => {
-      const room = this.repository.findRoomByCode(code);
+    return this.repository.transaction(async (repo) => {
+      // The row lock makes two simultaneous joins queue up, so a room never gets a third player.
+      const room = await repo.findRoomByCode(code, { forUpdate: true });
       if (!room) throw new GameError('ROOM_NOT_FOUND', 'Não encontrámos nenhuma sala com esse código.');
-      const players = this.repository.listPlayers(room.id);
+      const players = await repo.listPlayers(room.id);
       if (players.length >= MAX_PLAYERS_PER_ROOM) {
         throw new GameError('ROOM_FULL', 'Esta sala já tem dois participantes.');
       }
       const takenSeats = new Set(players.map((p) => p.seat));
       const seat: Seat = takenSeats.has(0) ? 1 : 0;
-      return { code, ...this.addPlayer(room.id, seat, playerName, parseDeviceId(deviceId), this.timestamp()) };
+      return { code, ...(await this.addPlayer(repo, room.id, seat, playerName, parseDeviceId(deviceId), this.timestamp())) };
     });
   }
 
   /** Resolves a player from the secret token issued on create/join. */
-  authenticate(rawCode: unknown, token: unknown): AuthenticatedPlayer {
+  async authenticate(rawCode: unknown, token: unknown): Promise<AuthenticatedPlayer> {
     const code = parseRoomCode(rawCode);
     if (typeof token !== 'string' || token.length < 16) {
       throw new GameError('UNAUTHORIZED', 'Sessão inválida. Volta a entrar na sala.');
     }
-    const room = this.repository.findRoomByCode(code);
+    const room = await this.repository.findRoomByCode(code);
     if (!room) throw new GameError('ROOM_NOT_FOUND', 'Não encontrámos nenhuma sala com esse código.');
-    const player = this.repository.findPlayerByTokenHash(room.id, hashToken(token));
+    const player = await this.repository.findPlayerByTokenHash(room.id, hashToken(token));
     if (!player) throw new GameError('UNAUTHORIZED', 'Sessão inválida. Volta a entrar na sala.');
     return { room, player };
   }
 
   /** Only the room owner may change the mode, and only before the game starts. */
-  setGameMode(roomId: string, actorSeat: Seat, mode: unknown): void {
+  async setGameMode(roomId: string, actorSeat: Seat, mode: unknown): Promise<void> {
     if (actorSeat !== ROOM_OWNER_SEAT) {
       throw new GameError('NOT_ROOM_OWNER', 'Só quem criou a sala pode escolher o modo de jogo.');
     }
     const gameMode = this.parseMode(mode);
-    this.repository.transaction(() => {
-      const room = this.requireRoom(roomId);
-      if (room.progress.status !== 'waiting' || !this.repository.updateMode(roomId, gameMode.id, this.timestamp())) {
+    await this.repository.transaction(async (repo) => {
+      const room = await this.requireRoom(repo, roomId);
+      if (room.progress.status !== 'waiting' || !(await repo.updateMode(roomId, gameMode.id, this.timestamp()))) {
         throw new GameError('GAME_ALREADY_STARTED', 'O modo de jogo já não pode ser alterado.');
       }
     });
   }
 
-  startGame(roomId: string): TransitionOutcome {
-    return this.repository.transaction(() => {
-      const room = this.requireRoom(roomId);
+  async startGame(roomId: string): Promise<TransitionOutcome> {
+    return this.repository.transaction(async (repo) => {
+      const room = await this.requireRoom(repo, roomId);
       const transition = engine.startGame(
         room.progress,
         {
-          playerCount: this.repository.listPlayers(roomId).length,
-          usedQuestionIds: this.repository.usedQuestionIds(roomId),
-          questionHistory: this.repository.questionHistory(roomId),
+          playerCount: (await repo.listPlayers(roomId)).length,
+          usedQuestionIds: await repo.usedQuestionIds(roomId),
+          questionHistory: await repo.questionHistory(roomId),
         },
         this.bank,
         this.random,
       );
-      this.persistTransition(room, transition.progress);
+      await this.persistTransition(repo, room, transition.progress);
       return transition.outcome;
     });
   }
 
-  completeTurn(roomId: string, actorSeat: Seat, turnNumber: number): TransitionOutcome {
+  async completeTurn(roomId: string, actorSeat: Seat, turnNumber: number): Promise<TransitionOutcome> {
     if (!Number.isInteger(turnNumber)) throw new GameError('VALIDATION_ERROR', 'Turno inválido.');
-    return this.repository.transaction(() => {
-      const room = this.requireRoom(roomId);
+    return this.repository.transaction(async (repo) => {
+      const room = await this.requireRoom(repo, roomId);
       const transition = engine.completeTurn(
         room.progress,
         {
           actorSeat,
           turnNumber,
-          usedQuestionIds: this.repository.usedQuestionIds(roomId),
-          questionHistory: this.repository.questionHistory(roomId),
+          usedQuestionIds: await repo.usedQuestionIds(roomId),
+          questionHistory: await repo.questionHistory(roomId),
           mode: this.modes.resolve(room.mode),
         },
         this.bank,
         this.random,
       );
       const now = this.timestamp();
-      if (!this.repository.markTurnCompleted(roomId, room.progress.turnNumber, now)) {
+      if (!(await repo.markTurnCompleted(roomId, room.progress.turnNumber, now))) {
         throw new GameError('STALE_TURN', 'Esta pergunta já foi concluída.');
       }
-      this.persistTransition(room, transition.progress, now);
+      await this.persistTransition(repo, room, transition.progress, now);
       return transition.outcome;
     });
   }
 
-  getState(roomId: string, viewerSeat: Seat, isConnected: (seat: Seat) => boolean): GameStateView {
-    const room = this.requireRoom(roomId);
+  async getState(roomId: string, viewerSeat: Seat, isConnected: (seat: Seat) => boolean): Promise<GameStateView> {
+    const room = await this.requireRoom(this.repository, roomId, false);
     const { progress } = room;
     const mode = this.modes.resolve(room.mode);
+    const players = await this.repository.listPlayers(roomId);
     return {
       code: room.code,
       status: progress.status,
       you: viewerSeat,
-      players: this.repository.listPlayers(roomId).map((p) => ({
+      players: players.map((p) => ({
         seat: p.seat,
         name: p.name,
         connected: isConnected(p.seat),
@@ -226,8 +228,9 @@ export class RoomService {
     };
   }
 
-  getHistory(roomId: string): HistoryEntry[] {
-    return this.repository.listCompletedTurns(roomId).map((turn) => ({
+  async getHistory(roomId: string): Promise<HistoryEntry[]> {
+    const turns = await this.repository.listCompletedTurns(roomId);
+    return turns.map((turn) => ({
       turnNumber: turn.turnNumber,
       level: turn.level,
       askerSeat: turn.askerSeat,
@@ -242,12 +245,17 @@ export class RoomService {
     return found;
   }
 
-  private persistTransition(room: RoomRecord, next: RoomRecord['progress'], now = this.timestamp()): void {
-    if (!this.repository.updateProgress(room.id, room.progress.turnNumber, next, now)) {
+  private async persistTransition(
+    repo: RoomRepository,
+    room: RoomRecord,
+    next: RoomRecord['progress'],
+    now = this.timestamp(),
+  ): Promise<void> {
+    if (!(await repo.updateProgress(room.id, room.progress.turnNumber, next, now))) {
       throw new GameError('STALE_TURN', 'O estado do jogo mudou. Tenta novamente.');
     }
     if (next.currentQuestion && next.askerSeat !== null) {
-      this.repository.insertTurn(room.id, {
+      await repo.insertTurn(room.id, {
         turnNumber: next.turnNumber,
         level: next.currentLevel,
         askerSeat: next.askerSeat,
@@ -258,15 +266,16 @@ export class RoomService {
     }
   }
 
-  private addPlayer(
+  private async addPlayer(
+    repo: RoomRepository,
     roomId: string,
     seat: Seat,
     name: string,
     deviceId: string | null,
     now: string,
-  ): Omit<RoomSessionResponse, 'code'> {
+  ): Promise<Omit<RoomSessionResponse, 'code'>> {
     const playerToken = randomBytes(32).toString('base64url');
-    this.repository.insertPlayer({
+    await repo.insertPlayer({
       id: randomUUID(),
       roomId,
       seat,
@@ -278,16 +287,17 @@ export class RoomService {
     return { seat, playerToken };
   }
 
-  private uniqueRoomCode(): string {
+  private async uniqueRoomCode(repo: RoomRepository): Promise<string> {
     for (let attempt = 0; attempt < MAX_CODE_ATTEMPTS; attempt++) {
       const code = generateRoomCode();
-      if (!this.repository.codeExists(code)) return code;
+      if (!(await repo.codeExists(code))) return code;
     }
     throw new Error('Could not generate a unique room code');
   }
 
-  private requireRoom(roomId: string): RoomRecord {
-    const room = this.repository.findRoomById(roomId);
+  /** Inside a transaction the room row is locked, so concurrent actions on one room run one at a time. */
+  private async requireRoom(repo: RoomRepository, roomId: string, forUpdate = true): Promise<RoomRecord> {
+    const room = await repo.findRoomById(roomId, { forUpdate });
     if (!room) throw new GameError('ROOM_NOT_FOUND', 'Sala não encontrada.');
     return room;
   }

@@ -20,12 +20,23 @@ Depois de cada alteração, o servidor envia **o estado completo** (`room:state`
 o lugar dele (`you`), em vez de eventos incrementais. Assim, um cliente que volta a ligar-se fica correto com uma
 única mensagem e não há estado divergente para reconciliar.
 
-## 4. SQLite via `node:sqlite`
+## 4. PostgreSQL: Supabase em produção, PGlite localmente
 
-O jogo precisa de durabilidade (progresso e histórico) e de transações, mas não de um servidor de base de dados
-separado. O `node:sqlite` vem com o Node ≥ 22.13: não exige compilação nativa (importante no Windows) nem
-dependências. O esquema é aplicado por migrações versionadas (`schema_migrations`). Trocar por PostgreSQL
-implicaria mudar apenas `persistence/`.
+A persistência fala com uma interface mínima (`query` e `transaction`) com duas implementações: o driver `pg`
+quando há `DATABASE_URL` (Supabase em produção) e o **PGlite**, um PostgreSQL compilado para WebAssembly que corre
+dentro do processo, para desenvolvimento e testes. Assim os testes correm contra o mesmo SQL de produção sem
+instalar nada. O esquema é aplicado por migrações versionadas (`schema_migrations`), dentro de uma transação
+com `pg_advisory_xact_lock`, para que duas instâncias a arrancar ao mesmo tempo não migrem em paralelo.
+
+Ao contrário do SQLite, o PostgreSQL atende pedidos em paralelo. Cada operação que muda uma sala corre numa
+transação que começa com `SELECT … FOR UPDATE` sobre a linha da sala: entradas simultâneas e cliques repetidos
+ficam em fila, e as verificações (sala cheia, turno certo) são sempre feitas sobre o estado mais recente. No
+servidor de sockets, os envios de estado de cada sala também passam por uma fila, para que o último estado
+recebido pelos clientes seja sempre o mais recente.
+
+No Supabase, todas as tabelas têm **Row Level Security ativo sem políticas**, o que fecha as APIs públicas do
+Supabase (chave `anon`) a estes dados; o servidor liga-se como dono das tabelas e não é afetado. O deploy está
+descrito em [DEPLOY.md](DEPLOY.md).
 
 Tabelas:
 
@@ -34,8 +45,7 @@ Tabelas:
 - `turns`: uma linha por pergunta apresentada, com cópia do texto. `UNIQUE(room_id, question_id)` impede
   perguntas repetidas na partida, mesmo que haja um erro na aplicação.
 
-O `tsup` remove por omissão o prefixo `node:` das importações; como o `node:sqlite` só existe com esse prefixo,
-o build usa `removeNodeProtocol: false`.
+O build do servidor usa `removeNodeProtocol: false` no `tsup`, para manter as importações `node:…` intactas.
 
 ## 5. Identidade sem contas: um token por jogador
 

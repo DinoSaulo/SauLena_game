@@ -161,3 +161,6 @@ vite.config.ts.timestamp-*
 *.db-journal
 *.db-wal
 *.db-shm
+
+# Embedded PostgreSQL (PGlite) used in local development
+server/data/pglite/

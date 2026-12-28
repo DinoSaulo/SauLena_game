@@ -1,0 +1,26 @@
+# Render Blueprint: one free web service that runs the API, the WebSocket and the built client.
+# The database lives on Supabase (PostgreSQL); set DATABASE_URL in the Render dashboard.
+# Guide: docs/DEPLOY.md
+services:
+  - type: web
+    name: saulena-entre-nos
+    runtime: node
+    plan: free
+    # Pick the region closest to your Supabase project (e.g. frankfurt for eu-central-1).
+    region: frankfurt
+    # devDependencies (Vite, TypeScript, tsup) are needed to build even with NODE_ENV=production.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      # Render puts one proxy in front of the app; needed for per-client rate limiting.
+      - key: TRUST_PROXY
+        value: "1"
+      # Supabase "Session pooler" connection string (IPv4), see docs/DEPLOY.md.
+      - key: DATABASE_URL
+        sync: false

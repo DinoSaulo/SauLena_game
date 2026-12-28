@@ -1,7 +1,7 @@
 import type { AddressInfo } from 'node:net';
 import { io as connectClient, type Socket } from 'socket.io-client';
 import request from 'supertest';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import type {
   AckResponse,
   ClientToServerEvents,
@@ -10,7 +10,7 @@ import type {
   ServerToClientEvents,
 } from '@saulena/shared';
 import { createGameServer, type GameServer } from '../src/gameServer.js';
-import { openDatabase } from '../src/persistence/database.js';
+import { openDatabase, type Database } from '../src/persistence/database.js';
 import { makeBank, makeModes, seededRandom } from './helpers.js';
 
 type ClientSocket = Socket<ServerToClientEvents, ClientToServerEvents>;
@@ -19,10 +19,19 @@ let server: GameServer;
 let baseUrl: string;
 const sockets: ClientSocket[] = [];
 
+// One embedded PostgreSQL for the file; each test creates its own rooms.
+let db: Database;
+beforeAll(async () => {
+  db = await openDatabase();
+});
+afterAll(async () => {
+  await db.close();
+});
+
 beforeEach(async () => {
   const questionBank = makeBank({ levels: 2, questionsPerLevel: 4 });
   server = createGameServer({
-    db: openDatabase(':memory:'),
+    db,
     questionBank,
     gameModes: makeModes(questionBank, 2),
     roomRateLimitPerMinute: 1000,
@@ -135,7 +144,7 @@ describe('REST API', () => {
 
   it('rate limits room creation', async () => {
     const limited = createGameServer({
-      db: openDatabase(':memory:'),
+      db,
       questionBank: makeBank(),
       gameModes: makeModes(makeBank()),
       roomRateLimitPerMinute: 2,

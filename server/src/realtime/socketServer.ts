@@ -40,29 +40,45 @@ export function createSocketServer(httpServer: HttpServer, { roomService, corsOr
   });
   const presence = new PresenceTracker();
 
-  /** Sends each seat its own personalised snapshot of the room. */
+  /**
+   * Sends each seat its own personalised snapshot of the room. Broadcasts of a room run one after
+   * another, and each reads the state when it runs, so the last message a client gets is the newest state.
+   */
+  const broadcastQueues = new Map<string, Promise<void>>();
   function broadcastState(roomId: string): void {
-    for (const seat of [0, 1] as const) {
-      const state = roomService.getState(roomId, seat, (s) => presence.isConnected(roomId, s));
-      io.to(seatChannel(roomId, seat)).emit('room:state', state);
-    }
+    const previous = broadcastQueues.get(roomId) ?? Promise.resolve();
+    const next = previous
+      .then(async () => {
+        for (const seat of [0, 1] as const) {
+          const state = await roomService.getState(roomId, seat, (s) => presence.isConnected(roomId, s));
+          io.to(seatChannel(roomId, seat)).emit('room:state', state);
+        }
+      })
+      .catch((error: unknown) => console.error('[socket] broadcast failed', error))
+      .finally(() => {
+        if (broadcastQueues.get(roomId) === next) broadcastQueues.delete(roomId);
+      });
+    broadcastQueues.set(roomId, next);
   }
 
   // Authentication: every socket must present the room code and the player's secret token.
   io.use((socket, next) => {
-    try {
-      const auth = (socket.handshake.auth ?? {}) as Record<string, unknown>;
-      const { room, player } = roomService.authenticate(auth.code, auth.token);
-      socket.data.roomId = room.id;
-      socket.data.seat = player.seat;
-      next();
-    } catch (error) {
-      const err = new Error(error instanceof GameError ? error.message : 'Falha na autenticação.') as Error & {
-        data?: unknown;
-      };
-      err.data = { code: error instanceof GameError ? error.code : 'UNAUTHORIZED' };
-      next(err);
-    }
+    const auth = (socket.handshake.auth ?? {}) as Record<string, unknown>;
+    roomService
+      .authenticate(auth.code, auth.token)
+      .then(({ room, player }) => {
+        socket.data.roomId = room.id;
+        socket.data.seat = player.seat;
+        next();
+      })
+      .catch((error: unknown) => {
+        if (!(error instanceof GameError)) console.error('[socket] authentication error', error);
+        const err = new Error(error instanceof GameError ? error.message : 'Falha na autenticação.') as Error & {
+          data?: unknown;
+        };
+        err.data = { code: error instanceof GameError ? error.code : 'UNAUTHORIZED' };
+        next(err);
+      });
   });
 
   io.on('connection', (socket: GameSocket) => {
@@ -72,15 +88,14 @@ export function createSocketServer(httpServer: HttpServer, { roomService, corsOr
     broadcastState(roomId);
 
     /** Runs a mutation, acknowledges the caller and syncs both devices on success. */
-    const handle = (ack: unknown, mutation: () => void) => {
+    const handle = (ack: unknown, mutation: () => Promise<unknown>) => {
       const reply = typeof ack === 'function' ? (ack as (r: AckResponse) => void) : () => undefined;
-      try {
-        mutation();
-        reply({ ok: true });
-        broadcastState(roomId);
-      } catch (error) {
-        reply(toAckError(error));
-      }
+      mutation()
+        .then(() => {
+          reply({ ok: true });
+          broadcastState(roomId);
+        })
+        .catch((error: unknown) => reply(toAckError(error)));
     };
 
     socket.on('game:start', (ack) => {
@@ -88,18 +103,18 @@ export function createSocketServer(httpServer: HttpServer, { roomService, corsOr
     });
 
     socket.on('room:set-mode', (payload, ack) => {
-      handle(ack, () => {
+      handle(ack, async () => {
         const parsed = setModeSchema.safeParse(payload);
         if (!parsed.success) throw new GameError('VALIDATION_ERROR', 'Modo de jogo inválido.');
-        roomService.setGameMode(roomId, seat, parsed.data.mode);
+        await roomService.setGameMode(roomId, seat, parsed.data.mode);
       });
     });
 
     socket.on('turn:complete', (payload, ack) => {
-      handle(ack, () => {
+      handle(ack, async () => {
         const parsed = completeTurnSchema.safeParse(payload);
         if (!parsed.success) throw new GameError('VALIDATION_ERROR', 'Turno inválido.');
-        roomService.completeTurn(roomId, seat, parsed.data.turnNumber);
+        await roomService.completeTurn(roomId, seat, parsed.data.turnNumber);
       });
     });
 

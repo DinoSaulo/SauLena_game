@@ -12,6 +12,7 @@ export interface GameServerOptions {
   gameModes: GameModeCatalog;
   roomRateLimitPerMinute: number;
   clientDistDir?: string;
+  trustProxy?: number;
   random?: RandomSource;
 }
 
@@ -24,7 +25,7 @@ export interface GameServer {
 /** Wires every layer together. Used by the entry point and by integration tests. */
 export function createGameServer(options: GameServerOptions): GameServer {
   const roomService = new RoomService({
-    repository: new RoomRepository(options.db),
+    repository: RoomRepository.create(options.db),
     questionBank: options.questionBank,
     gameModes: options.gameModes,
     random: options.random,
@@ -33,6 +34,7 @@ export function createGameServer(options: GameServerOptions): GameServer {
     roomService,
     roomRateLimitPerMinute: options.roomRateLimitPerMinute,
     clientDistDir: options.clientDistDir,
+    trustProxy: options.trustProxy,
   });
   const httpServer = createServer(app);
   const io = createSocketServer(httpServer, { roomService });

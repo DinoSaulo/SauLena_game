@@ -14,22 +14,32 @@ function intFromEnv(name: string, fallback: number): number {
 
 export interface AppConfig {
   port: number;
-  databasePath: string;
+  /** postgres:// connection string (Supabase in production). When empty, an embedded PGlite database is used. */
+  databaseUrl: string | undefined;
+  /** TLS for DATABASE_URL; on by default, disable only for a local Postgres. */
+  databaseSsl: boolean;
+  /** Folder of the embedded PGlite database used when DATABASE_URL is not set. */
+  localDatabaseDir: string;
   questionsDir: string;
   gameModesFile: string;
   /** Directory with the built client; served by Express when it exists. */
   clientDistDir: string;
   /** Requests per minute per IP for room creation/join. */
   roomRateLimitPerMinute: number;
+  /** Reverse proxies in front of the app (1 on Render), so rate limiting sees the client IP. */
+  trustProxy: number;
 }
 
 export function loadConfig(): AppConfig {
   return {
     port: intFromEnv('PORT', 3001),
-    databasePath: path.resolve(packageRoot, process.env.DATABASE_PATH ?? 'data/saulena.db'),
+    databaseUrl: process.env.DATABASE_URL?.trim() || undefined,
+    databaseSsl: process.env.DATABASE_SSL !== 'false',
+    localDatabaseDir: path.resolve(packageRoot, process.env.LOCAL_DATABASE_DIR ?? 'data/pglite'),
     questionsDir: path.resolve(packageRoot, process.env.QUESTIONS_DIR ?? 'data/questions'),
     gameModesFile: path.resolve(packageRoot, process.env.GAME_MODES_FILE ?? 'data/game-modes.json'),
     clientDistDir: path.resolve(packageRoot, process.env.CLIENT_DIST_DIR ?? '../client/dist'),
     roomRateLimitPerMinute: intFromEnv('ROOM_RATE_LIMIT_PER_MINUTE', 30),
+    trustProxy: intFromEnv('TRUST_PROXY', 0),
   };
 }

@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Jogo de perguntas em tempo real para casais",
   "engines": {
-    "node": ">=22.13"
+    "node": ">=22"
   },
   "workspaces": [
     "shared",
@@ -23,5 +23,8 @@
   "devDependencies": {
     "concurrently": "^10.1.0",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@supabase/server": "^1.10.0"
   }
 }

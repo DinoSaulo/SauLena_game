@@ -9,6 +9,8 @@ import type { RoomService } from '../services/roomService.js';
 
 export interface HttpAppOptions {
   roomService: RoomService;
+  /** Number of reverse proxies in front of the app (Render, Fly…), so rate limiting sees the real client IP. */
+  trustProxy?: number;
   roomRateLimitPerMinute: number;
   clientDistDir?: string;
 }
@@ -22,9 +24,10 @@ function bodyField(req: Request, field: string): unknown {
   return typeof req.body === 'object' && req.body !== null ? (req.body as Record<string, unknown>)[field] : undefined;
 }
 
-export function createHttpApp({ roomService, roomRateLimitPerMinute, clientDistDir }: HttpAppOptions) {
+export function createHttpApp({ roomService, roomRateLimitPerMinute, clientDistDir, trustProxy = 0 }: HttpAppOptions) {
   const app = express();
   app.disable('x-powered-by');
+  if (trustProxy > 0) app.set('trust proxy', trustProxy);
   app.use(helmet({ contentSecurityPolicy: false }));
   app.use(express.json({ limit: '10kb' }));
 
@@ -51,8 +54,8 @@ export function createHttpApp({ roomService, roomRateLimitPerMinute, clientDistD
     res.json(body);
   });
 
-  api.post('/rooms', roomLimiter, (req, res) => {
-    const session: RoomSessionResponse = roomService.createRoom(
+  api.post('/rooms', roomLimiter, async (req, res) => {
+    const session: RoomSessionResponse = await roomService.createRoom(
       bodyField(req, 'name'),
       bodyField(req, 'mode'),
       bodyField(req, 'deviceId'),
@@ -60,14 +63,14 @@ export function createHttpApp({ roomService, roomRateLimitPerMinute, clientDistD
     res.status(201).json(session);
   });
 
-  api.post('/rooms/:code/join', roomLimiter, (req, res) => {
-    const session: RoomSessionResponse = roomService.joinRoom(req.params.code, bodyField(req, 'name'), bodyField(req, 'deviceId'));
+  api.post('/rooms/:code/join', roomLimiter, async (req, res) => {
+    const session: RoomSessionResponse = await roomService.joinRoom(req.params.code, bodyField(req, 'name'), bodyField(req, 'deviceId'));
     res.status(201).json(session);
   });
 
-  api.get('/rooms/:code/history', (req, res) => {
-    const { room } = roomService.authenticate(req.params.code, bearerToken(req));
-    const body: HistoryResponse = { entries: roomService.getHistory(room.id) };
+  api.get('/rooms/:code/history', async (req, res) => {
+    const { room } = await roomService.authenticate(req.params.code, bearerToken(req));
+    const body: HistoryResponse = { entries: await roomService.getHistory(room.id) };
     res.json(body);
   });
 

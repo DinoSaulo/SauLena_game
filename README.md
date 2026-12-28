@@ -16,7 +16,8 @@ O modo escolhe-se ao criar a sala e pode ser mudado na sala de espera até o jog
 
 ## Executar localmente
 
-Requisitos: **Node.js ≥ 22.13** (usa o módulo nativo `node:sqlite`; testado com o Node 24) e npm 10+.
+Requisitos: **Node.js ≥ 22** (testado com o Node 24) e npm 10+. Não é preciso instalar nenhuma base de dados:
+localmente o servidor usa um PostgreSQL embutido (PGlite), guardado em `server/data/pglite/`.
 
 ```bash
 npm install
@@ -32,6 +33,9 @@ porque a identidade de cada jogador fica guardada no `localStorage`.
 
 ### Produção
 
+O deploy recomendado é gratuito: **Supabase** para a base de dados PostgreSQL e **Render** para o servidor.
+O passo a passo está em [docs/DEPLOY.md](docs/DEPLOY.md). Para correr o build de produção localmente:
+
 ```bash
 npm run build     # compila o cliente (client/dist) e o servidor (server/dist)
 npm start         # um único processo serve a API, o WebSocket e o cliente em http://localhost:3001
@@ -44,11 +48,14 @@ Vê [.env.example](.env.example). Os caminhos relativos partem da pasta `server/
 | Variável | Predefinição | Descrição |
 | --- | --- | --- |
 | `PORT` | `3001` | Porta HTTP do servidor |
-| `DATABASE_PATH` | `data/saulena.db` | Ficheiro SQLite com salas, jogadores e histórico |
+| `DATABASE_URL` | — | Connection string PostgreSQL (Supabase em produção). Sem ela usa-se o PGlite embutido |
+| `DATABASE_SSL` | `true` | TLS na ligação de `DATABASE_URL`; `false` só para um Postgres local |
+| `LOCAL_DATABASE_DIR` | `data/pglite` | Pasta da base embutida quando não há `DATABASE_URL` |
 | `QUESTIONS_DIR` | `data/questions` | Pasta com os ficheiros `level-XX.json` |
 | `GAME_MODES_FILE` | `data/game-modes.json` | Definição dos modos de jogo |
 | `CLIENT_DIST_DIR` | `../client/dist` | Build do cliente servido em produção |
 | `ROOM_RATE_LIMIT_PER_MINUTE` | `30` | Pedidos por minuto e por IP para criar salas ou entrar nelas |
+| `TRUST_PROXY` | `0` | Proxies à frente da app (`1` no Render), para o limite de pedidos ver o IP real |
 
 ## Scripts
 
@@ -68,7 +75,7 @@ shared/   Contratos TypeScript entre cliente e servidor (REST, eventos Socket.IO
 server/
   src/domain/       Regras puras do jogo (turnos, níveis, sorteio de perguntas) — sem I/O
   src/questions/    Carregamento e validação do banco de perguntas, deteção de duplicadas
-  src/persistence/  SQLite (migrações versionadas) e repositório
+  src/persistence/  PostgreSQL: pg (Supabase) ou PGlite (local/testes), migrações e repositório
   src/services/     Casos de uso: criar/entrar na sala, autenticar, iniciar, concluir turno
   src/http/         API REST (Express)
   src/realtime/     Socket.IO: autenticação, presença, sincronização
@@ -82,6 +89,8 @@ client/
   src/hooks/        useGameRoom — ligação em tempo real, estado e ações
   test/             Testes de componentes e utilitários
 docs/ARCHITECTURE.md  Decisões de arquitetura
+docs/DEPLOY.md        Deploy gratuito com Supabase + Render
+render.yaml           Blueprint do Render
 ```
 
 ## Banco de perguntas

@@ -1,7 +1,7 @@
 import { createQuestionBank, type LevelFile } from '../src/questions/questionBank.js';
 import { createGameModeCatalog } from '../src/questions/gameModes.js';
 import type { GameMode, GameModeCatalog, QuestionBank, RandomSource } from '../src/domain/types.js';
-import { openDatabase } from '../src/persistence/database.js';
+import { openDatabase, type Database } from '../src/persistence/database.js';
 import { RoomRepository } from '../src/persistence/roomRepository.js';
 import { RoomService } from '../src/services/roomService.js';
 
@@ -68,9 +68,13 @@ export function seededRandom(seed = 42): RandomSource {
   };
 }
 
-export function makeService(shape?: BankShape, databasePath = ':memory:') {
-  const db = openDatabase(databasePath);
-  const repository = new RoomRepository(db);
+/**
+ * Service over an in-memory PostgreSQL (PGlite). Pass a shared `db` to avoid booting a new
+ * database per test; otherwise a fresh one is created and the caller should close it.
+ */
+export async function makeService(shape?: BankShape, shared?: Database) {
+  const db = shared ?? (await openDatabase());
+  const repository = RoomRepository.create(db);
   const questionBank = makeBank(shape);
   const gameModes = makeModes(questionBank, shape?.questionsPerGame);
   const service = new RoomService({ repository, questionBank, gameModes, random: seededRandom() });
